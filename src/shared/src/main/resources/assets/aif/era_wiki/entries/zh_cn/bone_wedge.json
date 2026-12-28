@@ -1,0 +1,60 @@
+{
+  "id": "bone_wedge",
+  "category": "skills",
+  "order": 110,
+  "title": "楔骨",
+  "summary": "远射留下标记，自己或队友接上地面普攻可多削去 18 点韧性。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "被动",
+    "冰与火",
+    "技能书（楔骨）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "被动技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/bone_wedge.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败冰与火的§<link;aif:iceandfire#cyclops;独眼巨人>。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "从至少 5 格外用满弓或弩射伤敌人。接下来 3 秒内，你或队友的第一次地面普攻会消耗标记，额外削去 18 点韧性。若因此破韧，近战出手的人优先处决。"
+        },
+        {
+          "type": "paragraph",
+          "text": "每个目标每 5 秒只能被标记一次，全队共享。远射直接破韧时不会留下标记。若同一击又命中首领弱点，两项额外削韧只取较高值。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用箭射中独眼巨人的眼睛，造成该场战斗中的首次致盲，并击败它。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

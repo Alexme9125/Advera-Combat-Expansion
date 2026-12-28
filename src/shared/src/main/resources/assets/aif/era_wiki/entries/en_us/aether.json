@@ -1,0 +1,60 @@
+{
+  "id": "aether",
+  "category": "bosses",
+  "order": 30,
+  "title": "Aether dungeon bosses",
+  "summary": "Bring a pickaxe for the Slider, flank the Valkyrie Queen's guard and return the Sun Spirit's ice crystals.",
+  "icon": "minecraft:diamond_pickaxe",
+  "tags": [
+    "Slider",
+    "Valkyrie Queen",
+    "Sun Spirit"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "In combat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bring a pickaxe for the Slider, flank the Valkyrie Queen's guard and return the Sun Spirit's ice crystals."
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbers in parentheses show solo poise. See §<link;aif:bosses#party;party scaling> for multiplayer."
+        }
+      ]
+    },
+    {
+      "id": "slider",
+      "title": "Slider (360)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Strike with a pickaxe. Hit again when it pauses against a wall to change direction. You may switch to a sword for the execution on its exposed core."
+        }
+      ]
+    },
+    {
+      "id": "valkyrie_queen",
+      "title": "Valkyrie Queen (385)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge sideways when the tip glows blue-white. A blade across her chest blocks the first frontal melee hit and triggers a counter. Circle behind her as the guard drops. Victory awards §<link;aif:silver_riposte#overview;Silver Riposte>."
+        }
+      ]
+    },
+    {
+      "id": "sun_spirit",
+      "title": "Sun Spirit (200)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge the fireball when one hand glows orange. When both hands raise a blue-white crystal, let it launch before striking it back. Each return that connects removes half the poise bar without damaging health. Every party needs two. Once the spirit descends, it freezes for 175 ticks (8.75 seconds) and the whole team can deal damage."
+        }
+      ]
+    }
+  ]
+}

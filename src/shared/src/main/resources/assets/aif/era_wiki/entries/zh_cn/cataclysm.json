@@ -1,0 +1,125 @@
+{
+  "id": "cataclysm",
+  "category": "bosses",
+  "order": 40,
+  "title": "灾变首领",
+  "summary": "首领若有单次伤害上限，整套处决的各段共用该上限的 2.5 倍，每段仍需计算防御。",
+  "icon": "minecraft:netherite_helmet",
+  "tags": [
+    "下界合金巨兽",
+    "末影守卫",
+    "焰魔",
+    "先驱者",
+    "利维坦",
+    "远古遗魂",
+    "咒翼灵骸",
+    "斯库拉"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "交战要点",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "首领若有单次伤害上限，整套处决的各段共用该上限的 2.5 倍，每段仍需计算防御。"
+        },
+        {
+          "type": "paragraph",
+          "text": "括号内为单人韧性上限。组队时参见§<link;aif:bosses#party;人数与韧性>。"
+        }
+      ]
+    },
+    {
+      "id": "netherite_monstrosity",
+      "title": "下界合金巨兽（540）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "把它引离熔岩，等炉膛耗空后打胸口。重拳砸下后也可以攻击手臂。"
+        }
+      ]
+    },
+    {
+      "id": "ender_guardian",
+      "title": "末影守卫（350）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开引力上勾后还击。头盔破裂时，它也会损失一部分韧性。"
+        }
+      ]
+    },
+    {
+      "id": "ignis",
+      "title": "焰魔（440）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "看到反击架势先停手，等它落空再绕侧进攻。破韧后跟随标记绕过盾牌。"
+        }
+      ]
+    },
+    {
+      "id": "the_harbinger",
+      "title": "先驱者（390）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用电磁脉冲让它停机。若它正在发射激光，先避开射线，再打正面的炮口。"
+        }
+      ]
+    },
+    {
+      "id": "the_leviathan",
+      "title": "利维坦（420）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开舌头的抓取，收舌时攻击头部。破韧后可游到标记处发动处决。"
+        }
+      ]
+    },
+    {
+      "id": "ancient_remnant",
+      "title": "远古遗魂（465）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "把冲锋引向墙壁。它撞墙后会损失更多韧性，甩尾结束时也能从背后打尾根。"
+        }
+      ]
+    },
+    {
+      "id": "maledictus",
+      "title": "咒翼灵骸（410）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开抓取，等它落地后贴身还击。怒气越高，这一击额外削去的韧性越多。"
+        }
+      ]
+    },
+    {
+      "id": "scylla",
+      "title": "斯库拉（405）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开锚链，趁她收链时靠近持锚侧。收链后的 16 刻内近战击中这一侧可完成§<link;aif:tide_anchor#challenge;回潮锚挑战>的战斗动作。击败她可获得§<link;aif:tide_anchor#overview;回潮锚>。"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "相关词条",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:cataclysm_minibosses#overview;灾变小首领> · §<link;aif:cataclysm_weapons#overview;灾变武器操作>"
+        }
+      ]
+    }
+  ]
+}

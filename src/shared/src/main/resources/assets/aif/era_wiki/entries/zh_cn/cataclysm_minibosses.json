@@ -1,0 +1,148 @@
+{
+  "id": "cataclysm_minibosses",
+  "category": "bosses",
+  "order": 50,
+  "title": "灾变小首领",
+  "summary": "部分小首领的连招尚未结束就会短暂停顿。看清最后一击再近身。",
+  "icon": "minecraft:amethyst_shard",
+  "tags": [
+    "末影傀儡",
+    "炽燃遗魂",
+    "炽燃狂魂",
+    "紫水晶巨蟹",
+    "珊瑚傀儡",
+    "珊瑚巨像",
+    "徘徊者",
+    "骸龙斗士",
+    "瓦吉特",
+    "冥行武弁",
+    "巨钳守卫"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "交战要点",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "部分小首领的连招尚未结束就会短暂停顿。看清最后一击再近身。"
+        },
+        {
+          "type": "paragraph",
+          "text": "括号内为单人韧性上限。组队时参见§<link;aif:bosses#party;人数与韧性>。"
+        }
+      ]
+    },
+    {
+      "id": "ender_golem",
+      "title": "末影傀儡（205）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "闪开重拳再攻击手臂。脚下出现虚空符文时，先走出符文范围。"
+        }
+      ]
+    },
+    {
+      "id": "ignited_revenant",
+      "title": "炽燃遗魂（115）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用斧劈开环盾，避开正面吐息。破韧后绕到露出的背侧处决。"
+        }
+      ]
+    },
+    {
+      "id": "ignited_berserker",
+      "title": "炽燃狂魂（100）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "等连续旋斩停下再贴身出手。"
+        }
+      ]
+    },
+    {
+      "id": "amethyst_crab",
+      "title": "紫水晶巨蟹（245）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "连续三次砸地时起跳躲震波，第三次落钳后攻击钳子。破韧后它会侧翻。击败它可获得§<link;aif:crystal_cadence#overview;碎晶三叩>。"
+        }
+      ]
+    },
+    {
+      "id": "coral_golem",
+      "title": "珊瑚傀儡（155）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "横移避开双拳，砸地后攻击肘部。"
+        }
+      ]
+    },
+    {
+      "id": "coralssus",
+      "title": "珊瑚巨像（220）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "等第四次震地结束，从正面攻击脚部。"
+        }
+      ]
+    },
+    {
+      "id": "the_prowler",
+      "title": "徘徊者（240）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "电磁脉冲能让它停机。若它开始横扫，等最后一击结束再从侧面攻击锯刃。"
+        }
+      ]
+    },
+    {
+      "id": "kobolediator",
+      "title": "骸龙斗士（225）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "连续横扫后还有一记下劈，避开后从背面进攻。"
+        }
+      ]
+    },
+    {
+      "id": "wadjet",
+      "title": "瓦吉特（190）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "绕开石碑，等它收矛时贴近侧面还击。"
+        }
+      ]
+    },
+    {
+      "id": "aptrgangr",
+      "title": "冥行武弁（190）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "横移避开抓取，等它抓空再反击。若队友被抛出，从侧面进攻。"
+        }
+      ]
+    },
+    {
+      "id": "clawdian",
+      "title": "巨钳守卫（270）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开钳盾冲锋，等它露出腹部后贴近侧面攻击。"
+        }
+      ]
+    }
+  ]
+}

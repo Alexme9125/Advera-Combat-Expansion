@@ -1,0 +1,115 @@
+{
+  "id": "twilightforest",
+  "category": "bosses",
+  "order": 20,
+  "title": "暮色森林首领",
+  "summary": "娜迦冲撞时举盾，巫妖有盾时打回法束。九头蛇要瞄准张开的嘴。",
+  "icon": "minecraft:golden_axe",
+  "tags": [
+    "娜迦",
+    "巫妖",
+    "米诺菇",
+    "暮色九头蛇",
+    "幻影骑士",
+    "暮初恶魂",
+    "雪怪首领",
+    "冰雪女王"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "交战要点",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "娜迦冲撞时举盾，巫妖有盾时打回法束。九头蛇要瞄准张开的嘴。"
+        },
+        {
+          "type": "paragraph",
+          "text": "括号内为单人韧性上限。组队时参见§<link;aif:bosses#party;人数与韧性>。"
+        }
+      ]
+    },
+    {
+      "id": "naga",
+      "title": "娜迦（150）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "举盾截停普通冲撞。遇到红色冲撞，先横移避开，再回身打头。攻击身体的削韧量只有一半。击败娜迦可获得§<link;aif:coil_step#overview;盘鳞步>。"
+        }
+      ]
+    },
+    {
+      "id": "lich",
+      "title": "巫妖（150）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "有护盾时，把法束打回真身。护盾消失后再贴身连击。击败巫妖可获得§<link;aif:mirror_guard#overview;镜返>。"
+        }
+      ]
+    },
+    {
+      "id": "minoshroom",
+      "title": "米诺菇（145）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "起跳避开震地，落地后绕到侧面，趁它拔斧出手。"
+        }
+      ]
+    },
+    {
+      "id": "hydra",
+      "title": "暮色九头蛇（360）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "瞄准张口的头。破韧后等选中的头低下来，再靠近标记处决。"
+        }
+      ]
+    },
+    {
+      "id": "knight_phantom",
+      "title": "幻影骑士（180）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "六名骑士共用韧性条。优先攻击离队冲锋的骑士，攻击阵中的骑士只能削去一半韧性。"
+        }
+      ]
+    },
+    {
+      "id": "ur_ghast",
+      "title": "暮初恶魂（360）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "启用充能完毕的恶魂陷阱，把它拉低再进攻。狂暴期间直接命中只能削去平时四分之一的韧性。"
+        }
+      ]
+    },
+    {
+      "id": "alpha_yeti",
+      "title": "雪怪首领（225）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "狂暴期间避开落冰，等它疲惫时打出地面连击。第一次近战收尾能额外削去 20 点韧性。"
+        }
+      ]
+    },
+    {
+      "id": "snow_queen",
+      "title": "冰雪女王（235）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "横移躲开俯冲。她施放冰束时从侧后方出手，削韧量提高一半。"
+        }
+      ]
+    }
+  ]
+}

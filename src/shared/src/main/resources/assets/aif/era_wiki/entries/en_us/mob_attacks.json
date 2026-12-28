@@ -1,0 +1,43 @@
+{
+  "id": "mob_attacks",
+  "category": "combat",
+  "order": 40,
+  "title": "Reading mob attacks",
+  "summary": "Watch the shoulders and weapon to decide whether to sidestep or back away.",
+  "icon": "minecraft:iron_pickaxe",
+  "tags": [
+    "telegraph",
+    "Valkyrie",
+    "Giant Miner",
+    "dodge",
+    "thrust",
+    "sweep"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Thrusts and sweeps",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An Aether Valkyrie draws her sword to the side before a sweep. Step back beyond the tip. If she lowers her shoulder and draws the sword in, sidestep the straight thrust. The §<link;aif:aether#valkyrie_queen;Valkyrie Queen> can also parry and counter."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Twilight Forest's Giant Miner pauses with its pick raised before striking down. Up close it can sweep the handle across its body. Use §<link;aif:coil_step#use;Coiling Step> to dodge the slam and change direction to get back into range."
+        }
+      ]
+    },
+    {
+      "id": "repeats",
+      "title": "Repeated strikes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dread Ghouls in Ice and Fire alternate claws. The Hippocamtus from Cataclysm can thrust three times in succession. Watch for the next hit after dodging the first. Some contact attacks only animate on impact and give no advance warning."
+        }
+      ]
+    }
+  ]
+}

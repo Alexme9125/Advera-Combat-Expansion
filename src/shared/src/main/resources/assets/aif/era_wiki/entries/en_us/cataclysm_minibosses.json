@@ -1,0 +1,148 @@
+{
+  "id": "cataclysm_minibosses",
+  "category": "bosses",
+  "order": 50,
+  "title": "Cataclysm minibosses",
+  "summary": "Some minibosses pause between strikes. Watch for the last hit before closing in.",
+  "icon": "minecraft:amethyst_shard",
+  "tags": [
+    "Ender Golem",
+    "Ignited Revenant",
+    "Ignited Berserker",
+    "Amethyst Crab",
+    "Coral Golem",
+    "Coralssus",
+    "The Prowler",
+    "Kobolediator",
+    "Wadjet",
+    "Aptrgangr",
+    "Clawdian"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "In combat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some minibosses pause between strikes. Watch for the last hit before closing in."
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbers in parentheses show solo poise. See §<link;aif:bosses#party;party scaling> for multiplayer."
+        }
+      ]
+    },
+    {
+      "id": "ender_golem",
+      "title": "Ender Golem (205)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge the heavy punch and hit the arm. If void runes appear underfoot, leave their reach first."
+        }
+      ]
+    },
+    {
+      "id": "ignited_revenant",
+      "title": "Ignited Revenant (115)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Break the ring of shields with an axe and avoid the frontal breath. Move behind the shields to execute after a break."
+        }
+      ]
+    },
+    {
+      "id": "ignited_berserker",
+      "title": "Ignited Berserker (100)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stay clear of the spinning slashes and step in as the spin stops."
+        }
+      ]
+    },
+    {
+      "id": "amethyst_crab",
+      "title": "Amethyst Crab (245)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jump over the three shockwaves. Strike the claw just after the third slam. The crab rolls onto its side when broken. Victory awards §<link;aif:crystal_cadence#overview;Crystal Cadence>."
+        }
+      ]
+    },
+    {
+      "id": "coral_golem",
+      "title": "Coral Golem (155)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sidestep the fists and hit the elbow after the slam."
+        }
+      ]
+    },
+    {
+      "id": "coralssus",
+      "title": "Coralssus (220)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wait out the fourth impact, then strike the feet from the front."
+        }
+      ]
+    },
+    {
+      "id": "the_prowler",
+      "title": "The Prowler (240)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An electromagnetic pulse can disable it. Wait for the last sweep before attacking the saw from the side."
+        }
+      ]
+    },
+    {
+      "id": "kobolediator",
+      "title": "Kobolediator (225)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A downward chop follows the sweeps. Dodge it and attack from behind."
+        }
+      ]
+    },
+    {
+      "id": "wadjet",
+      "title": "Wadjet (190)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Avoid the steles. Attack from the side at close range as the spear retracts."
+        }
+      ]
+    },
+    {
+      "id": "aptrgangr",
+      "title": "Aptrgangr (190)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sidestep the grab and counter the miss. If it throws an ally, attack from the flank."
+        }
+      ]
+    },
+    {
+      "id": "clawdian",
+      "title": "Clawdian (270)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge the shielded charge, then attack from the side when the belly is exposed."
+        }
+      ]
+    }
+  ]
+}

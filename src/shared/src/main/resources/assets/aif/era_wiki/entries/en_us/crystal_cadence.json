@@ -1,0 +1,89 @@
+{
+  "id": "crystal_cadence",
+  "category": "skills",
+  "order": 90,
+  "title": "Crystal Cadence",
+  "summary": "Slam the ground with an axe, hammer or greatsword. All three hits remove 84 poise.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Identity",
+    "Cataclysm",
+    "Skill Book (Crystal Cadence)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the identity skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/crystal_cadence.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat the §<link;aif:cataclysm_minibosses#amethyst_crab;Amethyst Crab> in Cataclysm."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stand on the ground and press Combat Art §<key;key.aif.combat_art>. Tap again for each follow-up. Holding the key only starts the first slam. Count ticks from the first press, at 20 ticks per second."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Press",
+            "Hit tick",
+            "Poise",
+            "Stamina"
+          ],
+          "rows": [
+            [
+              "Start",
+              "10",
+              "30",
+              "3"
+            ],
+            [
+              "Ticks 16 to 21",
+              "22",
+              "18",
+              "1"
+            ],
+            [
+              "Ticks 28 to 33",
+              "34",
+              "36",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each slam hits up to 3 grounded targets ahead. All three cost 5 stamina in total and deal 2.5 times basic damage to a target hit by every slam. The 10-second cooldown starts on the first swing. Missing an input or running out of stamina ends the combo."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stay within range during the crab's triple slam. Jump at least two waves, take no damage from any of the three and win the fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

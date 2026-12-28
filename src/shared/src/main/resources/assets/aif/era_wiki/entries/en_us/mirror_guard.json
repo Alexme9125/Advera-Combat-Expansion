@@ -1,0 +1,60 @@
+{
+  "id": "mirror_guard",
+  "category": "skills",
+  "order": 50,
+  "title": "Mirror Guard",
+  "summary": "Return an incoming arrow or bolt in the direction of your crosshair.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Guard",
+    "The Twilight Forest",
+    "Skill Book (Mirror Guard)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the guard skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/mirror_guard.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat the §<link;aif:twilightforest#lich;Twilight Lich>. Learn Guard before reading this book."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Face the projectile with a weapon that can guard. Press Guard just before impact. During the first 4 ticks you can reflect one projectile. A successful return costs 2 stamina and starts a 2-second cooldown."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reflect ordinary arrows from hostile mobs, Lich bolts or the §<link;aif:aether#sun_spirit;Sun Spirit's ice crystals>. Player arrows, tipped arrows and piercing arrows cannot be reflected. Keep holding Guard to block melee attacks."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Return a bolt to the real Lich, remove a shield charge and win the fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

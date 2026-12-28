@@ -1,0 +1,60 @@
+{
+  "id": "silver_riposte",
+  "category": "skills",
+  "order": 60,
+  "title": "银翼还锋",
+  "summary": "挡住正面近战后，向前踏步反刺，削去 42 点韧性。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "防御",
+    "天境",
+    "技能书（银翼还锋）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "防御技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/silver_riposte.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败天境的§<link;aif:aether#valkyrie_queen;武神女王>。学习前需要先学会「防守」。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "手持单手剑、长剑或打刀，或双手持矛。开始防御后的前 5 刻内挡住正面的近战攻击，接下来 12 刻内按住前进并松开防御键。反刺会朝准星方向前进最多 1.6 格。"
+        },
+        {
+          "type": "paragraph",
+          "text": "格挡照常消耗耐力，反刺另耗 2 点，冷却 4 秒。反刺命中一个目标，造成 1.1 倍普攻伤害。受伤、离地或更换武器会失去反刺机会。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "等女王架剑落空，趁她收剑从侧后方击中她，再赢下战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

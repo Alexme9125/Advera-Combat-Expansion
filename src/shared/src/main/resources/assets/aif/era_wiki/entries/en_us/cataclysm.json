@@ -1,0 +1,125 @@
+{
+  "id": "cataclysm",
+  "category": "bosses",
+  "order": 40,
+  "title": "Cataclysm bosses",
+  "summary": "If a boss caps damage per hit, all hits in an execution share a limit of 2.5 times that cap. Defenses still apply to each hit.",
+  "icon": "minecraft:netherite_helmet",
+  "tags": [
+    "Netherite Monstrosity",
+    "Ender Guardian",
+    "Ignis",
+    "The Harbinger",
+    "The Leviathan",
+    "Ancient Remnant",
+    "Maledictus",
+    "Scylla"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "In combat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If a boss caps damage per hit, all hits in an execution share a limit of 2.5 times that cap. Defenses still apply to each hit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbers in parentheses show solo poise. See §<link;aif:bosses#party;party scaling> for multiplayer."
+        }
+      ]
+    },
+    {
+      "id": "netherite_monstrosity",
+      "title": "Netherite Monstrosity (540)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lure it away from lava. Strike the chest when the furnace runs dry, or hit the arm after a slam."
+        }
+      ]
+    },
+    {
+      "id": "ender_guardian",
+      "title": "Ender Guardian (350)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evade the gravity uppercut and strike back. The Guardian also loses poise when its helmet breaks."
+        }
+      ]
+    },
+    {
+      "id": "ignis",
+      "title": "Ignis (440)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hold your attack during the counter stance. Flank Ignis as it ends. After a break, follow the marker around the shield."
+        }
+      ]
+    },
+    {
+      "id": "the_harbinger",
+      "title": "The Harbinger (390)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use an electromagnetic pulse to disable it. If it begins firing its laser, dodge the beam and hit the cannon after it stops."
+        }
+      ]
+    },
+    {
+      "id": "the_leviathan",
+      "title": "The Leviathan (420)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evade the tongue grab, then strike the head as the tongue retracts. Swim to the marker after a break."
+        }
+      ]
+    },
+    {
+      "id": "ancient_remnant",
+      "title": "Ancient Remnant (465)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lead the charge into a wall for a larger poise loss. After a tail sweep, move behind it and strike the tail base."
+        }
+      ]
+    },
+    {
+      "id": "maledictus",
+      "title": "Maledictus (410)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge the grab and move in as the boss lands. Higher rage increases the bonus poise damage from this hit."
+        }
+      ]
+    },
+    {
+      "id": "scylla",
+      "title": "Scylla (405)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evade the chain and approach her anchor side. A melee hit there within 16 ticks of retraction counts toward the §<link;aif:tide_anchor#challenge;Tide Anchor challenge>. Defeating her awards §<link;aif:tide_anchor#overview;Tide Anchor>."
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "Related entries",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:cataclysm_minibosses#overview;Cataclysm minibosses> · §<link;aif:cataclysm_weapons#overview;Cataclysm weapon controls>"
+        }
+      ]
+    }
+  ]
+}

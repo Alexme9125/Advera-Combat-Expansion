@@ -1,0 +1,126 @@
+{
+  "id": "iceandfire",
+  "category": "bosses",
+  "order": 60,
+  "title": "Ice and Fire bosses",
+  "summary": "Hostile wild dragons use boss rules from stage 3 onward. Tamed dragons and dragon corpses are excluded.",
+  "icon": "minecraft:dragon_breath",
+  "tags": [
+    "Wild dragon stages",
+    "Fire Dragon",
+    "Ice Dragon",
+    "Lightning Dragon",
+    "Cyclops",
+    "Gorgon",
+    "Sea Serpent",
+    "Ice and Fire Hydra",
+    "Myrmex Queen"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "In combat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hostile wild dragons use boss rules from stage 3 onward. Tamed dragons and dragon corpses are excluded."
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbers in parentheses show solo poise. See §<link;aif:bosses#party;party scaling> for multiplayer."
+        }
+      ]
+    },
+    {
+      "id": "dragons",
+      "title": "Wild dragon stages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stage 3 dragons have 340 poise. Stage 4 raises it to 420 with one stagger mark. Stage 5 has 520 and two marks. Defeat any of them to earn §<link;aif:tail_sweep#overview;Dragon Tail Sweep>."
+        }
+      ]
+    },
+    {
+      "id": "fire_dragon",
+      "title": "Fire Dragon",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Move across the line of fire. Strike the head or neck within 24 ticks after the breath ends."
+        }
+      ]
+    },
+    {
+      "id": "ice_dragon",
+      "title": "Ice Dragon",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dodge the charged ice shot. Aim for the tail tip within 24 ticks after the frost breath stops."
+        }
+      ]
+    },
+    {
+      "id": "lightning_dragon",
+      "title": "Lightning Dragon",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wait for the third wing blast, then strike the wing root within 16 ticks."
+        }
+      ]
+    },
+    {
+      "id": "cyclops",
+      "title": "Cyclops (175)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shoot the eye to blind the Cyclops. Avoid the stomp and strike the legs. Victory awards §<link;aif:bone_wedge#overview;Bone Wedge>."
+        }
+      ]
+    },
+    {
+      "id": "gorgon",
+      "title": "Gorgon (120)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Avoid her gaze. Approach from the side after her petrifying stare ends and execute from behind after a break."
+        }
+      ]
+    },
+    {
+      "id": "sea_serpent",
+      "title": "Sea Serpent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sea Serpents have 90, 145 or 255 poise depending on maximum health. Ancient serpents have 255. Evade the splash and strike the neck during the dive."
+        }
+      ]
+    },
+    {
+      "id": "hydra",
+      "title": "Ice and Fire Hydra (285)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Focus on a single head and burn the severed neck. Head hits remove more poise than body hits."
+        }
+      ]
+    },
+    {
+      "id": "myrmex_queen",
+      "title": "Myrmex Queen (165)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This fight is available only on Forge 1.20.1. Evade the sting and strike the flank as the stinger withdraws."
+        }
+      ]
+    }
+  ]
+}

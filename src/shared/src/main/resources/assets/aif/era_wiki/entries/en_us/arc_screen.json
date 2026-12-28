@@ -1,0 +1,60 @@
+{
+  "id": "arc_screen",
+  "category": "skills",
+  "order": 130,
+  "title": "Arc Screen",
+  "summary": "Sidestep with an active saber to leave a screen that intercepts an ordinary arrow.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Dodge",
+    "Era weapons",
+    "Skill Book (Arc Screen)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the dodge skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/arc_screen.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Deal execution damage with a powered §<link;aif:era_weapons#sabers;Nano Saber or Quantum Saber> from Machinera. Learn Step first."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hold the active saber in your main hand with at least 1,600 FE. Step left or right on the ground to leave an arc between the start and end points for 1 second. Dual wielding still creates only one arc."
+        },
+        {
+          "type": "paragraph",
+          "text": "The step costs 3 stamina. The arc has a 5-second cooldown. It spends 800 FE only when it intercepts the first ordinary arrow from a hostile mob, then vanishes. Switching hands, powering down or running low on charge also ends it."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stop an arrow that would hit you or a teammate within its next 3 blocks of travel."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

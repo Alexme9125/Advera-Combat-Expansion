@@ -1,0 +1,74 @@
+{
+  "id": "skill_books",
+  "category": "skills",
+  "order": 10,
+  "title": "技能书与战技",
+  "summary": "战斗扩展的 12 本技能书通过战斗获得，不会随机掉落。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "史诗战斗",
+    "技能书",
+    "战技键",
+    "补领",
+    "挑战",
+    "技能槽"
+  ],
+  "item_bindings": [
+    "epicfight:skillbook"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "按获取途径查找",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "普通怪物 · §<link;aif:read_poise#overview;听劲> / §<link;aif:close_in#overview;追隙>",
+            "暮色森林 · §<link;aif:coil_step#overview;盘鳞步> / §<link;aif:mirror_guard#overview;镜返>",
+            "天境 · §<link;aif:silver_riposte#overview;银翼还锋> / §<link;aif:wind_catch#overview;借风>",
+            "灾变 · §<link;aif:tide_anchor#overview;回潮锚> / §<link;aif:crystal_cadence#overview;碎晶三叩>",
+            "冰与火 · §<link;aif:tail_sweep#overview;龙摆尾> / §<link;aif:bone_wedge#overview;楔骨>",
+            "纪元装备 · §<link;aif:prism_cut#overview;折光> / §<link;aif:arc_screen#overview;留弧>"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "每本书都有一项可选挑战。完成后技能页会显示标记，学技能之前也能完成。挑战不影响学习条件或技能强度。首领挑战还要赢下同一场战斗。"
+        }
+      ]
+    },
+    {
+      "id": "slots",
+      "title": "学习与装备",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "右键使用技能书，在史诗战斗的技能界面装备技能。战斗模式下才能发动。被动技能共用三个槽位，闪避和防御各占一槽，行动和属性也各占一槽。"
+        },
+        {
+          "type": "paragraph",
+          "text": "「镜返」和「银翼还锋」需要先学「防守」，「留弧」需要先学「跨步」。缺少前置技能时，书会留在手里。"
+        },
+        {
+          "type": "paragraph",
+          "text": "「回潮锚」「碎晶三叩」和「龙摆尾」共用属性槽，装备其中一招后按战技键 §<key;key.aif.combat_art> 发动。默认键为 V，可在按键设置中修改。"
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "多人奖励与补领",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "首领有技能书奖励时，造成伤害、成功防御或完成特定战斗动作都算参战。首领倒下时，留在同一维度且相距不超过 128 格的参战者各得一本。阵亡的参战者仍保留资格。只在旁边观看或让机器独自击杀不会得书。"
+        },
+        {
+          "type": "paragraph",
+          "text": "背包满时，腾出一格即可收到书。首本可以转赠。学会前若丢了书，可在下一场战斗中再次满足条件补领。补领的书仅限本人使用，已学会的技能不再发书。"
+        }
+      ]
+    }
+  ]
+}

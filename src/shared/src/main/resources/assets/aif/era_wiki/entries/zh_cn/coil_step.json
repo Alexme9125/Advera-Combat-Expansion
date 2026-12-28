@@ -1,0 +1,60 @@
+{
+  "id": "coil_step",
+  "category": "skills",
+  "order": 40,
+  "title": "盘鳞步",
+  "summary": "第一次闪避后改变方向，再踏出一步。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "闪避",
+    "暮色森林",
+    "技能书（盘鳞步）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "闪避技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/coil_step.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败暮色森林的§<link;aif:twilightforest#naga;娜迦>。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在地面按方向键和闪避键，消耗 3 点耐力，在 6 刻内移动 1.8 格。自起步算起，第 7 至 12 刻内转向至少 60°，再按闪避键，消耗 1 点耐力，最多移动 1.6 格。"
+        },
+        {
+          "type": "paragraph",
+          "text": "第一步的前 4 刻有闪避判定，第二步没有无敌时间。第一步后若出手攻击、受到打击或离地，就不能接第二步。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "躲过娜迦的红色冲撞，在冲撞结束后 1 秒内近战击中它的头部，并赢下这场战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

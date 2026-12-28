@@ -1,0 +1,60 @@
+{
+  "id": "close_in",
+  "category": "skills",
+  "order": 30,
+  "title": "追隙",
+  "summary": "朝可处决的目标突进最多 5 格。到位后再按普攻。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "行动",
+    "普通怪物",
+    "技能书（追隙）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "行动技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/close_in.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "首次§<link;aif:executions#overview;处决>造成伤害，或用远程攻击使普通怪物破韧。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "手持近战武器，瞄准已经露出的处决部位，按住前进并点按行动键。角色在 6 刻内前进最多 5 格，进入处决距离后停下。再按一次普攻发动处决。"
+        },
+        {
+          "type": "paragraph",
+          "text": "消耗 3 点耐力，冷却 5 秒。地面和水中都能用。突进时仍会受伤，处决倒计时也在继续。已在攻击距离内或队友仍有优先权时无法发动。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "从至少 5 格外射击使敌人破韧，再亲自处决同一目标。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

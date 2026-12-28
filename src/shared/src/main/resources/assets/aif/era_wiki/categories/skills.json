@@ -1,0 +1,10 @@
+{
+  "id": "skills",
+  "parent": "",
+  "order": 20,
+  "icon": "minecraft:enchanted_book",
+  "title": {
+    "zh_cn": "技能书",
+    "en_us": "Skill books"
+  }
+}

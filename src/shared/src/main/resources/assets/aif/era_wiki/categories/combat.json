@@ -1,0 +1,10 @@
+{
+  "id": "combat",
+  "parent": "",
+  "order": 10,
+  "icon": "minecraft:iron_sword",
+  "title": {
+    "zh_cn": "战斗入门",
+    "en_us": "Combat basics"
+  }
+}

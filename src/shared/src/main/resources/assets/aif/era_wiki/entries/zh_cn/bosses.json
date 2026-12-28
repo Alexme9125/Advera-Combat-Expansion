@@ -1,0 +1,61 @@
+{
+  "id": "bosses",
+  "category": "bosses",
+  "order": 10,
+  "title": "首领破韧与弱点",
+  "summary": "破韧后等弱点进入近战范围，再按地面普攻。",
+  "icon": "minecraft:dragon_head",
+  "tags": [
+    "首领",
+    "弱点",
+    "护盾",
+    "阶段保护",
+    "多人"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "看血条下方的提示",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "「待失衡」表示首领已破韧，处决部位还没到位。飞行首领会滑落，水中的首领可能侧翻。标记出现后靠近弱点，看到「近身普攻处决」再按一次地面普攻。水下也可以游近出手。"
+        },
+        {
+          "type": "paragraph",
+          "text": "弱点可达后才开始倒计时。前 1.5 秒由破韧者优先，全队每轮只能§<link;aif:executions#overview;处决>一次。「可追击」表示仍可攻击，但本轮处决机会已用掉。"
+        }
+      ]
+    },
+    {
+      "id": "party",
+      "title": "组队与转阶段",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "每轮开始时确定参战人数。每多一人，韧性上限增加单人值的 60%。例如娜迦单人有 150 点韧性，两人时为 240 点，四人时为 420 点。"
+        },
+        {
+          "type": "paragraph",
+          "text": "眩晕不一定会打空韧性。若破韧恰好遇到强制转阶段，下一阶段会留下 1 点韧性，需要再直接命中一次。"
+        }
+      ]
+    },
+    {
+      "id": "encounters",
+      "title": "按模组查找",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "§<link;aif:twilightforest#overview;暮色森林>有 8 场，六名幻影骑士合算一场。",
+            "§<link;aif:aether#overview;天境>的三座地牢各有一名首领。",
+            "灾变有§<link;aif:cataclysm#overview;8 名首领>和§<link;aif:cataclysm_minibosses#overview;11 名小首领>。",
+            "§<link;aif:iceandfire#overview;冰与火>在 Forge 1.20.1 有 8 场，NeoForge 1.21.1 社区版少了恐蚁女皇。"
+          ]
+        }
+      ]
+    }
+  ]
+}

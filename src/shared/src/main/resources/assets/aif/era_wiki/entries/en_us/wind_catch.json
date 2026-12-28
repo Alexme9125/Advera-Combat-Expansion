@@ -1,0 +1,60 @@
+{
+  "id": "wind_catch",
+  "category": "skills",
+  "order": 70,
+  "title": "Catch the Wind",
+  "summary": "Steer back toward a ledge after an enemy knocks you airborne.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Mobility",
+    "The Aether",
+    "Skill Book (Catch the Wind)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the mobility skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/wind_catch.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Kill a Zephyr in the Aether yourself."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Within 12 ticks of enemy knockback, wait for hit stun to end, then press a direction and tap Mobility. This cancels horizontal knockback and moves you up to 3 blocks in that direction, rising up to 0.6 blocks over 6 ticks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Costs 3 stamina and has a 6-second cooldown. You can use it once per launch. Jumping on your own does not qualify, and the move does not reset fall distance."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land on solid ground within 3 seconds of being blown away by a Zephyr, without riding, gliding or teleporting."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

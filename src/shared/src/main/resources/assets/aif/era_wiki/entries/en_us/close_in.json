@@ -1,0 +1,60 @@
+{
+  "id": "close_in",
+  "category": "skills",
+  "order": 30,
+  "title": "Close In",
+  "summary": "Advance up to 5 blocks toward an available execution, then press attack.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Mobility",
+    "Ordinary mobs",
+    "Skill Book (Close In)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the mobility skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/close_in.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Deal damage with an §<link;aif:executions#overview;execution> or break an ordinary mob's poise with a ranged attack."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hold a melee weapon and aim at the exposed execution point. Hold forward and tap Mobility. You advance up to 5 blocks in 6 ticks, stopping within reach. Press attack to execute."
+        },
+        {
+          "type": "paragraph",
+          "text": "Costs 3 stamina and has a 5-second cooldown. Works on land and in water. You can still take damage and the execution timer keeps running. It cannot start within reach or during an ally's priority period."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Break poise with a shot from at least 5 blocks away, then execute that target yourself."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

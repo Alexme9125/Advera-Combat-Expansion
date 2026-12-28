@@ -1,0 +1,74 @@
+{
+  "id": "skill_books",
+  "category": "skills",
+  "order": 10,
+  "title": "Skill books and combat arts",
+  "summary": "The expansion's 12 books come from specific combat feats. They do not drop at random.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Epic Fight",
+    "skill book",
+    "Combat Art",
+    "replacement",
+    "challenge",
+    "slots"
+  ],
+  "item_bindings": [
+    "epicfight:skillbook"
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Books by source",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Ordinary mobs · §<link;aif:read_poise#overview;Read Poise> / §<link;aif:close_in#overview;Close In>",
+            "The Twilight Forest · §<link;aif:coil_step#overview;Coiling Step> / §<link;aif:mirror_guard#overview;Mirror Guard>",
+            "The Aether · §<link;aif:silver_riposte#overview;Silver Riposte> / §<link;aif:wind_catch#overview;Catch the Wind>",
+            "Cataclysm · §<link;aif:tide_anchor#overview;Tide Anchor> / §<link;aif:crystal_cadence#overview;Crystal Cadence>",
+            "Ice and Fire · §<link;aif:tail_sweep#overview;Dragon Tail Sweep> / §<link;aif:bone_wedge#overview;Bone Wedge>",
+            "Era weapons · §<link;aif:prism_cut#overview;Prism Cut> / §<link;aif:arc_screen#overview;Arc Screen>"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each skill has an optional challenge. You can earn its mark on the skill page even before learning the skill. The mark does not affect requirements or power. Boss challenges also require victory in the same fight."
+        }
+      ]
+    },
+    {
+      "id": "slots",
+      "title": "Learning and equipping",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Right-click a book to learn its skill. Equip it in the Epic Fight skills menu and switch to battle mode to use it. You have three passive slots and one each for Dodge, Guard, Mobility and Identity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Learn Guard before Mirror Guard or Silver Riposte, and Step before Arc Screen. You keep the book if you lack its prerequisite."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tide Anchor, Crystal Cadence and Dragon Tail Sweep share the Identity slot. Equip one and press Combat Art §<key;key.aif.combat_art> to use it. You can change the default V binding in Controls."
+        }
+      ]
+    },
+    {
+      "id": "rewards",
+      "title": "Party rewards and replacements",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In fights that award books, you qualify by damaging the boss, defending successfully or performing an encounter action. When the boss dies, participants within 128 blocks in the same dimension each earn a book. Players who fell in the fight retain eligibility. Watching or leaving the entire kill to a machine earns no book."
+        },
+        {
+          "type": "paragraph",
+          "text": "If your inventory is full, free a slot to receive the book. You can give the first copy away. If you lose a book before learning the skill, repeat the feat in another fight for a personal replacement. Learned skills stop awarding books."
+        }
+      ]
+    }
+  ]
+}
