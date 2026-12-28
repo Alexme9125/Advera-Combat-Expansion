@@ -3,11 +3,11 @@
   "minVersion": "0.8",
   "package": "com.advera.aif.mixin",
   "compatibilityLevel": "JAVA_17",
-  "mixins": ["ManualQuakeMixin", "ManualWindMixin", "PoiseComboMixin", "PoiseHealthMixin", "PoiseIndicatorMixin", "PoiseMobMixin", "PoiseMotionMixin", "PoiseParryMixin", "PoiseStrikeMixin", "SaberChargeMixin", "SaberHitMixin", "SaberGuardMixin", "WeaponStrikeMixin", "CataclysmLeftClickMixin", "PoiseSprayMixin", "PoiseScepterMixin",
+  "mixins": ["ManualQuakeMixin", "ManualWindMixin", "PoiseComboMixin", "PoiseHealthMixin", "PoiseIndicatorMixin", "PoiseMobMixin", "PoiseMotionMixin", "PoiseParryMixin", "PoiseStrikeMixin", "SaberChargeMixin", "SaberEquipmentMixin", "SaberHitMixin", "SaberGuardMixin", "WeaponStrikeMixin", "CataclysmLeftClickMixin", "PoiseSprayMixin", "PoiseScepterMixin",
     "CatUseMixin", "CatReleaseMixin", "CatForgeMixin", "CatCoreMixin", "CatPulseMixin", "CatTendonMixin", "CatEffectMixin", "CatSpearMixin", "CatChargeMixin",
     "AetherTeleportMixin", "AetherThunderMixin", "ForestCommitMixin", "DragonAttackHoldMixin", "DragonBreathHoldMixin", "HuntCapMixin", "HuntDefenseMixin", "HuntPartMixin", "HuntSignalMixin", "HuntStrikeMixin","HuntLandingMixin", "RealmDeathMixin", "RealmHydraHeadMixin", "RealmHydraMixin", "RealmIceMixin", "RealmKnightMixin","BossRealmKnightHomeMixin", "RealmLichMixin", "RealmLungeMixin", "RealmMinoMixin", "RealmNagaMixin", "RealmQueenMixin", "RealmSegmentMixin", "RealmShootMixin", "RealmSliderMixin", "RealmSnowMixin", "RealmSunMixin"],
   "client": ["ManualCoverMixin", "ManualPageMixin", "LivingModelMixin", "GhostRendererMixin", "PoiseArmatureMixin", "CatSkillPoseMixin",
-    "CatInputMixin", "CatInteractionMixin", "CatAttackMixin", "BladeFrameMixin", "BladeTrailMixin", "SaberProjectionMixin", "SwingTrailMixin", "GatlingBeamMixin", "BladeShieldMixin",
+    "CatInputMixin", "CatInteractionMixin", "SaberUseMixin", "CatAttackMixin", "BladeFrameMixin", "BladeTrailMixin", "SaberProjectionMixin", "SwingTrailMixin", "GatlingBeamMixin", "BladeShieldMixin",
     "AetherWingMixin", "MotionBossMixin", "MotionFrameMixin", "MotionImpactMixin", "MotionPartMixin", "MotionHeadMixin", "BossHudMixin", "BossHudCatMixin"],
   "injectors": { "defaultRequire": 1 }
 }

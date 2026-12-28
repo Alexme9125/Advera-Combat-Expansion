@@ -140,6 +140,14 @@ public final class PoiseHits {
         return tag.getBoolean("mhera_saber_red") ? SaberLight.RED : SaberLight.BLUE;
     }
 
+    static boolean chargeOnly(ItemStack before, ItemStack after) {
+        var a = before.copy();
+        var b = after.copy();
+        a.removeTagKey("mhera_fe");
+        b.removeTagKey("mhera_fe");
+        return ItemStack.matches(a, b);
+    }
+
     static boolean powered(ItemStack stack) {
         var tag = stack.getTag();
         return tag != null

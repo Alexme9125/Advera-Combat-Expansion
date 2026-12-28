@@ -49,6 +49,7 @@ public final class BossHudEvents {
 
     private static void input(net.neoforged.neoforge.client.event.ClientTickEvent.Post event) {
 
+        SaberInput.tick();
         ManualKeys.tick();
     }
 

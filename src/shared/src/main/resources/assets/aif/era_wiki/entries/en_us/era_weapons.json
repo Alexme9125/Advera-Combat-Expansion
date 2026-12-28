@@ -36,6 +36,10 @@
       "blocks": [
         {
           "type": "paragraph",
+          "text": "If Guard and Use Item share the right mouse button, hold it to guard in combat mode. Sneak first, then right-click to switch the blade on or off. Each press toggles the saber once. When dual wielding, the main hand takes priority. Outside combat mode or with a separate guard key, right-click as usual."
+        },
+        {
+          "type": "paragraph",
           "text": "Both Machinera sabers use one-handed sword moves. Poise damage uses the energy blade values when switched on with at least 1,600 FE, and tool values otherwise. Deal execution damage with an active saber to earn §<link;aif:arc_screen#overview;Arc Screen>."
         },
         {

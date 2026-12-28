@@ -1,5 +1,6 @@
 package com.advera.aif;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.ItemStack;
 
 /** Blade palette and endpoints in model pixels, measured from the item origin. */
@@ -17,6 +18,23 @@ public enum SaberLight {
         this.rim = rim;
         this.root = root / 16;
         this.tip = tip / 16;
+    }
+
+    /** Includes inactive blades, which use the same control to switch on. */
+    public static boolean isSaber(ItemStack stack) {
+        if (stack.isEmpty()) return false;
+        var id = BuiltInRegistries.ITEM.getKey(stack.getItem());
+        return id != null
+                && id.getNamespace().equals("mhera")
+                && (id.getPath().equals("quantum_saber") || id.getPath().equals("nano_saber"));
+    }
+
+    /** Compare equipment snapshots without treating an FE update as a weapon swap. */
+    public static boolean chargeOnly(ItemStack before, ItemStack after) {
+        return before.getItem() == after.getItem()
+                && isSaber(before)
+                && !ItemStack.matches(before, after)
+                && PoiseHits.chargeOnly(before, after);
     }
 
     /** Only a lit quantum saber selects a quantum execution. Old stacks default to blue. */

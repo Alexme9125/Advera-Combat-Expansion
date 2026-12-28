@@ -155,6 +155,16 @@ public final class PoiseHits {
                 : SaberLight.BLUE;
     }
 
+    static boolean chargeOnly(ItemStack before, ItemStack after) {
+        var charge = BuiltInRegistries.DATA_COMPONENT_TYPE.get(ResourceLocation.parse("mhera:fe"));
+        if (charge == null) return false;
+        var a = before.copy();
+        var b = after.copy();
+        a.remove(charge);
+        b.remove(charge);
+        return ItemStack.matches(a, b);
+    }
+
     static boolean powered(ItemStack stack) {
         var components = BuiltInRegistries.DATA_COMPONENT_TYPE;
         var active = components.get(SABER_ACTIVE);

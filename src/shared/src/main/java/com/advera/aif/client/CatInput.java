@@ -1,6 +1,7 @@
 package com.advera.aif.client;
 
 import com.advera.aif.CatSkill;
+import com.advera.aif.SaberLight;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.phys.HitResult;
@@ -21,15 +22,20 @@ public final class CatInput {
         if (player == null || player.isSpectator() || !player.isAlive()) return false;
         CatSkill main = CatSkill.of(player.getMainHandItem()),
                 off = CatSkill.of(player.getOffhandItem());
-        if (main == null && off == null
+        boolean saber =
+                SaberLight.isSaber(player.getMainHandItem())
+                        || SaberLight.isSaber(player.getOffhandItem());
+        if (main == null && off == null && !saber
                 || !InputManager.isBoundToSamePhysicalInput(
                         MinecraftInputAction.USE, EpicFightInputAction.GUARD)) return false;
         var patch = EpicFightCapabilities.getEntityPatch(player, LocalPlayerPatch.class);
-        if (patch == null
-                || !patch.isEpicFightMode()
-                || !patch.getEntityState().canUseItem()
-                || patch.getEntityState().movementLocked()
-                || PoiseClient.isExecuting(player)) return false;
+        if (patch == null || !patch.isEpicFightMode()) return false;
+        boolean canUse =
+                patch.getEntityState().canUseItem()
+                        && !patch.getEntityState().movementLocked()
+                        && !PoiseClient.isExecuting(player);
+        if (saber && SaberInput.switching(canUse)) return true;
+        if (!canUse || main == null && off == null) return false;
         if (player.isUsingItem()) return CatSkill.of(player.getUseItem()) != null;
         if (main != null && main.paired())
             return main == off
