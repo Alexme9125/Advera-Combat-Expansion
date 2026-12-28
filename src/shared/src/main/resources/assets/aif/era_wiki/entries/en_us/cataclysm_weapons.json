@@ -42,7 +42,8 @@
             "Soul Render normally dashes toward your aim. Sneak on release to summon phantom halberds around you.",
             "Ceraunus normally throws the anchor. Sneak on release to send out four waves in a fan.",
             "The Wither Assault Shoulder Weapon fires a missile. Sneak on release to launch a grenade.",
-            "Raise the Bulwark of the Flame and release while sneaking to charge. This move is unavailable while gliding."
+            "Raise the Bulwark of the Flame and release while sneaking to charge. This move is unavailable while gliding.",
+            "Charge the Gauntlet of Bulwark for at least 20 ticks and release to charge forward. Sneak on release to keep the full-charge blast without charging. Charging is unavailable while gliding."
           ]
         }
       ]
