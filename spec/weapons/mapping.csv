@@ -33,6 +33,7 @@ twilightforest,both,shield,native,shield,knightmetal_shield
 twilightforest,both,axe,steel,native+steel,block_and_chain
 twilightforest,both,sword,gem,ice,ice_sword
 twilightforest,both,sword,fragile,glass,glass_sword
+twilightforest,neoforge,sword,sweep,wood,stale_bread
 twilightforest,both,greatsword,giant,steel,giant_sword
 twilightforest,both,pickaxe,giant,steel,giant_pickaxe
 twilightforest,both,bow,ranged,bow,triple_bow seeker_bow ice_bow ender_bow
@@ -159,3 +160,4 @@ iceandfire,both,greatsword,giant,steel,troll_weapon_column
 iceandfire,both,greatsword,giant,forest,troll_weapon_column_forest
 iceandfire,both,greatsword,giant,ice,troll_weapon_column_frost
 iceandfire,both,bow,native,native,gorgon_head pixie_wand cockatrice_scepter stymphalian_feather_bundle lich_staff siren_flute
+avera,both,sword,sweep,radiant,radiant_copper_sword

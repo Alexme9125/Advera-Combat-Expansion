@@ -13,13 +13,14 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 MAPPING = ROOT / 'spec' / 'weapons' / 'mapping.csv'
 PACKS = {'forge': (15, 15), 'neoforge': (48, 34)}
-MODS = {'twilightforest', 'aether', 'cataclysm', 'iceandfire', 'mhera'}
+MODS = {'twilightforest', 'aether', 'cataclysm', 'iceandfire', 'mhera', 'avera'}
 # Epic Fight modifiers are added to a combatant's base stats. Do not assign vanilla
 # damage, speed, reach or cooldown here: these are already defined by the source items.
 # Each profile gives (impact, armor penetration %, additional strikes).
 VALUES = {
     'sword':    {'light': (.55, 0, 1), 'steel': (.9, 0, 1), 'gem': (1.15, 5, 1),
-                 'heavy': (1.3, 10, 1), 'energy': (.95, 0, 1), 'fragile': (.3, 0, 0)},
+                 'heavy': (1.3, 10, 1), 'energy': (.95, 0, 1), 'fragile': (.3, 0, 0),
+                 'sweep': (0, 0, 1)},
     'axe':      {'light': (.9, 8, 0), 'steel': (1.25, 18, 0), 'gem': (1.6, 26, 0),
                  'heavy': (1.9, 32, 0), 'hammer': (2.65, 26, 0), 'powered': (1.6, 20, 0)},
     'pickaxe':  {'light': (.45, 5, 0), 'steel': (.6, 12, 0), 'gem': (.7, 18, 0),
@@ -55,9 +56,11 @@ COLORS = {
 EDGES = {'dagger': .56, 'sword': .97, 'longsword': 1.23, 'greatsword': 1.52,
          'axe': .88, 'pickaxe': .88, 'spear': 1.55, 'trident': 1.25,
          'hoe': .84, 'shovel': .87, 'fist': .42}
-# These vanilla subclasses already have Epic Fight capabilities. Only supply a skin.
+# Tools only need skins. The sword also needs a capability for its second melee target.
 # The radiant trident inherits both its renderer and its trail from TridentItem.
-RADIANT = ('sword', 'axe', 'pickaxe', 'shovel', 'hoe')
+RADIANT_TOOLS = ('axe', 'pickaxe', 'shovel', 'hoe')
+INHERITED = {'avera:radiant_copper_' + kind
+             for kind in (*RADIANT_TOOLS, 'bow', 'crossbow', 'trident')}
 SABERS = {'mhera:nano_saber', 'mhera:quantum_saber'}
 KEY = re.compile('[a-z0-9_]+')
 SKINS = {'native', 'switch', 'shield', 'beam', 'gun', 'bow'} | set(COLORS)
@@ -146,8 +149,16 @@ def inventory(platform):
                     display['transforms'] = {hand: {'Tool_R': hold, 'Tool_L': hold}
                                              for hand in ('mainhand', 'offhand')}
                 entries[key] = (weapon(kind, profile), display, style)
-    for item in ['nano_saber', 'quantum_saber']:
-        check(entries['mhera:' + item][0]['type'] == 'epicfight:sword', item)
+    swords = SABERS | {'avera:radiant_copper_sword'}
+    if platform == 'neoforge':
+        swords.add('twilightforest:stale_bread')
+    for key in swords:
+        check(entries[key][0]['type'] == 'epicfight:sword', key)
+    # Epic Fight starts at one target. Only the fragile glass sword is single-target.
+    for key, (cap, _, _) in entries.items():
+        if cap['type'] == 'epicfight:sword':
+            extra = 0 if key == 'twilightforest:glass_sword' else 1
+            check(cap['attributes']['common']['max_strikes'] == extra, f'Wrong strike count: {key}')
     # Treat the knife like the ice bomb. Its owning mod handles the instant throw.
     check(entries['aether:lightning_knife'] == entries['twilightforest:ice_bomb'],
           'The lightning knife must not gain dagger attacks or a melee trail')
@@ -167,7 +178,7 @@ def files(platform, entries):
         yield pack / 'pack.mcmeta', {'pack': {'pack_format': fmt, 'description': 'Advera Combat Expansion'}}
     yield data / 'index.json', {key: cap['type'] for key, (cap, _, _) in entries.items()}
     skins = {key: (display, style) for key, (_, display, style) in entries.items() if display}
-    for kind in RADIANT:
+    for kind in RADIANT_TOOLS:
         key = 'avera:radiant_copper_' + kind
         check(key not in entries, key)
         skins[key] = (skin(kind, 'radiant'), 'radiant')
@@ -251,7 +262,7 @@ def audit(jar, mod, entries):
             for value in json.loads(lib.read(file))['values']:
                 key = value if isinstance(value, str) else value['id']
                 if key.startswith(mod + ':'):
-                    check(key in entries, f'{jar.name} {file} unmapped: {key}')
+                    check(key in entries or key in INHERITED, f'{jar.name} {file} unmapped: {key}')
 
 
 def main():

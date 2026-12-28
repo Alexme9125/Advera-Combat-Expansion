@@ -16,7 +16,7 @@ CAT = ROOT / 'spec' / 'mobs'
 sys.path.insert(0, str(CAT))
 from motion_schema import attacks
 
-EXPECTED = {20: (85,153,195,198), 21:(80,141,181,184)}
+EXPECTED = {20: (85,153,196,198), 21:(80,141,183,185)}
 EXCLUDE = {
     'twilightforest': 'naga lich minoshroom hydra knight_phantom ur_ghast alpha_yeti snow_queen plateau_boss',
     'aether': 'slider valkyrie_queen sun_spirit',
@@ -279,7 +279,7 @@ def check_jar(version):
         expected_trails = {key for key, preset in types.items()
                            if preset not in ('epicfight:bow', 'epicfight:crossbow', 'epicfight:shield')}
         expected_trails.update('avera:radiant_copper_' + kind
-                               for kind in ('sword', 'axe', 'pickaxe', 'shovel', 'hoe'))
+                               for kind in ('axe', 'pickaxe', 'shovel', 'hoe'))
         expected_trails -= {'mhera:nano_saber', 'mhera:quantum_saber'}
         found = set()
         for key, style in json.loads(archive.read('aif_skins/index.json')).items():

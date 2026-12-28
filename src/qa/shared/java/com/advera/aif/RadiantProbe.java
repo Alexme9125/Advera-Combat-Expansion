@@ -67,6 +67,7 @@ final class RadiantProbe {
     private final Map<BlockPos, BlockState> blocks = new LinkedHashMap<>();
     private Trial trial = Trial.IRON;
     private Mob victim;
+    private Mob left, right;
     private int elapsed, firstHit, checks, failures;
     private float startHealth,
             expectedMelee,
@@ -157,7 +158,7 @@ final class RadiantProbe {
     private void restore() {
         // Cancel an in-flight test shot as well if the operator used aifqa clear.
         RadiantWaves.leave(player);
-        if (victim != null) victim.discard();
+        discardTargets();
         blocks.forEach(level::setBlockAndUpdate);
         equipment.forEach(player::setItemSlot);
         if (player.isRemoved()) return;
@@ -228,23 +229,39 @@ final class RadiantProbe {
         if (trial == Trial.VANILLA) patch.toVanillaMode(true);
         else patch.toEpicFightMode(true);
 
-        victim = EntityType.HUSK.create(level);
-        if (victim == null) throw new IllegalStateException("no husk type");
-        victim.setNoAi(true);
-        victim.setPersistenceRequired();
-        victim.getAttribute(Attributes.MAX_HEALTH).setBaseValue(HEALTH);
-        victim.getAttribute(Attributes.KNOCKBACK_RESISTANCE).setBaseValue(1);
-        // Remove the husk's natural armor so melee has a known unmodified control value.
-        victim.getAttribute(Attributes.ARMOR).setBaseValue(0);
-        victim.setHealth(HEALTH);
-        place();
-        if (!level.addFreshEntity(victim)) throw new IllegalStateException("husk spawn denied");
+        victim = spawn(0);
+        if (trial == Trial.MELEE) {
+            left = spawn(-.75);
+            right = spawn(.75);
+        }
     }
 
-    private void place() {
+    private Mob spawn(double offset) {
+        var husk = EntityType.HUSK.create(level);
+        if (husk == null) throw new IllegalStateException("no husk type");
+        husk.setNoAi(true);
+        husk.setPersistenceRequired();
+        husk.getAttribute(Attributes.MAX_HEALTH).setBaseValue(HEALTH);
+        husk.getAttribute(Attributes.KNOCKBACK_RESISTANCE).setBaseValue(1);
+        // Remove the husk's natural armor so melee has a known unmodified control value.
+        husk.getAttribute(Attributes.ARMOR).setBaseValue(0);
+        husk.setHealth(HEALTH);
+        place(husk, offset);
+        if (!level.addFreshEntity(husk)) throw new IllegalStateException("husk spawn denied");
+        return husk;
+    }
+
+    private void discardTargets() {
+        if (victim != null) victim.discard();
+        if (left != null) left.discard();
+        if (right != null) right.discard();
+        victim = left = right = null;
+    }
+
+    private void place(Mob target, double offset) {
         double range = trial == Trial.MELEE ? 1.58 : 6;
-        victim.moveTo(player.getX(), Y, player.getZ() + range, 180, 0);
-        victim.setDeltaMovement(Vec3.ZERO);
+        target.moveTo(player.getX() + offset, Y, player.getZ() + range, 180, 0);
+        target.setDeltaMovement(Vec3.ZERO);
     }
 
     private void swing(int index) {
@@ -252,7 +269,12 @@ final class RadiantProbe {
         if (!victim.isAlive() || Math.abs(player.getX() - X) > 1 || Math.abs(player.getZ() - Z) > 3)
             throw new IllegalStateException("attacker or husk outside test lane");
         // EF clients can step forward during a combo. Reset range between swings only.
-        place();
+        place(victim, 0);
+        if (trial == Trial.MELEE) {
+            place(left, -.75);
+            place(right, .75);
+            check(patch.getMaxStrikes(InteractionHand.MAIN_HAND) == 2, "melee target limit");
+        }
         player.setYRot(0);
         player.setXRot(0);
         player.setYHeadRot(0);
@@ -350,6 +372,14 @@ final class RadiantProbe {
                 Math.abs(damage - expected) < .01f,
                 "damage expected=" + expected + " actual=" + damage);
         check(poise == (trial == Trial.MELEE ? 86 : 100), "poise=" + poise);
+        if (trial == Trial.MELEE) {
+            // The centre takes melee plus the wave. Exactly one neighbour takes melee alone.
+            float a = HEALTH - left.getHealth(), b = HEALTH - right.getHealth();
+            Fighters.LOG.info("[AIF_RADIANT] melee left={} centre={} right={}", a, damage, b);
+            check(
+                    Math.min(a, b) == 0 && Math.abs(Math.max(a, b) - expectedMelee) < .01f,
+                    "side damage left=" + a + " right=" + b);
+        }
         // At six blocks even a point on the leading edge needs five advances. Server-end
         // events may advance the first step on the issuing tick, hence a lower bound of four.
         if (trial != Trial.MELEE && expected > 0)
@@ -383,8 +413,7 @@ final class RadiantProbe {
             }
             if (index == trial.waves.length) {
                 patch.setAttackTarget(null);
-                victim.discard();
-                victim = null;
+                discardTargets();
                 if (trial == Trial.VANILLA) return true;
                 trial = Trial.values()[trial.ordinal() + 1];
                 elapsed = 0;

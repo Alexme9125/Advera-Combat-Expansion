@@ -35,6 +35,7 @@
   "twilightforest:block_and_chain": "epicfight:axe",
   "twilightforest:ice_sword": "epicfight:sword",
   "twilightforest:glass_sword": "epicfight:sword",
+  "twilightforest:stale_bread": "epicfight:sword",
   "twilightforest:giant_sword": "epicfight:greatsword",
   "twilightforest:giant_pickaxe": "epicfight:pickaxe",
   "twilightforest:triple_bow": "epicfight:bow",
@@ -179,5 +180,6 @@
   "iceandfire:cockatrice_scepter": "epicfight:bow",
   "iceandfire:stymphalian_feather_bundle": "epicfight:bow",
   "iceandfire:lich_staff": "epicfight:bow",
-  "iceandfire:siren_flute": "epicfight:bow"
+  "iceandfire:siren_flute": "epicfight:bow",
+  "avera:radiant_copper_sword": "epicfight:sword"
 }

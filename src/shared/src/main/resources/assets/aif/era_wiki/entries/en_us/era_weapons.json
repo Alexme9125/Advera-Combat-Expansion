@@ -22,7 +22,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Requires a version of Advera with the Radiant Copper Sword. Each basic attack sends a wave up to 12 blocks, dealing 4 magic damage to the first target. The melee hit and wave can hit the same enemy, but the wave does not remove poise again. Executions launch no waves."
+          "text": "Requires a version of Advera with the Radiant Copper Sword. In battle mode, a basic swing can hit up to 2 enemies in melee. The wave travels up to 12 blocks and deals 4 magic damage only to the first target it hits. The blade and the wave can hit the same enemy, but only the blade reduces poise. Executions launch no waves."
         },
         {
           "type": "paragraph",
