@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:pickaxe",
+  "attributes": {
+    "common": {
+      "impact": 0.6,
+      "armor_negation": 12,
+      "max_strikes": 0
+    }
+  }
+}

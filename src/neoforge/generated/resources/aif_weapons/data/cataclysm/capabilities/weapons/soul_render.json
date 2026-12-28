@@ -1,0 +1,15 @@
+{
+  "type": "epicfight:spear",
+  "attributes": {
+    "one_hand": {
+      "impact": 2.5,
+      "armor_negation": 20,
+      "max_strikes": 1
+    },
+    "two_hand": {
+      "impact": 2.2,
+      "armor_negation": 8,
+      "max_strikes": 3
+    }
+  }
+}

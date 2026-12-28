@@ -1,0 +1,1878 @@
+[
+  {
+    "id": "adherent",
+    "versions": [20, 21],
+    "mode": "ranged",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 10,
+    "cooldown": 60,
+    "impact": 1.05,
+    "moves": [
+      {
+        "name": "verdant_invocation",
+        "style": "CAST",
+        "windup": 15,
+        "active": 2,
+        "recovery": 14,
+        "yaw": 0,
+        "pitch": -7,
+        "roll": 0,
+        "lunge": 0.065,
+        "bones": {
+          "right_arm": [-115, 31, 26, -83, -19, -13],
+          "left_arm": [-115, -31, -26, -83, 19, 13],
+          "right_sleeve": [12, 0, 8, -7, -1, -5],
+          "left_sleeve": [12, 0, -8, -7, 1, 5],
+          "head": [-14, 0, 0, 9, 0, 0]
+        }
+      }
+    ],
+    "note": "信徒抬臂展袖，双手向中间收拢放出自然法束。施法时身体略向后仰。"
+  },
+  {
+    "id": "armored_giant",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 4.08,
+    "cooldown": 36,
+    "impact": 2.7,
+    "moves": [
+      {
+        "name": "ridge_sweep",
+        "style": "SWEEP",
+        "windup": 15,
+        "active": 4,
+        "recovery": 15,
+        "yaw": -33,
+        "pitch": -4,
+        "roll": 4,
+        "lunge": 0.24,
+        "bones": {
+          "right_arm": [-72, 66, 27, -49, -49, -8],
+          "left_arm": [-53, 23, -4, 14, -23, -31],
+          "body": [1, 14, 0, 5, -11, -1],
+          "head": [3, 18, 0, -2, -13, 4],
+          "right_leg": [11, 0, 0, -15, 4, 0],
+          "left_leg": [-10, 2, 0, 11, -5, 0]
+        }
+      },
+      {
+        "name": "iron_descent",
+        "style": "CRUSH",
+        "windup": 16,
+        "active": 3,
+        "recovery": 15,
+        "yaw": 16,
+        "pitch": -13,
+        "roll": -4,
+        "lunge": 0.25,
+        "bones": {
+          "right_arm": [-125, -33, -13, -34, 21, 14],
+          "left_arm": [-19, -36, -32, -50, -8, -9],
+          "body": [-5, -11, 1, 9, 12, 0],
+          "head": [8, -13, 1, 9, 10, 1],
+          "left_leg": [13, -6, -5, -17, 5, -7],
+          "right_leg": [-10, 6, 6, 14, 0, 5]
+        }
+      }
+    ],
+    "note": "武装巨人以巨剑横扫，接一记反向斜劈。重甲和巨剑的渲染比例不变。"
+  },
+  {
+    "id": "blockchain_goblin",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 6.48,
+    "cooldown": 100,
+    "impact": 1.8,
+    "signal": "isThrowing",
+    "moves": [
+      {
+        "name": "chain_cast",
+        "style": "CAST",
+        "windup": 4,
+        "active": 3,
+        "recovery": 10,
+        "yaw": -19,
+        "pitch": -3,
+        "roll": 8,
+        "lunge": 0.06,
+        "bones": {
+          "right_arm": [-18, 21, 16, 36, -19, -6],
+          "left_arm": [5, -12, -9, 18, -17, -22],
+          "head": [8, 11, -7, -4, -11, 3],
+          "body": [-2, 14, 2, 6, -11, -1]
+        }
+      },
+      {
+        "name": "chain_orbit",
+        "style": "SWEEP",
+        "secondary": "isSwingingChain",
+        "windup": 7,
+        "active": 7,
+        "recovery": 9,
+        "yaw": -17,
+        "pitch": 3,
+        "roll": 5,
+        "lunge": 0.025,
+        "bones": {
+          "right_arm": [-8, 34, 15, 9, -39, -3],
+          "left_arm": [7, -17, -26, 11, 22, -8],
+          "body": [-2, 18, 2, 3, -14, -2],
+          "head": [3, 12, -5, -2, -14, 4],
+          "right_leg": [7, 6, 4, -11, -9, 0],
+          "left_leg": [-8, 3, 0, 10, 5, -3]
+        }
+      }
+    ],
+    "note": "链锤哥布林远投时拧肩甩臂，贴身时顺着锤头的旋转方向转腰、换步。保留分体碰撞、反弹和收链。"
+  },
+  {
+    "id": "carminite_broodling",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.59,
+    "cooldown": 19,
+    "impact": 0.71,
+    "moves": [
+      {
+        "name": "brood_spring",
+        "style": "POUNCE",
+        "windup": 6,
+        "active": 2,
+        "recovery": 9,
+        "yaw": -9,
+        "pitch": 11,
+        "roll": 5,
+        "lunge": 0.185,
+        "bones": {
+          "head": [13, 7, -4, -19, -9, 0],
+          "body1": [-24, 0, 0, 8, 0, 0],
+          "right_front_leg": [-16, 9, 29, 8, -18, -8],
+          "left_front_leg": [-9, -9, -21, 4, 21, 7],
+          "right_hind_leg": [0, 19, -12, 0, -9, 11],
+          "left_hind_leg": [0, -19, 12, 0, 9, -11]
+        }
+      }
+    ],
+    "variant": {
+      "name": "brood_scissor",
+      "style": "RAKE",
+      "windup": 5,
+      "active": 2,
+      "recovery": 10,
+      "yaw": 18,
+      "pitch": 2,
+      "roll": 7,
+      "lunge": 0.096,
+      "bones": {
+        "head": [-7, -16, 0, 12, 18, 3],
+        "body1": [7, -8, 4, -5, 10, -3],
+        "right_front_leg": [-10, 27, 35, 5, -32, -14],
+        "left_front_leg": [-5, -7, -16, 3, 17, 8]
+      }
+    },
+    "note": "砷铅铁雏虫提腹弓背，两只前足连续收拢。沿用集群蜘蛛的随机判定，不给它增加骑手。"
+  },
+  {
+    "id": "carminite_ghastguard",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 64,
+    "cooldown": 120,
+    "impact": 1.75,
+    "signal": "getAttackTimer",
+    "moves": [
+      {
+        "name": "citadel_salvo",
+        "style": "CAST",
+        "windup": 37,
+        "active": 3,
+        "recovery": 17,
+        "yaw": 2,
+        "pitch": -7,
+        "roll": 1,
+        "lunge": 0.08,
+        "bones": {
+          "body": [-4, 0, 0, 5, 0, 0],
+          "tentacle_0": [-25, 0, -17, 23, 0, 16],
+          "tentacle_1": [-27, 0, 0, 25, 0, 0],
+          "tentacle_2": [-25, 0, 17, 23, 0, -16],
+          "tentacle_3": [0, 0, -23, 0, 0, 18],
+          "tentacle_5": [0, 0, 23, 0, 0, -18],
+          "tentacle_6": [24, 0, -15, -19, 0, 11],
+          "tentacle_7": [26, 0, 0, -23, 0, 0],
+          "tentacle_8": [24, 0, 15, -19, 0, -11]
+        }
+      }
+    ],
+    "note": "砷铅铁恶魂守卫蓄力时向内收拢触须，吐出火球时摊开。保留警告声和原生射击条件。"
+  },
+  {
+    "id": "carminite_ghastling",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 64,
+    "cooldown": 120,
+    "impact": 1.16,
+    "signal": "getAttackTimer",
+    "moves": [
+      {
+        "name": "spire_flick",
+        "style": "CAST",
+        "windup": 36,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -9,
+        "pitch": -4,
+        "roll": 9,
+        "lunge": 0.065,
+        "bones": {
+          "body": [-3, 6, -5, 3, -7, 4],
+          "tentacle_0": [17, 0, -24, -18, 0, 14],
+          "tentacle_2": [13, 0, -16, -15, 0, 21],
+          "tentacle_4": [-4, 0, -20, 16, 0, 23],
+          "tentacle_6": [-12, 0, -22, 19, 0, 16],
+          "tentacle_8": [-19, 0, -26, 13, 0, 14]
+        }
+      }
+    ],
+    "note": "砷铅铁恶灵歪头蓄力，触须斜向甩回。原有召唤关系、瞄准与火球逻辑不变。"
+  },
+  {
+    "id": "carminite_golem",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "golem",
+    "speed": 1,
+    "reach": 2.46,
+    "cooldown": 30,
+    "impact": 2.3,
+    "moves": [
+      {
+        "name": "piston_lift",
+        "style": "BASH",
+        "windup": 11,
+        "active": 3,
+        "recovery": 14,
+        "yaw": 0,
+        "pitch": 11,
+        "roll": 0,
+        "lunge": 0.17,
+        "bones": {
+          "right_arm": [34, 15, 14, -9, -5, 4],
+          "left_arm": [34, -15, -14, -9, 5, -4],
+          "head": [20, 0, 0, -10, 0, 0],
+          "right_leg": [12, 0, 2, -17, 0, 0],
+          "left_leg": [-12, 0, -2, 15, 0, 0]
+        }
+      },
+      {
+        "name": "iron_buffer",
+        "style": "SWEEP",
+        "windup": 12,
+        "active": 3,
+        "recovery": 13,
+        "yaw": -24,
+        "pitch": -4,
+        "roll": 8,
+        "lunge": 0.21,
+        "bones": {
+          "right_arm": [-59, 38, 31, 8, -21, 1],
+          "left_arm": [16, -8, -14, 11, 6, -4],
+          "head": [6, 19, -6, -2, -11, 4],
+          "left_leg": [9, 4, 0, -19, -3, 0],
+          "right_leg": [-8, -9, 6, 14, 7, 3]
+        }
+      }
+    ],
+    "note": "砷铅铁傀儡先沉臂再上撩，第二击横臂撞击。命中后由原实体抛起目标并驱动双臂。"
+  },
+  {
+    "id": "death_tome",
+    "versions": [20, 21],
+    "mode": "ranged",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 5,
+    "cooldown": 100,
+    "impact": 0.87,
+    "moves": [
+      {
+        "name": "folio_burst",
+        "style": "CAST",
+        "windup": 13,
+        "active": 2,
+        "recovery": 16,
+        "yaw": 7,
+        "pitch": -6,
+        "roll": 11,
+        "lunge": 0.075,
+        "bones": {
+          "book": [0, 15, -14, 0, -8, 21],
+          "cover_right": [0, -28, 0, 0, 19, 0],
+          "cover_left": [0, 28, 0, 0, -19, 0],
+          "pages_right": [0, -17, 0, 0, 12, 0],
+          "pages_left": [0, 17, 0, 0, -12, 0],
+          "paper_storm": [0, 51, -11, 0, -27, 7]
+        }
+      }
+    ],
+    "note": "死灵书先收拢书页，展开时放出法束。讲台上的伏击与翻页由原实体控制。"
+  },
+  {
+    "id": "fire_beetle",
+    "versions": [
+      20
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.8,
+    "cooldown": 22,
+    "impact": 1.05,
+    "moves": [
+      {
+        "name": "cinder_jaw",
+        "style": "SNAP",
+        "windup": 8,
+        "active": 2,
+        "recovery": 11,
+        "yaw": 5,
+        "pitch": -8,
+        "roll": -3,
+        "lunge": 0.19,
+        "bones": {
+          "head": [-22, 7, -4, 27, -6, 3],
+          "jaw_1a": [0, -19, 0, 0, 10, 0],
+          "jaw_2a": [0, 19, 0, 0, -10, 0],
+          "left_antenna": [-14, -16, 0, 9, 9, 0],
+          "right_antenna": [-14, 16, 0, 9, -9, 0],
+          "leg_5": [0, 11, 13, 0, -9, -4],
+          "leg_6": [0, -11, -13, 0, 9, 4]
+        }
+      }
+    ],
+    "variant": {
+      "name": "cinder_rake",
+      "style": "HOOK",
+      "windup": 6,
+      "active": 2,
+      "recovery": 12,
+      "yaw": 21,
+      "pitch": -5,
+      "roll": -6,
+      "lunge": 0.115,
+      "bones": {
+        "head": [-8, -22, 5, 10, 24, -6],
+        "jaw_1a": [9, -27, -3, -5, 15, 4],
+        "jaw_2a": [3, 9, 0, -3, -7, 0],
+        "left_antenna": [0, 20, 7, 7, -17, -3],
+        "right_antenna": [7, 6, -9, -4, -14, 2]
+      }
+    },
+    "note": "喷火甲虫把头向后收，再抵近咬击。保留五格内的原生喷火和灼伤判定。"
+  },
+  {
+    "id": "fire_beetle",
+    "versions": [
+      21
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.8,
+    "cooldown": 22,
+    "impact": 1.05,
+    "moves": [
+      {
+        "name": "cinder_jaw",
+        "style": "SNAP",
+        "windup": 8,
+        "active": 2,
+        "recovery": 11,
+        "yaw": 5,
+        "pitch": -8,
+        "roll": -3,
+        "lunge": 0.19,
+        "bones": {
+          "head": [-22, 7, -4, 27, -6, 3],
+          "jaw_1a": [0, -19, 0, 0, 10, 0],
+          "jaw_2a": [0, 19, 0, 0, -10, 0],
+          "left_antenna": [-14, -16, 0, 9, 9, 0],
+          "right_antenna": [-14, 16, 0, 9, -9, 0],
+          "left_leg_1": [0, -11, -13, 0, 9, 4],
+          "right_leg_1": [0, 11, 13, 0, -9, -4]
+        }
+      }
+    ],
+    "variant": {
+      "name": "cinder_rake",
+      "style": "HOOK",
+      "windup": 6,
+      "active": 2,
+      "recovery": 12,
+      "yaw": 21,
+      "pitch": -5,
+      "roll": -6,
+      "lunge": 0.115,
+      "bones": {
+        "head": [-8, -22, 5, 10, 24, -6],
+        "jaw_1a": [9, -27, -3, -5, 15, 4],
+        "jaw_2a": [3, 9, 0, -3, -7, 0],
+        "left_antenna": [0, 20, 7, 7, -17, -3],
+        "right_antenna": [7, 6, -9, -4, -14, 2]
+      }
+    },
+    "note": "喷火甲虫把头向后收，再抵近咬击。保留五格内的原生喷火和灼伤判定。"
+  },
+  {
+    "id": "giant_miner",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 3.9,
+    "cooldown": 39,
+    "impact": 2.55,
+    "moves": [
+      {
+        "name": "quarry_drop",
+        "style": "CRUSH",
+        "windup": 17,
+        "active": 4,
+        "recovery": 16,
+        "yaw": -10,
+        "pitch": -15,
+        "roll": 2,
+        "lunge": 0.21,
+        "bones": {
+          "right_arm": [-147, 17, 10, -28, -5, -2],
+          "left_arm": [-71, 7, -24, 24, -18, -19],
+          "body": [-8, 10, 3, 10, -3, -2],
+          "head": [13, 6, -4, 10, -3, 1],
+          "right_leg": [15, -4, 7, -21, 4, 4],
+          "left_leg": [-12, 5, -6, 13, -5, -6]
+        }
+      }
+    ],
+    "variant": {
+      "name": "pick_haft",
+      "style": "SWEEP",
+      "windup": 13,
+      "active": 3,
+      "recovery": 18,
+      "yaw": -31,
+      "pitch": 5,
+      "roll": 7,
+      "lunge": 0.14,
+      "bones": {
+        "right_arm": [-65, 63, 35, -76, -53, -21],
+        "left_arm": [-46, 14, -14, -13, -19, -29],
+        "head": [1, 16, 3, 6, -10, -4],
+        "body": [7, 19, -4, -4, -14, 3],
+        "right_leg": [12, -8, 5, -16, 6, 7],
+        "left_leg": [-10, 6, -7, 14, -8, -6]
+      }
+    },
+    "note": "巨人矿工举镐停顿后俯身砸向地面。保留原生巨人伤害和巨型工具比例。"
+  },
+  {
+    "id": "hedge_spider",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 2.04,
+    "cooldown": 21,
+    "impact": 1.0,
+    "moves": [
+      {
+        "name": "hedge_pounce",
+        "style": "POUNCE",
+        "windup": 7,
+        "active": 3,
+        "recovery": 10,
+        "yaw": 0,
+        "pitch": -13,
+        "roll": 0,
+        "lunge": 0.245,
+        "bones": {
+          "head": [-17, 0, 0, 23, 0, 0],
+          "body1": [10, 0, 0, -6, 0, 0],
+          "right_front_leg": [-13, 20, 31, 4, -24, -9],
+          "left_front_leg": [-13, -20, -31, 4, 24, 9],
+          "right_middle_front_leg": [0, 10, 8, 0, -6, -12],
+          "left_middle_front_leg": [0, -10, -8, 0, 6, 12]
+        }
+      }
+    ],
+    "variant": {
+      "name": "hedge_hook",
+      "style": "HOOK",
+      "windup": 5,
+      "active": 2,
+      "recovery": 11,
+      "yaw": -23,
+      "pitch": 4,
+      "roll": -8,
+      "lunge": 0.125,
+      "bones": {
+        "head": [4, 14, -6, -10, -22, 5],
+        "body1": [-7, 11, 3, 4, -9, 0],
+        "left_front_leg": [-13, -31, -26, 9, 32, 4],
+        "right_middle_front_leg": [-4, 10, 8, 9, -13, -11]
+      }
+    },
+    "note": "树篱蜘蛛横向张开前足，再利用中足撑地，向前咬合。"
+  },
+  {
+    "id": "helmet_crab",
+    "versions": [
+      20
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.57,
+    "cooldown": 22,
+    "impact": 1.1,
+    "moves": [
+      {
+        "name": "visor_clamp",
+        "style": "HOOK",
+        "windup": 8,
+        "active": 3,
+        "recovery": 10,
+        "yaw": -22,
+        "pitch": 4,
+        "roll": 5,
+        "lunge": 0.145,
+        "bones": {
+          "right_arm": [-22, 29, 18, 8, -31, -6],
+          "body": [-4, 9, 2, 4, -7, 0],
+          "claw_top": [-13, 0, 0, 5, 0, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "visor_jab",
+      "style": "THRUST",
+      "windup": 9,
+      "active": 2,
+      "recovery": 11,
+      "yaw": 6,
+      "pitch": -12,
+      "roll": 4,
+      "lunge": 0.21,
+      "bones": {
+        "body": [8, -7, 1, -11, 4, -1],
+        "right_arm": [31, -10, 8, -22, 5, 1],
+        "claw_top": [-31, 0, 0, 12, 0, 0]
+      }
+    },
+    "note": "寄居蟹偏转甲壳，单侧大钳挥向身前。原有跳扑独立执行。"
+  },
+  {
+    "id": "helmet_crab",
+    "versions": [
+      21
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.57,
+    "cooldown": 22,
+    "impact": 1.1,
+    "moves": [
+      {
+        "name": "visor_clamp",
+        "style": "HOOK",
+        "windup": 8,
+        "active": 3,
+        "recovery": 10,
+        "yaw": -22,
+        "pitch": 4,
+        "roll": 5,
+        "lunge": 0.145,
+        "bones": {
+          "right_claw": [-22, 29, 18, 8, -31, -6],
+          "left_claw": [8, -10, -4, -6, 12, -4],
+          "body": [-4, 9, 2, 4, -7, 0],
+          "claw_top": [-13, 0, 0, 5, 0, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "visor_jab",
+      "style": "THRUST",
+      "windup": 9,
+      "active": 2,
+      "recovery": 11,
+      "yaw": 6,
+      "pitch": -12,
+      "roll": 4,
+      "lunge": 0.21,
+      "bones": {
+        "body": [8, -7, 1, -11, 4, -1],
+        "right_claw": [31, -10, 8, -22, 5, 1],
+        "claw_top": [-31, 0, 0, 12, 0, 0]
+      }
+    },
+    "note": "骑居蟹偏转甲壳，右钳内夹、左钳撑开。原有跳扑独立执行。"
+  },
+  {
+    "id": "hostile_wolf",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.56,
+    "cooldown": 20,
+    "impact": 0.85,
+    "moves": [
+      {
+        "name": "pack_snap",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 2,
+        "recovery": 10,
+        "yaw": 4,
+        "pitch": 10,
+        "roll": -3,
+        "lunge": 0.235,
+        "bones": {
+          "head": [19, 3, 0, -23, -6, -4],
+          "upper_body": [9, 0, 0, -7, 0, 0],
+          "right_front_leg": [19, 0, 0, -28, 0, 0],
+          "left_front_leg": [14, 0, 0, -33, 0, 0],
+          "tail": [-17, 0, 0, 13, 0, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "pack_drag",
+      "style": "HOOK",
+      "windup": 5,
+      "active": 2,
+      "recovery": 10,
+      "yaw": 23,
+      "pitch": 5,
+      "roll": 11,
+      "lunge": 0.125,
+      "bones": {
+        "head": [10, -22, 9, -14, 29, -13],
+        "upper_body": [7, -8, 5, -4, 12, -3],
+        "left_front_leg": [9, 0, 4, -21, 0, -3],
+        "right_front_leg": [-11, 0, 1, 9, 0, -3],
+        "tail": [-11, 16, 0, 3, -25, 0]
+      }
+    },
+    "note": "恶狼压肩收爪后咬向前方，保留原有跳扑和猎物选择。"
+  },
+  {
+    "id": "ice_crystal",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 1.58,
+    "cooldown": 22,
+    "impact": 0.96,
+    "moves": [
+      {
+        "name": "crystal_drill",
+        "style": "THRUST",
+        "windup": 7,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -23,
+        "pitch": -7,
+        "roll": 13,
+        "lunge": 0.235,
+        "bones": {
+          "spike_0": [19, -34, 7, -23, 36, -11],
+          "spike_4": [22, -28, -5, -18, 31, 9],
+          "spike_8": [-19, -34, 7, 23, 36, -11],
+          "spike_12": [-22, -28, -5, 18, 31, 9]
+        }
+      }
+    ],
+    "variant": {
+      "name": "crystal_fan",
+      "style": "SWEEP",
+      "windup": 6,
+      "active": 3,
+      "recovery": 11,
+      "yaw": -32,
+      "pitch": 5,
+      "roll": -14,
+      "lunge": 0.115,
+      "bones": {
+        "spike_0": [-9, 44, 12, 15, -42, -8],
+        "spike_4": [9, 33, -14, -7, -41, 11],
+        "spike_8": [-10, 33, 19, 8, -43, -8],
+        "spike_12": [8, 46, -17, -13, -36, 13]
+      }
+    },
+    "note": "冰晶把四束尖刺旋向前方再弹开。由冰雪女王召唤时仍受寿命限制。"
+  },
+  {
+    "id": "king_spider",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 2.22,
+    "cooldown": 26,
+    "impact": 1.53,
+    "moves": [
+      {
+        "name": "royal_rake",
+        "style": "RAKE",
+        "windup": 10,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -12,
+        "pitch": -3,
+        "roll": 3,
+        "lunge": 0.12,
+        "bones": {
+          "head": [-12, 18, 0, 14, -9, -3],
+          "right_front_leg": [-28, 24, 51, 6, -42, -17],
+          "right_middle_front_leg": [-13, 16, 21, 1, -28, -9],
+          "left_front_leg": [0, -13, 8, 0, 10, 1],
+          "body1": [6, 0, 0, -3, 0, 0]
+        }
+      },
+      {
+        "name": "crown_pin",
+        "style": "POUNCE",
+        "windup": 9,
+        "active": 3,
+        "recovery": 12,
+        "yaw": 8,
+        "pitch": -5,
+        "roll": -3,
+        "lunge": 0.14,
+        "bones": {
+          "head": [-17, -9, 3, 25, 12, -2],
+          "left_front_leg": [-21, -29, -43, 8, 35, 11],
+          "left_middle_front_leg": [-11, -7, -28, 3, 14, 12],
+          "right_front_leg": [-7, 9, 18, 4, -22, -8]
+        }
+      }
+    ],
+    "note": "国王蜘蛛交替挥动粗大的前足，避免整体大幅摇晃骑手。保留背上的骷髅德鲁伊。"
+  },
+  {
+    "id": "kobold",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.62,
+    "cooldown": 19,
+    "impact": 0.72,
+    "moves": [
+      {
+        "name": "burrow_hook",
+        "style": "HOOK",
+        "windup": 6,
+        "active": 2,
+        "recovery": 8,
+        "yaw": -19,
+        "pitch": 6,
+        "roll": 8,
+        "lunge": 0.16,
+        "bones": {
+          "right_arm": [23, 24, 23, -93, -24, -7],
+          "left_arm": [-47, -14, -18, 14, 28, -21],
+          "head": [14, 6, -7, -10, -3, 4],
+          "right_leg": [9, 2, 4, -18, 0, 0],
+          "jaw": [17, 0, 0, 2, 0, 0]
+        }
+      },
+      {
+        "name": "snout_jab",
+        "style": "THRUST",
+        "windup": 5,
+        "active": 2,
+        "recovery": 9,
+        "yaw": 12,
+        "pitch": -8,
+        "roll": -5,
+        "lunge": 0.21,
+        "bones": {
+          "left_arm": [-19, -21, -22, -82, 12, -4],
+          "right_arm": [-54, 12, 19, 15, 14, 22],
+          "head": [-11, -8, 3, 13, 4, 0],
+          "left_leg": [18, -3, 0, -17, 4, 0]
+        }
+      }
+    ],
+    "note": "狗头人探头张嘴，踩实后从腰际勾击。保留起跳和同伴倒下时逃散的行为。"
+  },
+  {
+    "id": "lich_minion",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.79,
+    "cooldown": 22,
+    "impact": 1,
+    "moves": [
+      {
+        "name": "crypt_rake",
+        "style": "RAKE",
+        "windup": 8,
+        "active": 3,
+        "recovery": 9,
+        "yaw": -21,
+        "pitch": -3,
+        "roll": 10,
+        "lunge": 0.13,
+        "bones": {
+          "right_arm": [-43, 37, 14, 18, -34, -8],
+          "left_arm": [26, -9, -12, -7, 12, -2],
+          "head": [-6, 13, -13, 10, -7, 5],
+          "body": [3, 10, 1, 5, -6, 0]
+        }
+      },
+      {
+        "name": "hollow_claw",
+        "style": "BASH",
+        "windup": 6,
+        "active": 3,
+        "recovery": 11,
+        "yaw": 23,
+        "pitch": 9,
+        "roll": -8,
+        "lunge": 0.17,
+        "bones": {
+          "left_arm": [43, -27, -26, -15, 29, 8],
+          "right_arm": [6, 18, 4, 28, -5, 11],
+          "head": [15, -9, 4, -17, 6, -6],
+          "left_leg": [11, 3, 1, -12, 0, -2]
+        }
+      }
+    ],
+    "note": "巫妖仆从拖肩抓挠，第二击用另一臂上挑。保留主人失效和法术强化条件。"
+  },
+  {
+    "id": "lower_goblin_knight",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.83,
+    "cooldown": 20,
+    "impact": 1.16,
+    "signal": "swing",
+    "moves": [
+      {
+        "name": "shield_footing",
+        "style": "BASH",
+        "windup": 3,
+        "active": 2,
+        "recovery": 9,
+        "yaw": -4,
+        "pitch": 2,
+        "roll": 2,
+        "lunge": 0.026,
+        "bones": {
+          "right_leg": [12, 5, 7, -18, -6, -4],
+          "left_leg": [-11, -6, -6, 13, 5, 2],
+          "right_arm": [-11, 6, 9, -28, -6, -4],
+          "left_arm": [-5, -7, -8, 11, 4, -6]
+        }
+      }
+    ],
+    "note": "哥布林骑士下身踏前稳住重心，保持背上的骑士平稳。保留代攻和失去骑手后的独立攻击。"
+  },
+  {
+    "id": "loyal_zombie",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.82,
+    "cooldown": 23,
+    "impact": 1.22,
+    "moves": [
+      {
+        "name": "sentinel_push",
+        "style": "BASH",
+        "windup": 8,
+        "active": 3,
+        "recovery": 10,
+        "yaw": 6,
+        "pitch": -8,
+        "roll": 2,
+        "lunge": 0.22,
+        "bones": {
+          "right_arm": [41, 23, 20, -6, -6, 4],
+          "left_arm": [33, -24, -18, -9, 8, -4],
+          "right_leg": [-11, 0, 0, 18, 0, 1],
+          "left_leg": [12, 0, 0, -16, 0, -1],
+          "head": [5, -5, 0, -5, 5, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "sentinel_rake",
+      "style": "RAKE",
+      "windup": 7,
+      "active": 2,
+      "recovery": 10,
+      "yaw": 17,
+      "pitch": 4,
+      "roll": -7,
+      "lunge": 0.135,
+      "bones": {
+        "right_arm": [-9, 31, 15, 24, -35, -11],
+        "left_arm": [27, 12, -7, -4, 6, -4],
+        "head": [5, -15, 0, -4, 11, 0],
+        "left_leg": [-11, -3, -4, 13, 2, -4],
+        "right_leg": [15, 3, 5, -22, 1, 4]
+      }
+    },
+    "note": "忠诚的僵尸错步双推。保留主人的目标、跟随关系、原生七点伤害和召唤时限。"
+  },
+  {
+    "id": "maze_slime",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.3,
+    "cooldown": 15,
+    "impact": 0.97,
+    "signal": "contact",
+    "moves": [
+      {
+        "name": "masonry_bounce",
+        "style": "BASH",
+        "warning": true,
+        "windup": 2,
+        "active": 2,
+        "recovery": 7,
+        "yaw": 7,
+        "pitch": 14,
+        "roll": -7,
+        "lunge": 0.072,
+        "bones": {
+          "cube": [3, -5, 4, -2, 3, -1],
+          "right_eye": [0, 0, 8, 0, 0, -4],
+          "left_eye": [0, 0, -8, 0, 0, 4]
+        }
+      }
+    ],
+    "note": "迷宫史莱姆撞上目标后斜弹回正。保留由体型决定的接触判定、分裂和最小个体的攻击能力。"
+  },
+  {
+    "id": "minotaur",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 2.24,
+    "cooldown": 28,
+    "impact": 1.88,
+    "moves": [
+      {
+        "name": "horn_splitter",
+        "style": "CRUSH",
+        "windup": 12,
+        "active": 3,
+        "recovery": 12,
+        "yaw": -18,
+        "pitch": -13,
+        "roll": 5,
+        "lunge": 0.23,
+        "bones": {
+          "right_arm": [-151, 9, 31, -45, -17, -3],
+          "left_arm": [-69, -21, -35, 14, -9, -22],
+          "body": [-4, 17, 2, 8, -11, -3],
+          "head": [12, 10, -5, 5, -4, 2],
+          "right_leg": [16, -4, 8, -25, 3, 5],
+          "left_leg": [-17, 7, -9, 18, -6, -7]
+        }
+      },
+      {
+        "name": "bull_return",
+        "style": "SWEEP",
+        "windup": 9,
+        "active": 3,
+        "recovery": 13,
+        "yaw": 27,
+        "pitch": 7,
+        "roll": -7,
+        "lunge": 0.19,
+        "bones": {
+          "right_arm": [-42, -48, -12, -81, 56, 22],
+          "left_arm": [22, -31, -28, -43, 5, -18],
+          "body": [8, -15, -3, 4, 14, 3],
+          "head": [10, -15, 2, -12, 11, -2],
+          "left_leg": [16, 3, 0, -20, -3, 0],
+          "right_leg": [-12, -6, 7, 17, 3, 6]
+        }
+      }
+    ],
+    "note": "牛头人拧腰劈斧，接低位回扫。长距离冲锋独立处理，近战仍走原生斧击。"
+  },
+  {
+    "id": "mist_wolf",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "ravager",
+    "speed": 1,
+    "reach": 2.09,
+    "cooldown": 24,
+    "impact": 1.42,
+    "moves": [
+      {
+        "name": "veil_tear",
+        "style": "HOOK",
+        "windup": 8,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -21,
+        "pitch": 7,
+        "roll": 9,
+        "lunge": 0.195,
+        "bones": {
+          "head": [7, 28, -15, -14, -31, 12],
+          "upper_body": [5, 9, 0, -4, -8, 0],
+          "right_front_leg": [19, 0, -5, -27, 0, -3],
+          "left_front_leg": [-8, 0, 0, 7, 0, 0],
+          "tail": [-12, -19, 0, 9, 26, 0]
+        }
+      },
+      {
+        "name": "blindside",
+        "style": "POUNCE",
+        "windup": 7,
+        "active": 2,
+        "recovery": 12,
+        "yaw": 19,
+        "pitch": -5,
+        "roll": -6,
+        "lunge": 0.26,
+        "bones": {
+          "head": [-16, -26, 12, 14, 21, -7],
+          "upper_body": [3, -8, -1, 3, 9, 1],
+          "left_front_leg": [11, 0, 3, -35, 0, 1],
+          "right_hind_leg": [17, 0, -5, -8, 0, 0]
+        }
+      }
+    ],
+    "note": "迷雾狼先偏头，再从另一侧撕咬。失明仍受亮度和难度限制。"
+  },
+  {
+    "id": "mosquito_swarm",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 1.52,
+    "cooldown": 20,
+    "impact": 0.45,
+    "moves": [
+      {
+        "name": "swarm_funnel",
+        "style": "BASH",
+        "windup": 7,
+        "active": 3,
+        "recovery": 9,
+        "yaw": -28,
+        "pitch": 5,
+        "roll": 14,
+        "lunge": 0.17,
+        "bones": {
+          "core": [13, -33, 7, -9, 47, -12],
+          "group_1": [9, 20, 3, -17, -19, -5],
+          "group_2": [-9, 20, -3, 17, -19, 5],
+          "group_3": [24, 9, 0, -25, -12, 4],
+          "group_4": [-24, 9, 0, 25, -12, -4],
+          "group_5": [0, -14, 18, 0, 23, -14],
+          "group_6": [0, -14, -18, 0, 23, 14]
+        }
+      }
+    ],
+    "variant": {
+      "name": "swarm_dart",
+      "style": "THRUST",
+      "windup": 9,
+      "active": 2,
+      "recovery": 9,
+      "yaw": 5,
+      "pitch": -17,
+      "roll": 6,
+      "lunge": 0.27,
+      "bones": {
+        "core": [-21, 6, -13, 23, -9, 4],
+        "group_1": [15, 15, 4, -31, -16, -4],
+        "group_2": [-14, -15, -6, 34, 13, 8],
+        "group_3": [15, -10, 12, -24, 21, -4],
+        "group_4": [-17, 12, -16, 25, -17, 6]
+      }
+    },
+    "note": "蚊群先绕核心回旋，数群蚊虫向前穿过。命中时仍按难度赋予饥饿效果。"
+  },
+  {
+    "id": "pinch_beetle",
+    "versions": [
+      20
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.93,
+    "cooldown": 25,
+    "impact": 1.48,
+    "moves": [
+      {
+        "name": "mandible_lock",
+        "style": "SNAP",
+        "windup": 10,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -3,
+        "pitch": 8,
+        "roll": 2,
+        "lunge": 0.235,
+        "bones": {
+          "head": [18, 3, 0, -17, -1, 0],
+          "right_jaw_bottom": [0, 17, 1, 0, -9, 0],
+          "left_jaw_bottom": [0, -17, -1, 0, 9, 0],
+          "leg_1": [0, 14, -9, 0, -16, 8],
+          "leg_2": [0, -14, 9, 0, 16, -8]
+        }
+      }
+    ],
+    "variant": {
+      "name": "mandible_scoop",
+      "style": "HOOK",
+      "windup": 7,
+      "active": 3,
+      "recovery": 12,
+      "yaw": -21,
+      "pitch": 7,
+      "roll": 8,
+      "lunge": 0.13,
+      "bones": {
+        "head": [11, 18, -6, -13, -20, 8],
+        "right_jaw_bottom": [-7, 24, 3, 5, -11, 0],
+        "left_jaw_bottom": [7, -12, 1, -9, 19, -3],
+        "leg_1": [4, 8, -16, -4, -13, 7],
+        "leg_2": [-5, -18, 8, 6, 5, -8]
+      }
+    },
+    "note": "巨钳甲虫张开双颚夹起猎物。冲锋仍由原 AI 发起，抓取和搭乘限制由原实体判断。"
+  },
+  {
+    "id": "pinch_beetle",
+    "versions": [
+      21
+    ],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.93,
+    "cooldown": 25,
+    "impact": 1.48,
+    "moves": [
+      {
+        "name": "mandible_lock",
+        "style": "SNAP",
+        "windup": 10,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -3,
+        "pitch": 8,
+        "roll": 2,
+        "lunge": 0.235,
+        "bones": {
+          "head": [18, 3, 0, -17, -1, 0],
+          "right_pincher": [0, 17, 1, 0, -9, 0],
+          "left_pincher": [0, -17, -1, 0, 9, 0],
+          "left_leg_1": [0, -14, 9, 0, 16, -8],
+          "right_leg_1": [0, 14, -9, 0, -16, 8]
+        }
+      }
+    ],
+    "variant": {
+      "name": "mandible_scoop",
+      "style": "HOOK",
+      "windup": 7,
+      "active": 3,
+      "recovery": 12,
+      "yaw": -21,
+      "pitch": 7,
+      "roll": 8,
+      "lunge": 0.13,
+      "bones": {
+        "head": [11, 18, -6, -13, -20, 8],
+        "right_pincher": [-7, 24, 3, 5, -11, 0],
+        "left_pincher": [7, -12, 1, -9, 19, -3],
+        "right_leg_1": [4, 8, -16, -4, -13, 7],
+        "left_leg_1": [-5, -18, 8, 6, 5, -8]
+      }
+    },
+    "note": "巨钳甲虫张开双颚夹起猎物。冲锋仍由原 AI 发起，抓取和搭乘限制由原实体判断。"
+  },
+  {
+    "id": "redcap",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.85,
+    "cooldown": 23,
+    "impact": 1.18,
+    "moves": [
+      {
+        "name": "ironwood_notch",
+        "style": "CRUSH",
+        "windup": 9,
+        "active": 2,
+        "recovery": 10,
+        "yaw": -16,
+        "pitch": -7,
+        "roll": 7,
+        "lunge": 0.135,
+        "bones": {
+          "right_arm": [-144, 24, 16, -47, -12, -2],
+          "left_arm": [-44, -16, -28, 12, -18, -13],
+          "body": [-4, 8, 4, 6, -6, -3],
+          "head": [6, 16, -9, 4, -5, 4],
+          "right_leg": [12, 0, 0, -13, 0, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "pick_return",
+      "style": "SWEEP",
+      "windup": 7,
+      "active": 3,
+      "recovery": 12,
+      "yaw": 27,
+      "pitch": 5,
+      "roll": -6,
+      "lunge": 0.104,
+      "bones": {
+        "right_arm": [-56, -42, 4, -88, 49, 29],
+        "left_arm": [6, -12, -7, -35, 22, -14],
+        "head": [0, -17, 2, -4, 19, -8],
+        "body": [8, -15, -4, 2, 9, 3],
+        "right_leg": [-13, -5, 8, 17, 0, 3]
+      }
+    },
+    "note": "红帽矮人侧头让开镐柄，抡起铁镐下凿。躲避和点燃炸药的优先级仍高于近战。"
+  },
+  {
+    "id": "redcap_sapper",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.91,
+    "cooldown": 24,
+    "impact": 1.3,
+    "moves": [
+      {
+        "name": "sapper_draw",
+        "style": "SWEEP",
+        "windup": 8,
+        "active": 3,
+        "recovery": 11,
+        "yaw": -29,
+        "pitch": 8,
+        "roll": 11,
+        "lunge": 0.14,
+        "bones": {
+          "right_arm": [-65, 62, 25, -45, -45, -15],
+          "left_arm": [-36, -1, -9, 15, -16, -36],
+          "body": [7, 11, 0, 3, -10, 0],
+          "head": [-3, 12, -6, -6, -6, 3],
+          "left_leg": [-19, 0, -3, 11, 0, 1]
+        }
+      },
+      {
+        "name": "fuse_knock",
+        "style": "CRUSH",
+        "windup": 7,
+        "active": 2,
+        "recovery": 12,
+        "yaw": 16,
+        "pitch": -7,
+        "roll": 1,
+        "lunge": 0.11,
+        "bones": {
+          "right_arm": [-113, -23, 10, -54, 23, 23],
+          "left_arm": [6, -20, -30, -44, -39, -12],
+          "body": [-4, -13, 0, 7, 9, 0],
+          "head": [-6, -6, 1, 9, 7, 1]
+        }
+      }
+    ],
+    "note": "红帽工兵低身横拉铁木镐，反手回敲。让路给安放、点燃及躲避炸药的行为。"
+  },
+  {
+    "id": "skeleton_druid",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1.25,
+    "reach": 5,
+    "cooldown": 60,
+    "impact": 0.8,
+    "signal": "projectile",
+    "moves": [
+      {
+        "name": "thorn_release",
+        "style": "CAST",
+        "warning": true,
+        "windup": 2,
+        "active": 2,
+        "recovery": 11,
+        "yaw": -8,
+        "pitch": -3,
+        "roll": 3,
+        "lunge": 0.04,
+        "bones": {
+          "right_arm": [-133, 20, 19, -87, -12, 5],
+          "left_arm": [-65, -11, -13, -33, 9, -15],
+          "body": [3, -4, 0, -6, 10, 1],
+          "head": [4, 8, -1, -8, -5, 0]
+        }
+      },
+      {
+        "name": "sapling_swipe",
+        "style": "RAKE",
+        "secondary": "swing",
+        "windup": 3,
+        "active": 2,
+        "recovery": 8,
+        "yaw": -15,
+        "pitch": -4,
+        "roll": 7,
+        "lunge": 0.075,
+        "bones": {
+          "right_arm": [-57, 36, 15, -32, -33, -5],
+          "left_arm": [-14, -16, -9, 16, -21, -13],
+          "body": [-2, 9, 4, 7, -13, -3],
+          "head": [8, 9, -4, -7, -5, 2],
+          "right_leg": [7, 2, 1, -14, 2, -2]
+        }
+      }
+    ],
+    "note": "骷髅德鲁伊施放自然法束时抬手回收，幼体近战用木棍斜向摆击。保留骑乘和换武器后重选攻击方式的行为。"
+  },
+  {
+    "id": "slime_beetle",
+    "versions": [
+      20
+    ],
+    "mode": "ranged",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 10,
+    "cooldown": 30,
+    "impact": 0.85,
+    "moves": [
+      {
+        "name": "sling_tail",
+        "style": "CAST",
+        "windup": 9,
+        "active": 2,
+        "recovery": 12,
+        "yaw": -9,
+        "pitch": 6,
+        "roll": -3,
+        "lunge": 0.045,
+        "bones": {
+          "head": [9, 8, -2, -13, -7, 2],
+          "tail1": [-19, 5, 0, 21, -7, 0],
+          "tail2": [-27, 2, 0, 17, 0, 0],
+          "slime_center": [16, 0, 2, -13, 0, -3]
+        }
+      }
+    ],
+    "note": "黏液甲虫抬尾蓄势，甩出黏液。近身时仍先后退，旧模型和新模型分别使用各自的两节尾巴。"
+  },
+  {
+    "id": "slime_beetle",
+    "versions": [
+      21
+    ],
+    "mode": "ranged",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 10,
+    "cooldown": 30,
+    "impact": 0.85,
+    "moves": [
+      {
+        "name": "sling_tail",
+        "style": "CAST",
+        "windup": 9,
+        "active": 2,
+        "recovery": 12,
+        "yaw": -9,
+        "pitch": 6,
+        "roll": -3,
+        "lunge": 0.045,
+        "bones": {
+          "head": [9, 8, -2, -13, -7, 2],
+          "tail_bottom": [-19, 5, 0, 21, -7, 0],
+          "tail_top": [-27, 2, 0, 17, 0, 0],
+          "slime_center": [16, 0, 2, -13, 0, -3]
+        }
+      }
+    ],
+    "note": "黏液甲虫抬尾蓄势，甩出黏液。近身时仍先后退，旧模型和新模型分别使用各自的两节尾巴。"
+  },
+  {
+    "id": "snow_guardian",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 2.05,
+    "cooldown": 23,
+    "impact": 1.35,
+    "moves": [
+      {
+        "name": "frost_point",
+        "style": "THRUST",
+        "windup": 8,
+        "active": 2,
+        "recovery": 10,
+        "yaw": 13,
+        "pitch": -5,
+        "roll": -3,
+        "lunge": 0.245,
+        "bones": {
+          "right_arm": [-43, 14, 5, -90, -2, 0],
+          "left_arm": [-63, 17, -20, 21, -12, -28],
+          "head": [6, -8, 0, -4, 8, 0],
+          "right_leg": [19, 4, 0, -23, 0, 1],
+          "left_leg": [-12, -6, -6, 16, -5, -5]
+        }
+      },
+      {
+        "name": "rime_shear",
+        "style": "SWEEP",
+        "windup": 10,
+        "active": 2,
+        "recovery": 10,
+        "yaw": -21,
+        "pitch": -2,
+        "roll": 6,
+        "lunge": 0.15,
+        "bones": {
+          "right_arm": [-109, 45, 23, -51, -39, -10],
+          "left_arm": [-16, -8, -12, 9, -14, -23],
+          "head": [-4, 14, -5, 5, -7, 2],
+          "body": [1, 9, 0, 4, -10, 0],
+          "left_leg": [13, 4, -5, -15, -6, -6],
+          "right_leg": [-8, -5, 5, 11, 4, 5]
+        }
+      }
+    ],
+    "note": "冰雪守卫以悬浮的护肩带动剑柄，先下刺再斜切。隐形本体的盔甲和武器仍由原渲染层显示。"
+  },
+  {
+    "id": "stable_ice_core",
+    "versions": [20, 21],
+    "mode": "ranged",
+    "rig": "vex",
+    "speed": 1.25,
+    "reach": 10,
+    "cooldown": 20,
+    "impact": 0.78,
+    "moves": [
+      {
+        "name": "snow_prism",
+        "style": "CAST",
+        "windup": 7,
+        "active": 2,
+        "recovery": 9,
+        "yaw": 19,
+        "pitch": -3,
+        "roll": 3,
+        "lunge": 0.04,
+        "bones": {
+          "spike_2": [18, 21, 0, -15, -27, 0],
+          "spike_6": [-18, 21, 0, 15, -27, 0],
+          "spike_10": [18, 21, 0, -15, -27, 0],
+          "spike_14": [-18, 21, 0, 15, -27, 0],
+          "cube_2": [0, -11, 18, 0, 14, -12],
+          "cube_10": [0, -11, -18, 0, 14, 12]
+        }
+      }
+    ],
+    "note": "冰晶核收拢对称晶刺，回旋时放出冰霜雪球。保留原生弹道。"
+  },
+  {
+    "id": "swarm_spider",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.51,
+    "cooldown": 17,
+    "impact": 0.35,
+    "moves": [
+      {
+        "name": "skitter_nip",
+        "style": "SNAP",
+        "windup": 5,
+        "active": 2,
+        "recovery": 8,
+        "yaw": 14,
+        "pitch": 4,
+        "roll": -7,
+        "lunge": 0.145,
+        "bones": {
+          "head": [-5, -15, 9, 14, 11, -6],
+          "right_front_leg": [5, -11, 4, -8, 12, 7],
+          "left_front_leg": [-17, -25, -16, 8, 23, 3],
+          "right_hind_leg": [-9, 0, 13, 7, -8, -8]
+        }
+      }
+    ],
+    "variant": {
+      "name": "skitter_spring",
+      "style": "POUNCE",
+      "windup": 7,
+      "active": 2,
+      "recovery": 8,
+      "yaw": 3,
+      "pitch": -12,
+      "roll": 3,
+      "lunge": 0.23,
+      "bones": {
+        "head": [-16, 2, 5, 23, -4, -2],
+        "right_front_leg": [-15, 13, 12, 4, -17, -5],
+        "left_front_leg": [-15, -13, -12, 4, 17, 5],
+        "right_hind_leg": [3, 11, 21, 0, -14, -12]
+      }
+    },
+    "note": "集群蜘蛛一侧前足先探，随即短促掠咬。保留原实体四分之一的命中机会和集群生成。"
+  },
+  {
+    "id": "towerwood_borer",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.26,
+    "cooldown": 20,
+    "impact": 0.8,
+    "moves": [
+      {
+        "name": "borer_coil",
+        "style": "POUNCE",
+        "windup": 6,
+        "active": 2,
+        "recovery": 10,
+        "yaw": 18,
+        "pitch": -7,
+        "roll": -4,
+        "lunge": 0.19,
+        "bones": {
+          "segment0": [-17, -21, 4, 13, 6, 0],
+          "segment1": [-10, -12, 3, 8, 5, 0],
+          "segment2": [-4, 4, 2, 3, -2, 0],
+          "segment3": [0, 15, 0, 0, -6, 0],
+          "segment4": [3, 13, -2, -1, -4, 0],
+          "segment5": [7, 1, -3, -4, -2, 0],
+          "segment6": [11, -13, -4, -6, 7, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "borer_lash",
+      "style": "RAKE",
+      "windup": 5,
+      "active": 2,
+      "recovery": 11,
+      "yaw": -20,
+      "pitch": 0,
+      "roll": -8,
+      "lunge": 0.093,
+      "bones": {
+        "segment0": [4, 37, -11, -6, -31, 3],
+        "segment1": [2, 23, 0, -3, -16, 7],
+        "segment2": [1, 9, 3, 3, -12, 9],
+        "segment3": [-2, -4, 5, 2, 8, -7],
+        "segment4": [0, -15, 0, -1, 12, -4],
+        "segment5": [-3, -22, 0, 3, 21, -8],
+        "segment6": [-5, -30, 0, 0, 29, -10]
+      }
+    },
+    "note": "塔木蛀虫扭曲各节后伸直前刺。召集同伴、藏入塔木等行为保留。"
+  },
+  {
+    "id": "troll",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1.2,
+    "reach": 2.42,
+    "cooldown": 20,
+    "impact": 1.6,
+    "signal": "swing",
+    "moves": [
+      {
+        "name": "knuckle_swing",
+        "style": "SWEEP",
+        "windup": 3,
+        "active": 3,
+        "recovery": 12,
+        "yaw": -18,
+        "pitch": 6,
+        "roll": 9,
+        "lunge": 0.13,
+        "bones": {
+          "right_arm": [-9, 33, 26, 18, -23, -11],
+          "left_arm": [12, -17, -17, -5, 6, -4],
+          "head": [3, 11, -8, 7, -9, 3],
+          "body": [-1, 8, 4, 7, -7, -4],
+          "nose": [-3, 0, 0, 7, 0, 0]
+        }
+      }
+    ],
+    "note": "巨魔徒手时横肩挥拳。举石后保留搬运方块、投掷和放下石块后切回近战的行为。"
+  },
+  {
+    "id": "unstable_ice_core",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 1.77,
+    "cooldown": 24,
+    "impact": 1.12,
+    "moves": [
+      {
+        "name": "fault_spike",
+        "style": "THRUST",
+        "windup": 9,
+        "active": 3,
+        "recovery": 11,
+        "yaw": 25,
+        "pitch": -5,
+        "roll": -15,
+        "lunge": 0.205,
+        "bones": {
+          "spike_1": [-23, 11, 8, 18, -34, 3],
+          "spike_5": [21, -28, 0, -23, 27, 4],
+          "spike_9": [23, 11, -8, -18, -34, -3],
+          "spike_13": [-21, -28, 0, 23, 27, -4],
+          "cube_5": [8, 21, -16, -24, 17, 28],
+          "cube_13": [-8, 21, 16, 24, 17, -28]
+        }
+      }
+    ],
+    "variant": {
+      "name": "fault_shear",
+      "style": "RAKE",
+      "windup": 7,
+      "active": 2,
+      "recovery": 12,
+      "yaw": 27,
+      "pitch": -2,
+      "roll": 18,
+      "lunge": 0.135,
+      "bones": {
+        "spike_1": [18, -36, 8, -17, 17, -6],
+        "spike_5": [17, -42, -12, -24, 27, 8],
+        "spike_9": [-14, -33, 8, 15, 28, -7],
+        "spike_13": [-18, -29, 0, 22, 27, 3],
+        "cube_5": [-5, -24, 26, 14, 19, -23],
+        "cube_13": [5, -22, -24, -12, 18, 21]
+      }
+    },
+    "note": "不稳定冰晶核反向扭动相邻晶刺，翻转撞击。保留死亡倒计时和原爆炸逻辑。"
+  },
+  {
+    "id": "upper_goblin_knight",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 2.5,
+    "cooldown": 20,
+    "impact": 1.95,
+    "signal": "swing",
+    "moves": [
+      {
+        "name": "lance_bind",
+        "style": "THRUST",
+        "windup": 3,
+        "active": 3,
+        "recovery": 10,
+        "yaw": -6,
+        "pitch": -2,
+        "roll": 2,
+        "lunge": 0.018,
+        "bones": {
+          "right_arm": [-11, 9, 3, 22, -7, -3],
+          "left_arm": [-15, -4, -3, 6, 8, 1],
+          "head": [3, 4, -2, -6, -2, 1],
+          "shield": [13, 0, 0, -5, 0, 0]
+        }
+      }
+    ],
+    "note": "哥布林骑士上身护盾前送，枪尖向下压。重矛计时、护盾格挡和骑乘配合仍由暮色森林处理。"
+  },
+  {
+    "id": "winter_wolf",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "ravager",
+    "speed": 1,
+    "reach": 2.12,
+    "cooldown": 25,
+    "impact": 1.48,
+    "moves": [
+      {
+        "name": "drift_crush",
+        "style": "BASH",
+        "windup": 10,
+        "active": 3,
+        "recovery": 11,
+        "yaw": 11,
+        "pitch": 13,
+        "roll": -5,
+        "lunge": 0.25,
+        "bones": {
+          "head": [23, -12, 4, -13, 16, -3],
+          "upper_body": [12, 2, -5, -7, 4, 3],
+          "left_front_leg": [23, 0, 0, -33, 0, 0],
+          "right_front_leg": [10, 0, 0, -18, 0, 0],
+          "left_hind_leg": [-17, 0, 0, 17, 0, 0],
+          "right_hind_leg": [-11, 0, 0, 19, 0, 0],
+          "tail": [-16, 7, 0, 9, -16, 0]
+        }
+      }
+    ],
+    "variant": {
+      "name": "drift_tear",
+      "style": "RAKE",
+      "windup": 7,
+      "active": 2,
+      "recovery": 13,
+      "yaw": -21,
+      "pitch": -3,
+      "roll": -12,
+      "lunge": 0.15,
+      "bones": {
+        "head": [-11, 26, -9, 7, -29, 14],
+        "upper_body": [4, 15, -6, -6, -11, 3],
+        "left_front_leg": [16, 0, 2, -25, 0, -3],
+        "right_front_leg": [-10, 0, 3, 11, 0, 0],
+        "tail": [7, -25, 0, -11, 27, 0]
+      }
+    },
+    "note": "寒冬狼低伏后用肩撞入再咬下。原生冰息有独立的射程和冷却。"
+  },
+  {
+    "id": "wraith",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "vex",
+    "speed": 0.5,
+    "reach": 1.6,
+    "cooldown": 21,
+    "impact": 0.92,
+    "goals": [
+      "SimplifiedAttackGoal"
+    ],
+    "moves": [
+      {
+        "name": "pale_embrace",
+        "style": "RAKE",
+        "windup": 8,
+        "active": 2,
+        "recovery": 10,
+        "yaw": 4,
+        "pitch": 9,
+        "roll": -8,
+        "lunge": 0.24,
+        "bones": {
+          "right_arm": [14, 57, 26, -5, -23, -7],
+          "left_arm": [-8, -48, -17, 7, 18, 5],
+          "head": [18, 7, 8, -12, -6, -3],
+          "dress": [-7, 0, 4, 16, 0, -3]
+        }
+      }
+    ],
+    "variant": {
+      "name": "pale_reach",
+      "style": "THRUST",
+      "windup": 9,
+      "active": 2,
+      "recovery": 10,
+      "yaw": -7,
+      "pitch": -15,
+      "roll": 4,
+      "lunge": 0.28,
+      "bones": {
+        "right_arm": [26, 9, 3, -11, -8, 0],
+        "left_arm": [13, -13, -4, -8, 3, 0],
+        "head": [18, 5, 0, -13, -3, 0],
+        "dress": [13, -4, 6, -17, 4, -5]
+      }
+    },
+    "note": "游魂沉肩飘近，张开双臂从两侧合拢。由原飞行控制器追击，保留幽魂伤害。"
+  },
+  {
+    "id": "yeti",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 2.3,
+    "cooldown": 20,
+    "impact": 1.52,
+    "signal": "swing",
+    "moves": [
+      {
+        "name": "snow_heave",
+        "style": "BASH",
+        "windup": 4,
+        "active": 3,
+        "recovery": 10,
+        "yaw": 0,
+        "pitch": 8,
+        "roll": 0,
+        "lunge": 0.055,
+        "bones": {
+          "right_arm": [12, 29, 14, -12, -9, 1],
+          "left_arm": [12, -29, -14, -12, 9, -1],
+          "right_leg": [8, 0, 4, -6, 0, 1],
+          "left_leg": [-8, 0, -4, 6, 0, -1],
+          "head": [15, 0, 0, -9, 0, 0]
+        }
+      }
+    ],
+    "note": "雪怪弯身合臂提起目标，抛投时机、免疫和玩家位移仍由原生投掷逻辑控制。"
+  }
+]

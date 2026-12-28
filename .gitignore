@@ -1,0 +1,26 @@
+.gradle/
+**/build/
+out/
+**/run/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.log
+__pycache__/
+.idea/
+*.iml
+.DS_Store
+
+# Local modpacks, source checkouts, recordings and test worlds
+/本地工作区/
+/logs/
+/run/
+/.aif-libs/
+*.zip
+*.mov
+*.mp4
+*.mkv
+*.wav
+*.pyc
+*.class
+.env
+.env.*

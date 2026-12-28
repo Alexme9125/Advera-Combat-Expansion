@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0-only AND CC-BY-SA-4.0"
+issueTrackerURL="https://github.com/Alexme9125/Advera-Combat-Expansion/issues"
+[[mods]]
+modId="aif"
+version="${version}"
+displayName="冒险纪元：战斗扩展 (Advera Combat Expansion)"
+logoFile="logo.png"
+authors="Alex9125 / Era Ecosystem"
+displayURL="https://github.com/Alexme9125/Advera-Combat-Expansion"
+description="""为史诗战斗加入韧性、处决和 12 本技能书，支持冒险纪元、机电纪元和四个冒险模组。
+Adds poise, executions and 12 skill books to Epic Fight, with optional support for Advera, Machinera and four adventure mods."""
+
+[[dependencies.aif]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aif]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aif]]
+modId="epicfight"
+mandatory=true
+versionRange="[20.15.5,21)"
+ordering="AFTER"
+side="BOTH"

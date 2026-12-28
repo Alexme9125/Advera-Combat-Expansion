@@ -1,0 +1,944 @@
+[
+  {
+    "id": "amphithere",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "ravager",
+    "speed": 1,
+    "reach": 3,
+    "cooldown": 23,
+    "impact": 1.3,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "canopy_bite",
+        "style": "SNAP",
+        "windup": 7,
+        "active": 2,
+        "recovery": 6,
+        "yaw": -6,
+        "pitch": -2,
+        "roll": 2,
+        "lunge": 0.065,
+        "bones": {
+          "Neck1": [-8, 3, 0, 6, -3, 0],
+          "Neck3": [-6, -2, 0, 8, 3, 0],
+          "Jaw": [13, 0, 0, -4, 0, 0],
+          "Tail1": [0, -7, 2, 0, 6, -1]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "rider_warning",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 2,
+        "recovery": 6,
+        "yaw": 3,
+        "pitch": 1,
+        "roll": -1,
+        "lunge": 0,
+        "bones": {
+          "Neck2": [-4, 6, 0, 3, -4, 0],
+          "Head": [5, 3, -5, -5, 0, 2],
+          "Jaw": [7, 0, 0, -2, 0, 0]
+        },
+        "animation": ["ANIMATION_BITE_RIDER"]
+      },
+      {
+        "name": "gust_downstroke",
+        "style": "FLAP",
+        "repeats": [11, 16, 21],
+        "windup": 6,
+        "active": 4,
+        "recovery": 13,
+        "yaw": 0,
+        "pitch": -4,
+        "roll": 0,
+        "lunge": 0,
+        "bones": {
+          "WingL2": [-4, 8, -9, 8, -6, 12],
+          "WingR2": [-4, -8, 9, 8, 6, -12],
+          "BodyLower": [4, 0, 0, -5, 0, 0]
+        },
+        "animation": ["ANIMATION_WING_BLAST"]
+      },
+      {
+        "name": "clubbed_tail",
+        "style": "SWEEP",
+        "windup": 7,
+        "active": 3,
+        "recovery": 13,
+        "yaw": -10,
+        "pitch": 1,
+        "roll": 5,
+        "lunge": 0.025,
+        "bones": {
+          "Tail1": [0, -11, 3, 0, 12, -3],
+          "Tail2": [0, -9, 0, 0, 7, 0],
+          "Tail4": [0, -7, 0, 0, 8, 0],
+          "Neck1": [2, 8, -3, 0, -5, 3]
+        },
+        "animation": ["ANIMATION_TAIL_WHIP"]
+      }
+    ],
+    "note": "翼蚺分别用尖喙、双翼与尾槌攻击。保留飞行、连续翼击、尝试驯服时回头咬骑手的行为。"
+  },
+  {
+    "id": "cockatrice",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 2,
+    "cooldown": 26,
+    "impact": 0.9,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "wattle_peck",
+        "style": "SNAP",
+        "windup": 7,
+        "active": 2,
+        "recovery": 6,
+        "yaw": -4,
+        "pitch": -3,
+        "roll": 1,
+        "lunge": 0.065,
+        "bones": {
+          "neck": [-11, 5, 0, 7, -5, 0],
+          "neck2": [6, -3, 0, -8, 2, 0],
+          "lowerJaw": [12, 0, 0, -5, 0, 0],
+          "tail1": [2, 6, -3, 0, -6, 2]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "spur_pounce",
+        "style": "POUNCE",
+        "windup": 11,
+        "active": 3,
+        "recovery": 12,
+        "yaw": 2,
+        "pitch": -6,
+        "roll": -2,
+        "lunge": 0.065,
+        "bones": {
+          "RightUpperArmWing": [6, 4, 13, -8, -5, -9],
+          "leftUpperArmWing": [6, -4, -13, -8, 5, 9],
+          "rightThigh": [-7, 0, 0, 11, 0, 0],
+          "leftThigh": [-7, 0, 0, 11, 0, 0],
+          "tail2": [13, 0, 0, -9, 0, 0]
+        },
+        "animation": ["ANIMATION_JUMPAT"]
+      }
+    ],
+    "note": "鸡蛇收颈短啄，扑击时张翼蹬地。凝视、凋零与群体增幅继续使用原来的判定。"
+  },
+  {
+    "id": "deathworm",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 3,
+    "cooldown": 20,
+    "impact": 1.4,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "burrow_breach",
+        "style": "POUNCE",
+        "windup": 5,
+        "active": 2,
+        "recovery": 3,
+        "yaw": 3,
+        "pitch": -5,
+        "roll": 1,
+        "lunge": 0.055,
+        "bones": {
+          "Body2": [-6, 3, 0, 5, -3, 0],
+          "Body3": [8, -4, 0, -6, 5, 0],
+          "TopJaw": [-7, 0, 0, 3, 0, 0],
+          "BottomJaw": [10, 0, 0, -5, 0, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      }
+    ],
+    "note": "死亡蠕虫先缩节，再将内颚弹出。体型、钻沙、骑乘、爆破和破坏方块的条件由原模组判断。"
+  },
+  {
+    "id": "dread_beast",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 4,
+    "cooldown": 15,
+    "impact": 1.2,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "carrion_wrench",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 2,
+        "recovery": 7,
+        "yaw": 8,
+        "pitch": -4,
+        "roll": -4,
+        "lunge": 0.095,
+        "bones": {
+          "Neck1": [-10, -4, 0, 9, 5, 0],
+          "Jaw": [14, 0, 0, -5, 0, 0],
+          "LegL1": [-8, 0, 0, 6, 0, 0],
+          "LegR1": [-8, 0, 0, 6, 0, 0],
+          "Tail": [0, 12, 0, 0, -8, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      }
+    ],
+    "note": "悚怖尸兽弓起前身后甩头撕咬。目标在第 6 刻仍可见且在攻击距离内才会受伤。"
+  },
+  {
+    "id": "dread_ghoul",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 4,
+    "cooldown": 25,
+    "impact": 1.05,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "grave_flurry",
+        "style": "FLURRY",
+        "repeats": [19],
+        "windup": 9,
+        "active": 3,
+        "recovery": 10,
+        "yaw": 12,
+        "pitch": -6,
+        "roll": 4,
+        "lunge": 0.13,
+        "bones": {
+          "body": [5, 12, 3, 5, -12, -3],
+          "clawsRight": [8, 4, 4, -16, -7, -6],
+          "clawsLeft": [-16, 7, 6, 8, -4, -4],
+          "head": [6, 8, -1, -4, -9, 2],
+          "armRight": [8, 8, 7, -9, -12, -6],
+          "armLeft": [-9, 12, 6, 8, -8, -7]
+        },
+        "animation": ["ANIMATION_SLASH"]
+      }
+    ],
+    "note": "悚怖食尸鬼前倾抬爪，借肩部回摆衔接第二击。保留视线判定、第 9 和第 19 刻双击及两次击退。"
+  },
+  {
+    "id": "dread_knight",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.95,
+    "cooldown": 26,
+    "impact": 1.5,
+    "moves": [
+      {
+        "name": "herald_point",
+        "style": "THRUST",
+        "windup": 9,
+        "active": 2,
+        "recovery": 12,
+        "yaw": -10,
+        "pitch": -8,
+        "roll": 2,
+        "lunge": 0.22,
+        "bones": {
+          "armRight": [-33, 11, 25, -96, 1, 4],
+          "armLeft": [-57, 9, -15, -40, 2, -6],
+          "body": [-4, -10, 2, 6, 9, -2],
+          "head": [3, 9, 0, -4, -7, 0],
+          "legLeft": [14, 6, -6, -26, -4, -5],
+          "legRight": [-13, -4, 7, 19, 5, 5]
+        }
+      },
+      {
+        "name": "banner_cut",
+        "style": "SWEEP",
+        "windup": 11,
+        "active": 3,
+        "recovery": 12,
+        "yaw": -28,
+        "pitch": -5,
+        "roll": 8,
+        "lunge": 0.16,
+        "bones": {
+          "armRight": [-103, 25, 30, -66, -32, -6],
+          "armLeft": [-46, -14, -7, -32, 12, -10],
+          "body": [-5, -13, 3, 5, 15, -4],
+          "cloak": [8, 5, 0, -6, -8, 0],
+          "legLeft": [-16, 7, -8, 12, -8, -6],
+          "legRight": [14, -7, 10, -20, 7, 7]
+        }
+      }
+    ],
+    "note": "悚怖尸骑由盾侧迈进，先刺剑再压低肩线横扫。保留骑乘、剑盾装备和亡灵阵营。"
+  },
+  {
+    "id": "dread_lich",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 12,
+    "cooldown": 100,
+    "impact": 0.85,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "raise_the_fallen",
+        "style": "CAST",
+        "windup": 5,
+        "active": 2,
+        "recovery": 8,
+        "yaw": 0,
+        "pitch": -5,
+        "roll": 0,
+        "lunge": 0,
+        "bones": {
+          "armRight": [-12, 3, 9, 6, -6, 16],
+          "armLeft": [-10, -3, -9, 5, 6, -16],
+          "head": [-7, 0, 0, 6, 0, 0],
+          "body": [-4, 0, 0, 4, 0, 0]
+        },
+        "animation": ["ANIMATION_SUMMON"]
+      },
+      {
+        "name": "skull_recoil",
+        "style": "CAST",
+        "warning": true,
+        "windup": 3,
+        "active": 2,
+        "recovery": 11,
+        "yaw": 6,
+        "pitch": 5,
+        "roll": -2,
+        "lunge": 0,
+        "bones": {
+          "armRight": [-51, 8, 11, -24, 22, 9],
+          "armLeft": [-18, -5, -6, 14, -14, -8],
+          "body": [3, 7, 0, -6, -9, 1],
+          "head": [-1, -6, 0, 4, 7, 0]
+        },
+        "projectile": true
+      }
+    ],
+    "note": "悚怖尸巫抬杖召唤亡灵，射出骷髅弹后蜷腕收杖。保留召唤上限、丢杖后的近战和原冷却。"
+  },
+  {
+    "id": "dread_scuttler",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 4,
+    "cooldown": 15,
+    "impact": 1.25,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "palp_trap",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 2,
+        "recovery": 7,
+        "yaw": -3,
+        "pitch": -5,
+        "roll": 2,
+        "lunge": 0.085,
+        "bones": {
+          "palpTopL1": [-4, -12, -5, 4, 7, 6],
+          "palpTopR1": [-4, 12, 5, 4, -7, -6],
+          "Neck1": [-8, 1, 0, 9, -2, 0],
+          "Body2": [4, 0, 0, -4, 0, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      }
+    ],
+    "note": "悚怖劫蛛张开须肢夹击，两侧前足反向撑开。保留体型差异和原生击退。"
+  },
+  {
+    "id": "dread_thrall",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 1.68,
+    "cooldown": 23,
+    "impact": 0.95,
+    "moves": [
+      {
+        "name": "rusted_hack",
+        "style": "CRUSH",
+        "windup": 8,
+        "active": 2,
+        "recovery": 11,
+        "yaw": -15,
+        "pitch": -5,
+        "roll": 5,
+        "lunge": 0.145,
+        "bones": {
+          "armRight": [-109, 16, 23, -48, -19, 6],
+          "armLeft": [-21, -9, -7, 10, 4, -10],
+          "body": [-7, -10, 4, 9, 12, -4],
+          "head": [4, 8, -3, -5, -7, 2],
+          "legLeft": [11, 4, -6, -18, -4, -5],
+          "legRight": [-9, -3, 5, 14, 4, 4]
+        }
+      },
+      {
+        "name": "grave_backcut",
+        "style": "SWEEP",
+        "windup": 7,
+        "active": 2,
+        "recovery": 12,
+        "yaw": 17,
+        "pitch": 3,
+        "roll": -4,
+        "lunge": 0.12,
+        "bones": {
+          "armRight": [-27, -29, 8, -95, 17, 12],
+          "armLeft": [12, 2, -6, -17, -6, -4],
+          "body": [3, 12, -4, -4, -9, 3],
+          "legLeft": [-4, 0, 0, 5, 0, 0],
+          "legRight": [12, -6, 6, -15, 5, 4]
+        }
+      }
+    ],
+    "note": "悚怖尸奴举起右臂胡乱劈砍，再由低位回扫。实际伤害仍取决于手里拿的是骨头还是剑。"
+  },
+  {
+    "id": "ghost",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 1.4,
+    "cooldown": 10,
+    "impact": 0.7,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "apparition_grasp",
+        "style": "RAKE",
+        "windup": 4,
+        "active": 2,
+        "recovery": 4,
+        "yaw": 9,
+        "pitch": -5,
+        "roll": -4,
+        "lunge": 0.095,
+        "bones": {
+          "body": [-4, 8, -2, 6, -9, 3],
+          "armLeft": [8, -14, -9, -9, 11, 6],
+          "armRight": [8, 14, 9, -9, -11, -6],
+          "jaw": [12, 0, 0, -5, 0, 0]
+        },
+        "animation": ["ANIMATION_HIT"]
+      }
+    ],
+    "note": "幽灵穿行后突然探身合爪。只响应近身扑击，白昼隐去、惊吓和穿墙移动仍由幽灵自行控制。"
+  },
+  {
+    "id": "hippogryph",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "ravager",
+    "speed": 1.2,
+    "reach": 2.8,
+    "cooldown": 22,
+    "impact": 1.25,
+    "signal": "getAnimationTick",
+    "nativeMelee": "doHurtTarget",
+    "moves": [
+      {
+        "name": "beak_snap",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 2,
+        "recovery": 9,
+        "yaw": 5,
+        "pitch": -3,
+        "roll": 1,
+        "lunge": 0.07,
+        "bones": {
+          "Neck": [-9, -4, 0, 8, 4, 0],
+          "HeadPivot": [7, 2, 0, -9, -2, 0],
+          "Jaw": [12, 0, 0, -5, 0, 0],
+          "Tail1": [4, 7, 0, -2, -5, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "talon_lift",
+        "style": "RAKE",
+        "windup": 6,
+        "active": 3,
+        "recovery": 13,
+        "yaw": -5,
+        "pitch": -5,
+        "roll": 3,
+        "lunge": 0.08,
+        "bones": {
+          "WingL": [-5, 5, -14, 8, -6, 9],
+          "WingR": [-5, -5, 14, 8, 6, -9],
+          "BackLegR1": [-10, 0, 0, 10, 0, 0],
+          "BackLegR1_1": [-10, 0, 0, 10, 0, 0]
+        },
+        "animation": ["ANIMATION_SCRATCH"]
+      }
+    ],
+    "note": "骏鹰咬击时先引颈，抓击时抬翼腾出前爪。保留骑手指令、抓击抛起和驯养行为。"
+  },
+  {
+    "id": "myrmex_royal",
+    "versions": [20],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 2.9,
+    "cooldown": 20,
+    "impact": 1.35,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "alate_dive",
+        "style": "POUNCE",
+        "windup": 6,
+        "active": 2,
+        "recovery": 7,
+        "yaw": -5,
+        "pitch": -5,
+        "roll": -3,
+        "lunge": 0.065,
+        "bones": {
+          "Neck1": [-5, 4, 0, 6, -3, 0],
+          "wingL": [5, -5, -11, -4, 4, 7],
+          "wingR": [5, 5, 11, -4, -4, -7],
+          "HeadBase": [4, 0, 0, -3, 0, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "alate_sting",
+        "style": "THRUST",
+        "windup": 6,
+        "active": 2,
+        "recovery": 7,
+        "yaw": 5,
+        "pitch": 5,
+        "roll": 2,
+        "lunge": 0.05,
+        "bones": {
+          "Body5": [-7, 4, 2, 7, -4, 0],
+          "Tail1": [-9, 0, 0, 7, 0, 0],
+          "wingL2": [4, 0, -7, -6, 0, 5],
+          "wingR2": [4, 0, 7, -6, 0, -5]
+        },
+        "animation": ["ANIMATION_STING"]
+      }
+    ],
+    "note": "恐蚁皇族在空中收翼咬击或弯尾蜇刺。原有飞行和繁殖行为不变。"
+  },
+  {
+    "id": "myrmex_sentinel",
+    "versions": [20],
+    "mode": "native",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 2.7,
+    "cooldown": 25,
+    "impact": 1.4,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "ambush_grab",
+        "style": "RAKE",
+        "windup": 7,
+        "active": 2,
+        "recovery": 6,
+        "yaw": 2,
+        "pitch": -5,
+        "roll": 0,
+        "lunge": 0.08,
+        "bones": {
+          "HeadBase": [-4, 2, 0, 7, -2, 0],
+          "legTopR1": [-6, -11, 8, 8, 9, -6],
+          "legTopR1_1": [-6, 11, -8, 8, -9, 6]
+        },
+        "animation": ["ANIMATION_GRAB"]
+      },
+      {
+        "name": "captive_gnaw",
+        "style": "SNAP",
+        "windup": 5,
+        "active": 1,
+        "recovery": 4,
+        "yaw": -2,
+        "pitch": -1,
+        "roll": 0,
+        "lunge": 0,
+        "bones": {
+          "MandibleL": [0, -9, 0, 0, 5, 0],
+          "MandibleR": [0, 9, 0, 0, -5, 0],
+          "Neck1": [-4, 0, 0, 5, 0, 0]
+        },
+        "animation": ["ANIMATION_NIBBLE"]
+      },
+      {
+        "name": "twin_venom",
+        "style": "THRUST",
+        "repeats": [16],
+        "windup": 6,
+        "active": 3,
+        "recovery": 12,
+        "yaw": 6,
+        "pitch": 2,
+        "roll": -3,
+        "lunge": 0.02,
+        "bones": {
+          "Tail2": [-5, 4, 0, 4, -3, 0],
+          "Tail5": [-6, -2, 0, 6, 3, 0],
+          "Tail8": [-7, 0, 3, 8, 0, -4],
+          "Stinger": [-5, 0, 0, 6, 0, 0]
+        },
+        "animation": ["ANIMATION_STING"]
+      },
+      {
+        "name": "sickle_flurry",
+        "style": "FLURRY",
+        "repeats": [10, 15, 20],
+        "windup": 5,
+        "active": 2,
+        "recovery": 17,
+        "yaw": -7,
+        "pitch": -3,
+        "roll": 3,
+        "lunge": 0.05,
+        "bones": {
+          "Body1": [-3, -7, 2, 4, 8, -2],
+          "legMidR1": [-4, -8, 6, 7, 9, -6],
+          "legMidR1_1": [3, 7, -4, -5, -8, 6]
+        },
+        "animation": ["ANIMATION_SLASH"]
+      }
+    ],
+    "note": "恐蚁斥候可以抓取、啃咬、连斩和双刺。保持潜伏、抓取乘客和脱离条件。"
+  },
+  {
+    "id": "myrmex_soldier",
+    "versions": [20],
+    "mode": "native",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 2.5,
+    "cooldown": 20,
+    "impact": 1.15,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "guard_crush",
+        "style": "SNAP",
+        "windup": 2,
+        "active": 3,
+        "recovery": 9,
+        "yaw": -8,
+        "pitch": -3,
+        "roll": 2,
+        "lunge": 0.065,
+        "bones": {
+          "Neck1": [-8, 4, 0, 7, -2, 0],
+          "HeadBase": [5, 2, 0, -6, -3, 0],
+          "MandibleL": [0, -17, 0, 0, 8, 0],
+          "MandibleR": [0, 17, 0, 0, -8, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "guard_thorn",
+        "style": "THRUST",
+        "windup": 2,
+        "active": 3,
+        "recovery": 10,
+        "yaw": 6,
+        "pitch": 5,
+        "roll": -2,
+        "lunge": 0.04,
+        "bones": {
+          "Body3": [-5, -3, 0, 7, 3, 0],
+          "Body5": [-8, 0, 0, 10, 0, 0],
+          "Tail2": [-9, -6, 0, 6, 4, 0],
+          "HeadBase": [8, 0, 0, -4, 0, 0]
+        },
+        "animation": ["ANIMATION_STING"]
+      }
+    ],
+    "note": "恐蚁军士用前足撑地后钳咬，蜇刺时抬起腹部。保留护卫目标、声望和毒效。"
+  },
+  {
+    "id": "myrmex_swarmer",
+    "versions": [20],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 1.25,
+    "cooldown": 15,
+    "impact": 0.4,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "swarm_nip",
+        "style": "SNAP",
+        "windup": 6,
+        "active": 1,
+        "recovery": 5,
+        "yaw": 11,
+        "pitch": -3,
+        "roll": 5,
+        "lunge": 0.055,
+        "bones": {
+          "HeadBase": [-8, -6, 0, 7, 6, 0],
+          "wingL": [0, -7, -13, 0, 6, 9],
+          "wingR": [0, 7, 13, 0, -6, -9]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "swarm_needle",
+        "style": "THRUST",
+        "windup": 6,
+        "active": 1,
+        "recovery": 5,
+        "yaw": -9,
+        "pitch": 6,
+        "roll": -4,
+        "lunge": 0.04,
+        "bones": {
+          "Body4": [-6, -4, 0, 8, 3, 0],
+          "Tail2": [-12, 0, 0, 10, 0, 0],
+          "Stinger": [-8, 0, 0, 7, 0, 0]
+        },
+        "animation": ["ANIMATION_STING"]
+      }
+    ],
+    "note": "恐蜂蚁高速接近后点咬或刺击。沿用召唤者的敌我判断和存活时间。"
+  },
+  {
+    "id": "myrmex_worker",
+    "versions": [20],
+    "mode": "native",
+    "rig": "spider",
+    "speed": 1,
+    "reach": 1.95,
+    "cooldown": 20,
+    "impact": 0.65,
+    "signal": "getAnimationTick",
+    "moves": [
+      {
+        "name": "forager_pinch",
+        "style": "SNAP",
+        "windup": 2,
+        "active": 2,
+        "recovery": 8,
+        "yaw": 5,
+        "pitch": -2,
+        "roll": 1,
+        "lunge": 0.045,
+        "bones": {
+          "HeadBase": [-5, -4, 0, 6, 2, 0],
+          "MandibleL": [0, -12, 0, 0, 6, 0],
+          "MandibleR": [0, 12, 0, 0, -6, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "forager_sting",
+        "style": "THRUST",
+        "windup": 2,
+        "active": 2,
+        "recovery": 10,
+        "yaw": -4,
+        "pitch": 4,
+        "roll": -2,
+        "lunge": 0.03,
+        "bones": {
+          "Body4": [-5, -4, 0, 6, 3, 0],
+          "Tail1": [-8, 0, 0, 6, 0, 0],
+          "Stinger": [-5, 0, 0, 7, 0, 0]
+        },
+        "animation": ["ANIMATION_STING"]
+      }
+    ],
+    "note": "恐蚁劳工短促收颚或蜇刺。沿用蚁巢声望、搬运、成年检查和命中时的毒效。"
+  },
+  {
+    "id": "siren",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "biped",
+    "speed": 1,
+    "reach": 2.6,
+    "cooldown": 20,
+    "impact": 0.9,
+    "signal": "getAnimationTick",
+    "nativeMelee": "doHurtTarget",
+    "moves": [
+      {
+        "name": "sirens_bite",
+        "style": "SNAP",
+        "windup": 5,
+        "active": 2,
+        "recovery": 10,
+        "yaw": -6,
+        "pitch": -4,
+        "roll": 4,
+        "lunge": 0.08,
+        "bones": {
+          "Neck": [-8, 6, 1, 7, -3, 0],
+          "Head": [4, 0, -1, 1, 0, 0],
+          "Jaw": [13, 0, 0, -4, 0, 0],
+          "Tail_1": [0, -12, 0, 0, 8, 0]
+        },
+        "animation": ["ANIMATION_BITE"]
+      },
+      {
+        "name": "backwash",
+        "style": "HOOK",
+        "windup": 5,
+        "active": 3,
+        "recovery": 11,
+        "yaw": 4,
+        "pitch": 4,
+        "roll": -3,
+        "lunge": 0.045,
+        "bones": {
+          "Body": [5, 4, 0, -8, -6, 0],
+          "Left_Arm": [-12, -8, -5, 13, 7, 6],
+          "Right_Arm": [-12, 8, 5, 13, -7, -6],
+          "Tail_2": [-9, -3, 0, 10, 3, 0]
+        },
+        "animation": ["ANIMATION_PULL"]
+      }
+    ],
+    "note": "塞壬由尾鳍带动上身。撕咬与伸手拉人分别跟随原动画，歌唱仍能将目标引至水边。"
+  },
+  {
+    "id": "stymphalian_bird",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1.5,
+    "reach": 1.2,
+    "cooldown": 21,
+    "impact": 0.7,
+    "signal": "getAnimationTick",
+    "nativeMelee": "doHurtTarget",
+    "moves": [
+      {
+        "name": "bronze_peck",
+        "style": "SNAP",
+        "windup": 7,
+        "active": 2,
+        "recovery": 9,
+        "yaw": 5,
+        "pitch": -4,
+        "roll": -3,
+        "lunge": 0.07,
+        "bones": {
+          "NeckPivot": [-13, -7, 0, 12, 4, 0],
+          "HeadFront": [6, 0, 0, -9, 0, 0],
+          "Jaw": [9, 0, 0, -4, 0, 0],
+          "LowerBody": [5, 2, -1, -3, -3, 1]
+        },
+        "animation": ["ANIMATION_PECK"]
+      },
+      {
+        "name": "quill_volley",
+        "style": "FLAP",
+        "repeats": [14],
+        "windup": 7,
+        "active": 3,
+        "recovery": 11,
+        "yaw": 0,
+        "pitch": -2,
+        "roll": 0,
+        "lunge": 0,
+        "bones": {
+          "WingL2": [-5, -10, -12, 8, 7, 10],
+          "WingR2": [-5, 10, 12, 8, -7, -10],
+          "TailL1": [5, -4, 0, -3, 2, 0],
+          "TailR1": [5, 4, 0, -3, -2, 0]
+        },
+        "animation": ["ANIMATION_SHOOT_ARROWS"]
+      }
+    ],
+    "note": "铜羽泽鹗近身啄击。在空中张翼振羽，保留第 7 和第 14 刻各一轮的羽箭与编队飞行。"
+  },
+  {
+    "id": "troll",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "golem",
+    "speed": 1,
+    "reach": 2,
+    "cooldown": 20,
+    "impact": 1.95,
+    "signal": "getAnimationTick",
+    "nativeMelee": "doHurtTarget",
+    "moves": [
+      {
+        "name": "troll_overhead",
+        "style": "CRUSH",
+        "windup": 10,
+        "active": 2,
+        "recovery": 8,
+        "yaw": 3,
+        "pitch": -8,
+        "roll": 1,
+        "lunge": 0.095,
+        "bones": {
+          "upperBody": [-7, 0, 1, 8, 0, 0],
+          "head": [9, 0, 0, -6, 0, 0],
+          "rightarm": [-12, 3, 5, 13, -3, -2],
+          "leftarm": [-12, -3, -5, 13, 3, 2],
+          "rightleg": [8, 3, 4, -12, -4, 2],
+          "leftleg": [-9, -3, -3, 11, 3, -4]
+        },
+        "animation": ["ANIMATION_STRIKE_VERTICAL"]
+      },
+      {
+        "name": "timber_sweep",
+        "style": "SWEEP",
+        "windup": 10,
+        "active": 3,
+        "recovery": 7,
+        "yaw": -14,
+        "pitch": -2,
+        "roll": 4,
+        "lunge": 0.085,
+        "bones": {
+          "upperBody": [-2, -10, 3, 2, 12, -3],
+          "head": [0, 12, -2, 0, -10, 2],
+          "rightleg": [5, 0, 0, -6, 0, 0],
+          "leftleg": [-5, 0, 0, 6, 0, 0],
+          "rightarm": [-6, 12, 6, 4, -12, -3],
+          "leftarm": [-2, 8, -4, 6, -10, -4]
+        },
+        "animation": ["ANIMATION_STRIKE_HORIZONTAL"]
+      }
+    ],
+    "note": "食人妖挥动双手重器。竖砸时后仰蓄力，横扫时拧腰发力。由原生动作决定击退、破坏方块与日照石化。"
+  }
+]

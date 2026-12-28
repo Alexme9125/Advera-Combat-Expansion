@@ -1,0 +1,19 @@
+{
+  "priority": "HIGHEST",
+  "trail_effects": [
+    {
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand",
+      "start_time": 0.85,
+      "end_time": 1.15,
+      "begin_pos": [0, 0, -0.86],
+      "end_pos": [0, -0.05, -1.64],
+      "color": [180, 213, 237],
+      "interpolations": 8,
+      "lifetime": 3,
+      "block_light": 0,
+      "texture_path": "epicfight:textures/particle/swing_trail.png",
+      "particle_type": "epicfight:swing_trail"
+    }
+  ]
+}

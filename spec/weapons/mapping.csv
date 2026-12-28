@@ -1,0 +1,161 @@
+mod,platform,type,profile,presentation,items
+mhera,both,sword,steel,bronze,bronze_sword
+mhera,both,axe,steel,bronze,bronze_axe
+mhera,both,pickaxe,steel,bronze,bronze_pickaxe
+mhera,both,hoe,steel,bronze,bronze_hoe
+mhera,both,shovel,steel,bronze,bronze_shovel
+mhera,both,sword,energy,switch,nano_saber quantum_saber
+mhera,both,axe,powered,steel,chainsaw
+mhera,both,pickaxe,steel,steel,drill
+mhera,both,pickaxe,gem,ice,diamond_drill
+mhera,both,pickaxe,powered,violet,iridium_drill
+mhera,both,crossbow,ranged,beam,mining_laser
+mhera,both,crossbow,ranged,gun,high_pressure_flamethrower chemical_sprayer
+twilightforest,both,sword,steel,forest,ironwood_sword
+twilightforest,both,axe,steel,forest,ironwood_axe
+twilightforest,both,pickaxe,steel,forest,ironwood_pickaxe
+twilightforest,both,shovel,steel,forest,ironwood_shovel
+twilightforest,both,hoe,steel,forest,ironwood_hoe
+twilightforest,both,sword,gem,forest,steeleaf_sword
+twilightforest,both,axe,gem,forest,steeleaf_axe
+twilightforest,both,pickaxe,gem,forest,steeleaf_pickaxe
+twilightforest,both,pickaxe,gem,gold,mazebreaker_pickaxe
+twilightforest,both,shovel,gem,forest,steeleaf_shovel
+twilightforest,both,hoe,gem,forest,steeleaf_hoe
+twilightforest,both,sword,gem,flame,fiery_sword
+twilightforest,both,pickaxe,gem,flame,fiery_pickaxe
+twilightforest,both,axe,light,gold,gold_minotaur_axe
+twilightforest,both,axe,gem,ice,diamond_minotaur_axe
+twilightforest,both,sword,gem,steel,knightmetal_sword
+twilightforest,both,pickaxe,gem,steel,knightmetal_pickaxe
+twilightforest,both,axe,gem,steel,knightmetal_axe
+twilightforest,both,shield,native,shield,knightmetal_shield
+twilightforest,both,axe,steel,native+steel,block_and_chain
+twilightforest,both,sword,gem,ice,ice_sword
+twilightforest,both,sword,fragile,glass,glass_sword
+twilightforest,both,greatsword,giant,steel,giant_sword
+twilightforest,both,pickaxe,giant,steel,giant_pickaxe
+twilightforest,both,bow,ranged,bow,triple_bow seeker_bow ice_bow ender_bow
+twilightforest,both,bow,native,native,twilight_scepter lifedrain_scepter zombie_scepter fortification_scepter ice_bomb moonworm_queen peacock_feather_fan cube_of_annihilation
+aether,both,sword,light,wood,skyroot_sword
+aether,both,axe,light,wood,skyroot_axe
+aether,both,pickaxe,light,wood,skyroot_pickaxe
+aether,both,pickaxe,light,steel,holystone_pickaxe
+aether,both,shovel,light,wood,skyroot_shovel
+aether,both,shovel,light,steel,holystone_shovel
+aether,both,hoe,light,wood,skyroot_hoe
+aether,both,hoe,light,steel,holystone_hoe
+aether,both,sword,light,steel,holystone_sword
+aether,both,axe,light,steel,holystone_axe
+aether,both,sword,steel,violet,zanite_sword
+aether,both,axe,steel,violet,zanite_axe
+aether,both,pickaxe,steel,violet,zanite_pickaxe
+aether,both,shovel,steel,violet,zanite_shovel
+aether,both,hoe,steel,violet,zanite_hoe
+aether,both,sword,gem,rose,gravitite_sword
+aether,both,axe,gem,rose,gravitite_axe
+aether,both,pickaxe,gem,rose,gravitite_pickaxe
+aether,both,pickaxe,gem,gold,valkyrie_pickaxe
+aether,both,shovel,gem,rose,gravitite_shovel
+aether,both,shovel,gem,gold,valkyrie_shovel
+aether,both,hoe,gem,rose,gravitite_hoe
+aether,both,hoe,gem,gold,valkyrie_hoe
+aether,both,axe,gem,gold,valkyrie_axe
+aether,both,spear,gem,gold,valkyrie_lance
+aether,both,sword,gem,flame,flaming_sword
+aether,both,sword,gem,storm,lightning_sword
+aether,both,sword,gem,gold,holy_sword
+aether,both,sword,gem,blood,vampire_blade
+aether,both,sword,steel,rose,pig_slayer candy_cane_sword
+aether,both,axe,hammer,native+gold,hammer_of_kingbdogz
+aether,both,bow,native,native,lightning_knife
+aether,both,crossbow,ranged,gun,golden_dart_shooter poison_dart_shooter enchanted_dart_shooter
+aether,both,bow,ranged,bow,phoenix_bow
+aether,both,bow,native,native,cloud_staff
+cataclysm,both,sword,steel,steel,black_steel_sword
+cataclysm,both,axe,steel,steel,black_steel_axe
+cataclysm,both,pickaxe,steel,steel,black_steel_pickaxe
+cataclysm,both,shovel,steel,steel,black_steel_shovel
+cataclysm,both,hoe,steel,steel,black_steel_hoe
+cataclysm,both,shield,native,shield,black_steel_targe azure_sea_shield bulwark_of_the_flame
+cataclysm,both,trident,steel,throw+rose,coral_spear coral_bardiche
+cataclysm,both,dagger,steel,steel,athame
+cataclysm,both,sword,gem,gold,khopesh
+cataclysm,both,fist,heavy,native+violet,gauntlet_of_guard
+cataclysm,both,fist,heavy,native+flame,gauntlet_of_bulwark
+cataclysm,both,fist,heavy,native+ice,gauntlet_of_maelstrom
+cataclysm,both,fist,light,native+ice,tidal_claws
+cataclysm,both,greatsword,heavy,flame,the_incinerator
+cataclysm,both,bow,ranged,bow,cursed_bow wrath_of_the_desert
+cataclysm,both,spear,heavy,violet,soul_render
+cataclysm,both,spear,gem,gold,ancient_spear
+cataclysm,both,axe,hammer,native+violet,the_annihilator
+cataclysm,both,axe,hammer,native+flame,the_immolator
+cataclysm,both,axe,hammer,native+violet,void_forge
+cataclysm,both,axe,hammer,native+flame,infernal_forge
+cataclysm,both,axe,hammer,native+storm,brontes
+cataclysm,both,trident,heavy,throw+storm,astrape
+cataclysm,both,trident,heavy,throw+ice,ceraunus
+cataclysm,both,axe,powered,native+blood,meat_shredder
+cataclysm,both,crossbow,ranged,gun,laser_gatling wither_assault_shoulder_weapon void_assault_shoulder_weapon
+cataclysm,both,bow,native,native,void_core
+iceandfire,both,sword,light,bronze,copper_sword
+iceandfire,both,axe,light,bronze,copper_axe
+iceandfire,both,pickaxe,light,bronze,copper_pickaxe
+iceandfire,both,shovel,light,bronze,copper_shovel
+iceandfire,both,hoe,light,bronze,copper_hoe
+iceandfire,both,sword,steel,steel,silver_sword
+iceandfire,both,axe,steel,steel,silver_axe
+iceandfire,both,pickaxe,steel,steel,silver_pickaxe
+iceandfire,both,shovel,steel,steel,silver_shovel
+iceandfire,both,hoe,steel,steel,silver_hoe
+iceandfire,both,sword,gem,bone,dragonbone_sword
+iceandfire,both,axe,gem,bone,dragonbone_axe
+iceandfire,both,pickaxe,gem,bone,dragonbone_pickaxe
+iceandfire,both,shovel,gem,bone,dragonbone_shovel
+iceandfire,both,hoe,gem,bone,dragonbone_hoe
+iceandfire,both,sword,gem,flame,dragonbone_sword_fire
+iceandfire,both,sword,gem,ice,dragonbone_sword_ice
+iceandfire,both,sword,gem,storm,dragonbone_sword_lightning
+iceandfire,both,bow,ranged,bow,dragonbone_bow
+iceandfire,both,sword,heavy,flame,dragonsteel_fire_sword
+iceandfire,both,sword,heavy,ice,dragonsteel_ice_sword
+iceandfire,both,sword,heavy,storm,dragonsteel_lightning_sword
+iceandfire,both,axe,heavy,flame,dragonsteel_fire_axe
+iceandfire,both,axe,heavy,ice,dragonsteel_ice_axe
+iceandfire,both,axe,heavy,storm,dragonsteel_lightning_axe
+iceandfire,both,pickaxe,heavy,flame,dragonsteel_fire_pickaxe
+iceandfire,both,pickaxe,heavy,ice,dragonsteel_ice_pickaxe
+iceandfire,both,pickaxe,heavy,storm,dragonsteel_lightning_pickaxe
+iceandfire,both,shovel,heavy,flame,dragonsteel_fire_shovel
+iceandfire,both,shovel,heavy,ice,dragonsteel_ice_shovel
+iceandfire,both,shovel,heavy,storm,dragonsteel_lightning_shovel
+iceandfire,both,hoe,heavy,flame,dragonsteel_fire_hoe
+iceandfire,both,hoe,heavy,ice,dragonsteel_ice_hoe
+iceandfire,both,hoe,heavy,storm,dragonsteel_lightning_hoe
+iceandfire,forge,sword,steel,bone,myrmex_desert_sword myrmex_jungle_sword
+iceandfire,forge,sword,steel,forest,myrmex_desert_sword_venom myrmex_jungle_sword_venom
+iceandfire,forge,axe,steel,bone,myrmex_desert_axe myrmex_jungle_axe
+iceandfire,forge,pickaxe,steel,bone,myrmex_desert_pickaxe myrmex_jungle_pickaxe
+iceandfire,forge,shovel,steel,bone,myrmex_desert_shovel myrmex_jungle_shovel
+iceandfire,forge,hoe,steel,bone,myrmex_desert_hoe myrmex_jungle_hoe
+iceandfire,forge,bow,native,native,myrmex_desert_swarm myrmex_jungle_swarm
+iceandfire,both,sword,gem,bone,hippogryph_sword
+iceandfire,both,sword,steel,ice,hippocampus_slapper
+iceandfire,both,dagger,gem,steel,stymphalian_bird_dagger
+iceandfire,both,sword,gem,forest,amphithere_macuahuitl
+iceandfire,both,sword,gem,ice,ghost_sword
+iceandfire,both,sword,steel,violet,dread_sword
+iceandfire,both,longsword,heavy,violet,dread_knight_sword dread_queen_sword
+iceandfire,both,fist,light,native+gold,deathworm_gauntlet_yellow
+iceandfire,both,fist,light,native+glass,deathworm_gauntlet_white
+iceandfire,both,fist,light,native+blood,deathworm_gauntlet_red
+iceandfire,both,trident,gem,throw+ice,tide_trident
+iceandfire,both,spear,light,steel,fishing_spear
+iceandfire,both,axe,hammer,steel,troll_weapon_axe troll_weapon_hammer
+iceandfire,both,greatsword,giant,wood,troll_weapon_trunk
+iceandfire,both,greatsword,giant,ice,troll_weapon_trunk_frost
+iceandfire,both,greatsword,giant,steel,troll_weapon_column
+iceandfire,both,greatsword,giant,forest,troll_weapon_column_forest
+iceandfire,both,greatsword,giant,ice,troll_weapon_column_frost
+iceandfire,both,bow,native,native,gorgon_head pixie_wand cockatrice_scepter stymphalian_feather_bundle lich_staff siren_flute

@@ -1,0 +1,30 @@
+
+Minecraft 1.20.1 · forge
+[AIF_PROBE] scanned=85 moves=136 native=45 meleeOrRanged=40 failures=0 nativeGoals=12
+[AIF_PROBE] finished duel 85
+[AIF_CONTACT] sword=nano_saber hit=true offHit=true start=6000 spent=1600 offSpent=0 wear=0 creative=false
+[AIF_CONTACT] sword=quantum_saber hit=true offHit=true start=6000 spent=1600 offSpent=0 wear=0 creative=false
+[AIF_CONTACT] windup=100.0 contact=96.0 stunned=true interrupted=100.0 evaded=100.0
+[AIF_WEAPONS] stage=start active=195 candidates=195 matched=195 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=74, mhera=14, twilightforest=36}
+[AIF_WEAPONS] stage=reload active=195 candidates=195 matched=195 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=74, mhera=14, twilightforest=36}
+[AIF_WEAPONS] stage=reload active=195 candidates=195 matched=195 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=74, mhera=14, twilightforest=36}
+minimal [AIF_WEAPONS] stage=start active=0 candidates=195 matched=0 mismatches=0 byMod={}
+minimal [AIF_WEAPONS] stage=reload active=0 candidates=195 matched=0 mismatches=0 byMod={}
+[AIF_SKINS] active=130 candidates=130 launchers=9 mismatches=0
+[AIF_MODELS] summary fighters=85 models=85 moves=136 validClips=136 bound=575 requested=575 missing=0 aliases=0 empty=0 errors=0
+Production contents match tested client excluding probe-only classes. 403 entries checked.
+
+Minecraft 1.21.1 · neoforge
+[AIF_PROBE] scanned=80 moves=124 native=40 meleeOrRanged=40 failures=0 nativeGoals=12
+[AIF_PROBE] finished duel 80
+[AIF_CONTACT] sword=nano_saber hit=true offHit=true start=6000 spent=1600 offSpent=0 wear=0 creative=false
+[AIF_CONTACT] sword=quantum_saber hit=true offHit=true start=6000 spent=1600 offSpent=0 wear=0 creative=false
+[AIF_CONTACT] windup=100.0 contact=96.0 stunned=true interrupted=100.0 evaded=100.0
+[AIF_WEAPONS] stage=start active=181 candidates=181 matched=181 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=60, mhera=14, twilightforest=36}
+[AIF_WEAPONS] stage=reload active=181 candidates=181 matched=181 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=60, mhera=14, twilightforest=36}
+[AIF_WEAPONS] stage=reload active=181 candidates=181 matched=181 mismatches=0 byMod={aether=38, cataclysm=33, iceandfire=60, mhera=14, twilightforest=36}
+minimal [AIF_WEAPONS] stage=start active=0 candidates=181 matched=0 mismatches=0 byMod={}
+minimal [AIF_WEAPONS] stage=reload active=0 candidates=181 matched=0 mismatches=0 byMod={}
+[AIF_SKINS] active=122 candidates=122 launchers=9 mismatches=0
+[AIF_MODELS] summary fighters=80 models=80 moves=124 validClips=124 bound=535 requested=535 missing=0 aliases=0 empty=0 errors=0
+Production contents match tested client excluding probe-only classes. 381 entries checked.

@@ -1,0 +1,333 @@
+[
+  {
+    "id": "aechor_plant",
+    "versions": [20, 21],
+    "mode": "ranged",
+    "rig": "vex",
+    "speed": 0,
+    "reach": 10,
+    "cooldown": 60,
+    "impact": 0.55,
+    "moves": [
+      {
+        "name": "thorn_bloom",
+        "style": "CAST",
+        "windup": 14,
+        "active": 2,
+        "recovery": 13,
+        "yaw": 0,
+        "pitch": -3,
+        "roll": 0,
+        "lunge": 0,
+        "bones": {
+          "stem": [-9, 0, 0, 6, 0, 0],
+          "head": [-12, 0, 0, 7, 0, 0],
+          "upper_petal_1": [-21, 0, 0, 12, 0, 0],
+          "upper_petal_2": [-21, 0, 0, 12, 0, 0],
+          "upper_petal_3": [-21, 0, 0, 12, 0, 0],
+          "upper_petal_4": [-21, 0, 0, 12, 0, 0],
+          "upper_petal_5": [-21, 0, 0, 12, 0, 0],
+          "stamen_stem_1": [-10, 0, 0, 9, 0, 0],
+          "stamen_stem_2": [-10, 0, 0, 9, 0, 0],
+          "stamen_stem_3": [-10, 0, 0, 9, 0, 0]
+        }
+      }
+    ],
+    "note": "箭毒花向内收拢花瓣，花茎回弹时由原实体抛射毒针。保留扎根和采毒。"
+  },
+  {
+    "id": "blue_swet",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.1,
+    "cooldown": 20,
+    "impact": 0.4,
+    "signal": "hasPrey",
+    "moves": [
+      {
+        "name": "tide_fold",
+        "style": "COIL",
+        "windup": 4,
+        "active": 2,
+        "recovery": 9,
+        "yaw": 1,
+        "pitch": 12,
+        "roll": -3,
+        "lunge": 0.015,
+        "bones": {
+          "cube": [-4, 0, 0, 3, 0, 0],
+          "mouth": [8, 0, 0, -7, 0, 0]
+        }
+      }
+    ],
+    "note": "天蓝史维特裹住目标后前倾再弹起。保留吞入、跳跃、披风免疫和友方骑乘。"
+  },
+  {
+    "id": "cockatrice",
+    "versions": [20, 21],
+    "mode": "ranged",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 10,
+    "cooldown": 60,
+    "impact": 0.75,
+    "moves": [
+      {
+        "name": "viper_spit",
+        "style": "CAST",
+        "windup": 11,
+        "active": 2,
+        "recovery": 12,
+        "yaw": 9,
+        "pitch": -7,
+        "roll": 3,
+        "lunge": 0.055,
+        "bones": {
+          "neck": [-24, 6, 0, 17, -3, 0],
+          "head": [8, -7, 0, -6, 3, 0],
+          "jaw": [24, 0, 0, 3, 0, 0],
+          "right_wing": [-12, 7, 41, 9, 0, 6],
+          "left_wing": [-12, -7, -41, 9, 0, -6],
+          "middle_tail_feather": [16, 0, 0, -12, 0, 0]
+        }
+      }
+    ],
+    "note": "鸡蛇抬颈展翅，甩头射针。散布、毒效和滑翔由天境处理。"
+  },
+  {
+    "id": "fire_minion",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "golem",
+    "speed": 1.5,
+    "reach": 1.97,
+    "cooldown": 28,
+    "impact": 1.9,
+    "moves": [
+      {
+        "name": "sun_clasp",
+        "style": "BASH",
+        "windup": 12,
+        "active": 3,
+        "recovery": 12,
+        "yaw": 0,
+        "pitch": -7,
+        "roll": 0,
+        "lunge": 0.2,
+        "bones": {
+          "right_arm": [-129, 31, 32, -57, -18, 3],
+          "left_arm": [-129, -31, -32, -57, 18, -3],
+          "head": [-10, 2, 0, 16, -2, 0]
+        }
+      },
+      {
+        "name": "ember_backhand",
+        "style": "SWEEP",
+        "windup": 10,
+        "active": 3,
+        "recovery": 13,
+        "yaw": 27,
+        "pitch": -3,
+        "roll": -8,
+        "lunge": 0.17,
+        "bones": {
+          "left_arm": [-67, 38, -6, -83, -62, -27],
+          "right_arm": [-41, 21, 34, 13, 13, 15],
+          "head": [3, -16, 2, -2, 9, 0]
+        }
+      }
+    ],
+    "note": "烈焰奴仆双臂外展、合掌下压，第二击反手扫回。依旧怕雪球。"
+  },
+  {
+    "id": "golden_swet",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.1,
+    "cooldown": 20,
+    "impact": 0.5,
+    "signal": "hasPrey",
+    "moves": [
+      {
+        "name": "amber_curl",
+        "style": "COIL",
+        "windup": 6,
+        "active": 2,
+        "recovery": 7,
+        "yaw": -13,
+        "pitch": 4,
+        "roll": 11,
+        "lunge": 0.025,
+        "bones": {
+          "cube": [2, 5, -3, -3, -6, 2],
+          "right_eye": [0, 0, 9, 0, 0, -4],
+          "left_eye": [0, 0, -9, 0, 0, 4]
+        }
+      }
+    ],
+    "note": "金黄史维特裹住目标后侧旋回正。沿用原生摔落和放开乘客的判定。"
+  },
+  {
+    "id": "mimic",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.78,
+    "cooldown": 22,
+    "impact": 1,
+    "moves": [
+      {
+        "name": "hinge_bite",
+        "style": "SNAP",
+        "windup": 7,
+        "active": 2,
+        "recovery": 10,
+        "yaw": -8,
+        "pitch": -9,
+        "roll": 2,
+        "lunge": 0.22,
+        "bones": {
+          "upper_body": [-35, 0, 0, 13, 0, 0],
+          "right_leg": [11, 0, 1, -17, 0, 3],
+          "left_leg": [-10, 0, -1, 19, 0, -3],
+          "knob": [0, 0, 6, 0, 0, -4]
+        }
+      },
+      {
+        "name": "latch_snap",
+        "style": "HOOK",
+        "windup": 5,
+        "active": 2,
+        "recovery": 12,
+        "yaw": 14,
+        "pitch": -5,
+        "roll": -8,
+        "lunge": 0.15,
+        "bones": {
+          "upper_body": [-22, 0, 0, 9, 0, 0],
+          "left_leg": [14, 0, 2, -11, 0, -1],
+          "right_leg": [-7, 0, -3, 13, 0, 2]
+        }
+      }
+    ],
+    "note": "拟箱怪一脚踏前，开盖猛咬，合盖时用原实体的攻击和击杀音效。"
+  },
+  {
+    "id": "sentry",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "hoglin",
+    "speed": 1,
+    "reach": 1.22,
+    "cooldown": 24,
+    "impact": 1.5,
+    "signal": "isAwake",
+    "moves": [
+      {
+        "name": "waking_fuse",
+        "style": "COIL",
+        "windup": 5,
+        "active": 2,
+        "recovery": 7,
+        "yaw": 17,
+        "pitch": -8,
+        "roll": 2,
+        "lunge": 0.035,
+        "bones": {
+          "cube": [-7, 15, 4, 7, -12, -3]
+        }
+      }
+    ],
+    "note": "爆破哨石醒来时歪转校准，仍须触碰目标才能引爆。未醒时不攻击。"
+  },
+  {
+    "id": "valkyrie",
+    "versions": [20, 21],
+    "mode": "melee",
+    "rig": "biped",
+    "speed": 0.65,
+    "reach": 2.32,
+    "cooldown": 25,
+    "impact": 1.55,
+    "moves": [
+      {
+        "name": "silver_arc",
+        "style": "SWEEP",
+        "windup": 10,
+        "active": 3,
+        "recovery": 10,
+        "yaw": -31,
+        "pitch": -4,
+        "roll": 3,
+        "lunge": 0.17,
+        "bones": {
+          "right_arm": [-71, 65, 38, -81, -54, -15],
+          "left_arm": [-34, -9, -22, 17, -17, -39],
+          "upper_body": [-3, 14, 0, 4, -9, 0],
+          "head": [5, 10, -3, -7, -8, 1],
+          "left_leg": [-16, 10, -5, 19, -9, -6],
+          "right_leg": [14, -8, 7, -23, 8, 6]
+        }
+      },
+      {
+        "name": "wingpoint",
+        "style": "THRUST",
+        "windup": 8,
+        "active": 2,
+        "recovery": 13,
+        "yaw": 12,
+        "pitch": -12,
+        "roll": -3,
+        "lunge": 0.32,
+        "bones": {
+          "right_arm": [-42, -24, 29, -97, -8, 2],
+          "left_arm": [-67, 22, -12, 26, -21, -17],
+          "upper_body": [-4, -12, 0, 5, 7, 0],
+          "head": [8, -10, 1, -8, 4, 0],
+          "right_leg": [20, -6, 8, -32, 5, 3],
+          "left_leg": [-10, 8, -6, 22, -5, -5]
+        }
+      }
+    ],
+    "note": "女武神收剑侧斩，下一击踏步直刺。沿用中立仇恨、瞬移、空中突进和对话。"
+  },
+  {
+    "id": "zephyr",
+    "versions": [20, 21],
+    "mode": "native",
+    "rig": "vex",
+    "speed": 1,
+    "reach": 40,
+    "cooldown": 120,
+    "impact": 0.6,
+    "signal": "getChargeTime",
+    "moves": [
+      {
+        "name": "billow_breath",
+        "style": "CAST",
+        "windup": 37,
+        "active": 3,
+        "recovery": 13,
+        "yaw": -3,
+        "pitch": -6,
+        "roll": 1,
+        "lunge": 0.04,
+        "bones": {
+          "mouth": [-10, 0, 0, 7, 0, 0],
+          "right_face": [0, 9, 5, 0, -7, -1],
+          "left_face": [0, -9, -5, 0, 7, 1],
+          "tail_base": [11, 0, 0, -9, 0, 0],
+          "tail_middle": [18, 0, 0, -16, 0, 0],
+          "tail_end": [22, 0, 0, -18, 0, 0],
+          "body": [-2, 0, 0, 3, 0, 0]
+        }
+      }
+    ],
+    "note": "西风啸云收尾鼓腮再呼出云团。沿用原生视线检查、蓄力计数和击退。"
+  }
+]

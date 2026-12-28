@@ -1,0 +1,15 @@
+plugins { id 'net.neoforged.moddev' }
+
+neoForge {
+    enable {
+        version = '21.1.265'
+        disableRecompilation = true
+    }
+    mods { aif { sourceSet sourceSets.main } }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        configureEach { gameDirectory = layout.buildDirectory.dir("run/$name") }
+    }
+}
+dependencies { implementation "local.epicfight:epic-fight:${efVersion}" }

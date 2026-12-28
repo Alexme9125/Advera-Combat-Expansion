@@ -1,0 +1,10 @@
+{
+  "type": "epicfight:shovel",
+  "attributes": {
+    "common": {
+      "impact": 2.25,
+      "armor_negation": 5,
+      "max_strikes": 0
+    }
+  }
+}

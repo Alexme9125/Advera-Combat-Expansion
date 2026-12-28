@@ -1,0 +1,29 @@
+minecraft,loader,execution,duration_ticks,hits,contact_ticks,multiplier,damage_by_hit,health_lost,end_item_damage,immune,released,used_break_slot,passed
+1.20.1,forge,sword,30,2,8 / 19,4,8.50177 / 15.114227,23.615997,1,true,true,true,true
+1.20.1,forge,dagger,34,3,7 / 14 / 23,5,4.6770325 / 5.4155273 / 14.5234375,24.615997,1,true,true,true,true
+1.20.1,forge,dual_dagger,36,4,6 / 12 / 18 / 26,5,3.446228 / 3.938568 / 4.6770325 / 12.554169,24.615997,1,true,true,true,true
+1.20.1,forge,dual_sword,34,3,8 / 15 / 24,4,5.195526 / 6.140167 / 12.280334,23.616028,1,true,true,true,true
+1.20.1,forge,katana,32,1,19,4,27.552002,27.552002,1,true,true,true,true
+1.20.1,forge,longsword,36,2,10 / 25,3.8,8.637543 / 17.536835,26.174377,1,true,true,true,true
+1.20.1,forge,spear,34,2,9 / 22,4,8.119995 / 19.880005,28.0,1,true,true,true,true
+1.20.1,forge,axe,36,2,10 / 25,3.5,9.640015 / 21.456787,31.096802,2,true,true,true,true
+1.20.1,forge,greatsword,42,1,28,3.5,49.0,49.0,1,true,true,true,true
+1.20.1,forge,hammer,42,1,29,3.5,44.961273,44.961273,0,true,true,true,true
+1.20.1,forge,fist,32,3,6 / 12 / 21,5,0.79644775 / 1.0844421 / 2.9400024,4.8208923,0,true,true,true,true
+1.20.1,forge,tool,30,2,8 / 20,3.5,3.8648071 / 9.93808,13.802887,2,true,true,true,true
+1.20.1,forge,energy,32,1,21,4,82.656006,82.656006,0,true,true,true,true
+1.20.1,forge,glass,28,1,15,4,157.44,157.44,0,true,true,false,true
+1.21.1,neoforge,sword,30,2,8 / 19,4,8.50177 / 15.114227,23.615997,1,true,true,true,true
+1.21.1,neoforge,dagger,34,3,7 / 14 / 23,5,4.6770325 / 5.4155273 / 14.5234375,24.615997,1,true,true,true,true
+1.21.1,neoforge,dual_dagger,36,4,6 / 12 / 18 / 26,5,3.446228 / 3.938568 / 4.6770325 / 12.554169,24.615997,1,true,true,true,true
+1.21.1,neoforge,dual_sword,34,3,8 / 15 / 24,4,5.195526 / 6.140167 / 12.280334,23.616028,1,true,true,true,true
+1.21.1,neoforge,katana,32,1,19,4,27.552002,27.552002,1,true,true,true,true
+1.21.1,neoforge,longsword,36,2,10 / 25,3.8,8.637543 / 17.536835,26.174377,1,true,true,true,true
+1.21.1,neoforge,spear,34,2,9 / 22,4,8.119995 / 19.880005,28.0,1,true,true,true,true
+1.21.1,neoforge,axe,36,2,10 / 25,3.5,9.640015 / 21.456787,31.096802,2,true,true,true,true
+1.21.1,neoforge,greatsword,42,1,28,3.5,49.0,49.0,1,true,true,true,true
+1.21.1,neoforge,hammer,42,1,29,3.5,48.41983,48.41983,0,true,true,true,true
+1.21.1,neoforge,fist,32,3,6 / 12 / 21,5,0.79901123 / 1.0809937 / 2.8200073,4.700012,0,true,true,true,true
+1.21.1,neoforge,tool,30,2,8 / 20,3.5,3.8648071 / 9.93808,13.802887,2,true,true,true,true
+1.21.1,neoforge,energy,32,1,21,4,82.656006,82.656006,0,true,true,true,true
+1.21.1,neoforge,glass,28,1,15,4,157.44,157.44,0,true,true,false,true

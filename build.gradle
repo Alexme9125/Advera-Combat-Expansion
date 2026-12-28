@@ -1,0 +1,80 @@
+plugins {
+    id 'base'
+    id 'com.diffplug.spotless' version '8.0.0'
+}
+repositories { mavenCentral() }
+spotless {
+    java {
+        target 'src/*/src/main/java/**/*.java', 'src/qa/*/java/**/*.java', 'tools/Poise*Check.java', 'tools/CatPoiseCheck.java', 'tools/BossRoundCheck.java', 'tools/AttackFrameCheck.java', 'tools/MobMotionCheck.java'
+        googleJavaFormat('1.28.0').aosp()
+    }
+}
+
+subprojects {
+    apply plugin: 'java'
+    group = 'com.advera.aif'
+    version = rootProject.mod_version
+    def forge = name == 'forge'
+    def mc = forge ? '1.20.1' : '1.21.1'
+    def ef = forge ? '20.15.5' : '21.18.0'
+    ext.efVersion = ef
+    base.archivesName = "aif-${name}-${mc}"
+    java.toolchain.languageVersion = JavaLanguageVersion.of(forge ? 17 : 21)
+    repositories {
+        mavenCentral()
+        exclusiveContent {
+            forRepository {
+                ivy {
+                    name = 'EpicFightLocal'
+                    url = rootProject.file(providers.gradleProperty('epicfight_dir').getOrElse('../.aif-libs')).toURI()
+                    patternLayout { artifact "[artifact]-[revision]-mc${mc}-${project.name}.[ext]" }
+                    metadataSources { artifact() }
+                }
+            }
+            filter { includeGroup 'local.epicfight' }
+        }
+    }
+    sourceSets.main {
+        java.srcDir '../shared/src/main/java'
+        if (rootProject.hasProperty('aifProbe')) {
+            java.srcDir '../qa/shared/java'
+            java.srcDir "../qa/${project.name}/java"
+        }
+        resources.srcDir 'generated/resources'
+        resources.srcDir '../shared/src/main/resources'
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.incremental = false
+        options.compilerArgs += ['-proc:none']
+    }
+    processResources {
+        from(rootProject.file('assets/brand/logo.png'))
+        from(rootProject.files('LICENSE', 'LICENSE-ASSETS', 'NOTICE.md')) { into 'META-INF' }
+        from(rootProject.file('spec/mobs')) { include '*.json'; into 'aif_mobs' }
+        inputs.property('version', project.version)
+        filesMatching(['META-INF/mods.toml','META-INF/neoforge.mods.toml']) { expand(version: project.version) }
+    }
+    tasks.named('jar') {
+        preserveFileTimestamps = false
+        reproducibleFileOrder = true
+        if (forge) manifest.attributes('MixinConfigs': 'aif.mixins.json')
+    }
+}
+
+tasks.named('build') { dependsOn ':forge:reobfJar', ':neoforge:jar' }
+
+def checkCatalog = tasks.register('checkCatalog', Exec) {
+    group = 'verification'
+    commandLine 'python3', 'tools/verify.py'
+}
+tasks.named('check') { dependsOn checkCatalog }
+
+if (!project.hasProperty('aifProbe')) {
+    def checkDistribution = tasks.register('checkDistribution', Exec) {
+        group = 'verification'
+        dependsOn ':forge:reobfJar', ':neoforge:jar'
+        commandLine 'python3', 'tools/verify.py', '--jars'
+    }
+    tasks.named('build') { dependsOn checkDistribution }
+}

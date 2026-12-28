@@ -1,0 +1,47 @@
+{
+  "priority": "HIGHEST",
+  "trail_effects": [
+    {
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand",
+      "start_time": 0.28,
+      "end_time": 0.425,
+      "begin_pos": [0, 0, -0.19],
+      "end_pos": [0, -0.05, -0.96],
+      "color": [125, 247, 255],
+      "interpolations": 8,
+      "lifetime": 2,
+      "block_light": 10,
+      "texture_path": "epicfight:textures/particle/swing_trail.png",
+      "particle_type": "epicfight:swing_trail"
+    },
+    {
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand",
+      "start_time": 0.31,
+      "end_time": 0.44,
+      "begin_pos": [0, 0, -0.82],
+      "end_pos": [0, -0.05, -1.09],
+      "color": [237, 247, 255],
+      "interpolations": 8,
+      "lifetime": 2,
+      "block_light": 10,
+      "texture_path": "epicfight:textures/particle/swing_trail.png",
+      "particle_type": "epicfight:swing_trail"
+    },
+    {
+      "joint": "Tool_R",
+      "item_skin_hand": "main_hand",
+      "start_time": 1.05,
+      "end_time": 1.15,
+      "begin_pos": [0, 0, -0.11],
+      "end_pos": [0, 0, -0.67],
+      "color": [125, 247, 255],
+      "interpolations": 8,
+      "lifetime": 2,
+      "block_light": 10,
+      "texture_path": "epicfight:textures/particle/swing_trail.png",
+      "particle_type": "epicfight:swing_trail"
+    }
+  ]
+}

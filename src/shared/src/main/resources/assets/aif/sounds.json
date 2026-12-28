@@ -1,0 +1,66 @@
+{
+  "execution.shatter": {
+    "subtitle": "subtitles.aif.execution.shatter",
+    "sounds": [
+      "aif:execution/shatter"
+    ]
+  },
+  "execution.slash": {
+    "subtitle": "subtitles.aif.execution.slash",
+    "sounds": [
+      "aif:execution/slash"
+    ]
+  },
+  "execution.pierce": {
+    "subtitle": "subtitles.aif.execution.pierce",
+    "sounds": [
+      "aif:execution/pierce"
+    ]
+  },
+  "execution.slam": {
+    "subtitle": "subtitles.aif.execution.slam",
+    "sounds": [
+      "aif:execution/slam"
+    ]
+  },
+  "saber.hit": {
+    "subtitle": "subtitles.aif.saber.hit",
+    "sounds": [
+      "aif:saber/hit1",
+      "aif:saber/hit2",
+      "aif:saber/hit3"
+    ]
+  },
+  "saber.guard": {
+    "subtitle": "subtitles.aif.saber.guard",
+    "sounds": [
+      "aif:saber/guard1",
+      "aif:saber/guard2",
+      "aif:saber/guard3"
+    ]
+  },
+  "saber.fold": {
+    "subtitle": "subtitles.aif.saber.fold",
+    "sounds": [
+      "aif:saber/fold"
+    ]
+  },
+  "saber.thrust": {
+    "subtitle": "subtitles.aif.saber.thrust",
+    "sounds": [
+      "aif:saber/thrust"
+    ]
+  },
+  "saber.bind": {
+    "subtitle": "subtitles.aif.saber.bind",
+    "sounds": [
+      "aif:saber/bind"
+    ]
+  },
+  "saber.release": {
+    "subtitle": "subtitles.aif.saber.release",
+    "sounds": [
+      "aif:saber/release"
+    ]
+  }
+}

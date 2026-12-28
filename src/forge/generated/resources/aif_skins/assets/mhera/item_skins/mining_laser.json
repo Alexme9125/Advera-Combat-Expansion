@@ -1,0 +1,22 @@
+{
+  "renderer": "minecraft:ranged",
+  "force_vanilla_first_person": true,
+  "transforms": {
+    "offhand": {
+      "Tool_L": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "Tool_R": {
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}
