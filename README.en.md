@@ -6,9 +6,9 @@
 
 > `main` tracks 4.x. The mod ID remains `aif`. When upgrading from a 0.x test build, remove the old JAR and update the client and server together.
 
-Advera Combat Expansion is an independent [Epic Fight](https://github.com/Antikythera-Studios/epicfight) add-on. A poise bar appears below an enemy's health bar. Use combos or parries to break its poise, then get close and use a grounded basic attack to perform an execution. The animation and timing depend on the weapon in your hands.
+Advera Combat Expansion is an independent [Epic Fight](https://github.com/Antikythera-Studios/epicfight) add-on. A poise bar appears below an enemy's health bar. Use combos or parries to break its poise, then step in with a grounded basic attack to execute it. Execution animations and timing depend on your weapon.
 
-With just Epic Fight and this add-on, you can break the poise of ordinary mobs, perform executions and earn the Read Poise and Close In skill books. The other ten books come from encounters in adventure mods or from using Era equipment. Advera and Machinera are optional.
+Installing only Epic Fight and this add-on gives you poise breaks and executions on ordinary mobs, plus the Read Poise and Close In skill books. The other ten books come from encounters in adventure mods or from using Era equipment. Advera and Machinera are both optional.
 
 ## Gallery
 
@@ -33,7 +33,7 @@ Click an image to view it at full size. The dual saber screenshot uses a develop
 
 ## Download and installation
 
-Choose the Epic Fight and expansion JARs from the same row and place both in `mods/`. Use matching versions on the client and server.
+Choose the Epic Fight and Advera Combat Expansion JARs from the same row and place both in `mods/`. Use matching versions on the client and server.
 
 | Minecraft | Loader | Java | Epic Fight | Download |
 | --- | --- | ---: | --- | --- |
@@ -44,11 +44,11 @@ Choose the Epic Fight and expansion JARs from the same row and place both in `mo
 
 ## Combat and skill books
 
-In Epic Fight's combat mode, reduce an ordinary mob's poise with the final hit of a ground combo or break its poise to earn Read Poise. Right-click the book to learn and equip the skill. The poise bar will show how much poise your next hit can remove.
+In Epic Fight's combat mode, reduce an ordinary mob's poise with the final hit of a ground combo or break its poise to earn Read Poise. Right-click the book to learn and equip it, and the poise bar will show how much poise your next hit can remove.
 
 - Ordinary enemies stay down for four seconds. The player who broke the target's poise gets the first 1.5 seconds to start an execution. After that, a teammate can take over.
-- Wait until a boss's exposed weak point comes within reach. The Valkyrie Queen can block the first frontal strike while guarding. Circle around her and strike as she lowers her sword.
-- Tide Anchor, Crystal Cadence and Dragon Tail Sweep share the Identity slot. Press **V** to use the equipped skill, or change the binding in Controls. Dodging and guarding use Epic Fight's controls.
+- When a boss's poise breaks, wait until its exposed weak point comes within reach. The Valkyrie Queen can block the first frontal strike while guarding. Circle around her and strike as she lowers her sword.
+- Tide Anchor, Crystal Cadence and Dragon Tail Sweep share the Identity slot. Press `V` to use the equipped skill, or change the binding in Controls. Dodging and guarding use Epic Fight's controls.
 
 [Combat guide](docs/combat.md) · [All 12 skill books](spec/独有技能与技能书设计.md) · [Boss encounters](spec/bosses/首领韧性与处决设计.md) · [Weapon support](spec/weapons/README.md) (guides in Chinese)
 
@@ -63,11 +63,11 @@ In Epic Fight's combat mode, reduce an ordinary mob's poise with the final hit o
 | L_Ender's Cataclysm | Defeat Scylla or an Amethyst Crab | Tide Anchor, Crystal Cadence |
 | Ice and Fire | Defeat a hostile wild dragon at stage 3 or above, or a Cyclops | Dragon Tail Sweep, Bone Wedge |
 
-Advera itself requires Machinera. Weapon skills depend on the items available in your installation. Some development builds also carry version 4.1.0. The public Machinera and Advera 4.1.0 builds do not include the quantum saber and radiant copper sword, respectively. Use the original Ice and Fire for 1.20.1 and the Community Edition for 1.21.1.
+Advera itself requires Machinera, and weapon skills depend on the items available in your installation. Although some development builds also use the 4.1.0 version number, the public Machinera 4.1.0 and Advera 4.1.0 builds do not include the quantum saber and radiant copper sword, respectively. Use the original Ice and Fire on 1.20.1 and the Community Edition on 1.21.1.
 
 ## License and notices
 
-Alex9125 and the Era Ecosystem contributors maintain this independent add-on. Install Epic Fight separately. Its models and other assets remain subject to the [upstream terms](https://github.com/Antikythera-Studios/epicfight#license).
+Alex9125 and the Era Ecosystem contributors maintain this independent add-on. Install Epic Fight separately; its models and other assets remain subject to the [upstream terms](https://github.com/Antikythera-Studios/epicfight#license).
 
 - Source code is licensed under [GNU GPL version 3 only](LICENSE) (`GPL-3.0-only`).
 - Original assets are licensed under [CC BY-SA 4.0](LICENSE-ASSETS). See the [asset credits](assets/SOURCES.md) and [notices](NOTICE.md).
