@@ -37,10 +37,10 @@
 
 | Minecraft | 加载器 | Java | 史诗战斗 | 构建产物 |
 | --- | --- | ---: | --- | --- |
-| 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.1.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.1.0/aif-forge-1.20.1-4.1.0.jar) |
-| 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.1.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.1.0/aif-neoforge-1.21.1-4.1.0.jar) |
+| 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-forge-1.20.1-4.2.0.jar) |
+| 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-neoforge-1.21.1-4.2.0.jar) |
 
-[4.1.0 发布说明与校验值](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.1.0) · [安装组合与实测范围](spec/qa/release-4.1.0.md)
+[4.2.0 发布说明与校验值](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [安装组合与实测范围](spec/qa/release-4.1.0.md)
 
 ## 战斗与技能书
 
@@ -63,7 +63,7 @@
 | 灾变 | 击败斯库拉或紫水晶巨蟹 | 回潮锚、碎晶三叩 |
 | 冰与火 | 击败三阶及以上的敌对野龙或独眼巨人 | 龙摆尾、楔骨 |
 
-冒险纪元本体需要机电纪元。装备技能要求对应的武器已在游戏中注册。部分开发版也标为 4.1.0，公开版机电纪元和冒险纪元分别尚未包含量子光剑和曜铜剑。1.20.1 使用冰与火原版模组，1.21.1 使用冰与火社区版。
+冒险纪元本体需要机电纪元。装备技能要求对应的武器已在游戏中注册，机电纪元 4.2.0 与冒险纪元 4.2.0 起已包含量子光剑与曜铜剑。1.20.1 使用冰与火原版模组，1.21.1 使用冰与火社区版。
 
 ## 开源协议与声明
 

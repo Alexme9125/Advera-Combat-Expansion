@@ -37,10 +37,10 @@ Choose the Epic Fight and Advera Combat Expansion JARs from the same row and pla
 
 | Minecraft | Loader | Java | Epic Fight | Download |
 | --- | --- | ---: | --- | --- |
-| 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.1.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.1.0/aif-forge-1.20.1-4.1.0.jar) |
-| 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.1.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.1.0/aif-neoforge-1.21.1-4.1.0.jar) |
+| 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-forge-1.20.1-4.2.0.jar) |
+| 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-neoforge-1.21.1-4.2.0.jar) |
 
-[Release notes and checksums](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.1.0) · [Tested configurations](spec/qa/release-4.1.0.md)
+[Release notes and checksums](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [Tested configurations](spec/qa/release-4.1.0.md)
 
 ## Combat and skill books
 
@@ -63,7 +63,7 @@ In Epic Fight's combat mode, reduce an ordinary mob's poise with the final hit o
 | L_Ender's Cataclysm | Defeat Scylla or an Amethyst Crab | Tide Anchor, Crystal Cadence |
 | Ice and Fire | Defeat a hostile wild dragon at stage 3 or above, or a Cyclops | Dragon Tail Sweep, Bone Wedge |
 
-Advera itself requires Machinera, and weapon skills depend on the items available in your installation. Although some development builds also use the 4.1.0 version number, the public Machinera 4.1.0 and Advera 4.1.0 builds do not include the quantum saber and radiant copper sword, respectively. Use the original Ice and Fire on 1.20.1 and the Community Edition on 1.21.1.
+Advera itself requires Machinera, and weapon skills depend on the items available in your installation. Machinera 4.2.0 and Advera 4.2.0 include the Quantum Saber and Radiant Copper Sword. Use the original Ice and Fire on 1.20.1 and the Community Edition on 1.21.1.
 
 ## License and notices
 
