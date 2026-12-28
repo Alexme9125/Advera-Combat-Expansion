@@ -1,0 +1,126 @@
+{
+  "id": "iceandfire",
+  "category": "bosses",
+  "order": 60,
+  "title": "冰与火首领",
+  "summary": "三阶起的敌对野龙适用首领规则。驯服的龙和龙尸不参与。",
+  "icon": "minecraft:dragon_breath",
+  "tags": [
+    "野龙的成长阶段",
+    "火龙",
+    "冰龙",
+    "电龙",
+    "独眼巨人",
+    "蛇发女妖",
+    "海蟒",
+    "冰与火九头蛇",
+    "恐蚁女皇"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "交战要点",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "三阶起的敌对野龙适用首领规则。驯服的龙和龙尸不参与。"
+        },
+        {
+          "type": "paragraph",
+          "text": "括号内为单人韧性上限。组队时参见§<link;aif:bosses#party;人数与韧性>。"
+        }
+      ]
+    },
+    {
+      "id": "dragons",
+      "title": "野龙的成长阶段",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "三阶野龙的韧性为 340。四阶增至 420，增加一次失衡机会。五阶为 520，有两次失衡机会。击败其中任意一条可获得§<link;aif:tail_sweep#overview;龙摆尾>。"
+        }
+      ]
+    },
+    {
+      "id": "fire_dragon",
+      "title": "火龙",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "横移避开吐息，火焰停下后在 24 刻内攻击头颈。"
+        }
+      ]
+    },
+    {
+      "id": "ice_dragon",
+      "title": "冰龙",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "躲开蓄力冰弹。冰霜吐息停止后的 24 刻内，瞄准尾尖。"
+        }
+      ]
+    },
+    {
+      "id": "lightning_dragon",
+      "title": "电龙",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "等第三次振翼结束，再用接下来的 16 刻攻击翼根。"
+        }
+      ]
+    },
+    {
+      "id": "cyclops",
+      "title": "独眼巨人（175）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用箭射眼使它失明，避开踩踏再打腿。击败它可获得§<link;aif:bone_wedge#overview;楔骨>。"
+        }
+      ]
+    },
+    {
+      "id": "gorgon",
+      "title": "蛇发女妖（120）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "避开对视，等她的石化动作结束后从侧面接近。破韧后从背侧处决。"
+        }
+      ]
+    },
+    {
+      "id": "sea_serpent",
+      "title": "海蟒",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "海蟒按生命上限分为 90、145 和 255 点韧性，远古海蟒为 255 点。躲开跃出水面后的拍击，在它回潜时打颈部。"
+        }
+      ]
+    },
+    {
+      "id": "hydra",
+      "title": "冰与火九头蛇（285）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "集中攻击一个头，断头后用火烧灼断颈。攻击头部比攻击躯干更快削韧。"
+        }
+      ]
+    },
+    {
+      "id": "myrmex_queen",
+      "title": "恐蚁女皇（165）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "仅 Forge 1.20.1 版有这场战斗。避开毒刺，等她收刺后打侧腹。"
+        }
+      ]
+    }
+  ]
+}

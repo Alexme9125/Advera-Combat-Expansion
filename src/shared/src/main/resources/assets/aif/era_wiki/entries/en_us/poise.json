@@ -1,0 +1,100 @@
+{
+  "id": "poise",
+  "category": "combat",
+  "order": 20,
+  "title": "Poise, stagger and breaks",
+  "summary": "Size determines most mobs' poise. Combo finishers and precise parries help break it faster.",
+  "icon": "minecraft:shield",
+  "tags": [
+    "poise bars",
+    "parry",
+    "combo",
+    "ranged attacks"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Marks on the bar",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ordinary mobs have 60, 100, 140, 180 or 240 poise. An adult zombie has 100. At zero, the mob falls and you can §<link;aif:executions#overview;execute> it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Large foes can stagger before they fall. Those with 180 poise have a mark at 90. Those with 240 have marks at 160 and 80. Each mark disappears when crossed. Equip §<link;aif:read_poise#overview;Read Poise> to preview your next hit."
+        }
+      ]
+    },
+    {
+      "id": "attacks",
+      "title": "Poise damage per grounded hit",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Weapon",
+            "Hits in order",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Sword",
+              "14 / 18 / 38",
+              "70"
+            ],
+            [
+              "Dual swords",
+              "12 / 16 / 34",
+              "62"
+            ],
+            [
+              "Dagger",
+              "8 / 10 / 21",
+              "39"
+            ],
+            [
+              "Longsword",
+              "20 / 24 / 48",
+              "92"
+            ],
+            [
+              "Axe",
+              "28 / 56",
+              "84"
+            ],
+            [
+              "Hammer",
+              "36 / 68",
+              "104"
+            ],
+            [
+              "Greatsword",
+              "40 / 80",
+              "120"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These values apply in battle mode. Outside it, a melee hit uses half the opening hit's poise damage, scaled by attack cooldown. In battle mode, a shooter can remove up to 20 poise from the same target in any 20 ticks with ranged attacks."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "Recovery and display",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Poise stays depleted during combat. It refills after a mob loses aggro and spends 10 seconds out of combat. Getting up also refills poise. For the next second, hits deal damage without removing poise."
+        },
+        {
+          "type": "paragraph",
+          "text": "In config/aif-client.toml, poiseBars defaults to COMBAT. Choose TARGET for the current target only, HEALTH to follow Epic Fight health bars, or OFF to hide the bars."
+        }
+      ]
+    }
+  ]
+}

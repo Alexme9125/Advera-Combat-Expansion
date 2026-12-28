@@ -1,0 +1,60 @@
+{
+  "id": "tail_sweep",
+  "category": "skills",
+  "order": 100,
+  "title": "Dragon Tail Sweep",
+  "summary": "Sweep up to 4 enemies behind you without dropping your forward lock.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Identity",
+    "Ice and Fire",
+    "Skill Book (Dragon Tail Sweep)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the identity skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/tail_sweep.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat a hostile §<link;aif:iceandfire#dragons;wild dragon> of stage 3 or higher in Ice and Fire. Fire, ice and lightning dragons all count."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stand on the ground with a melee weapon or an empty hand and press Combat Art §<key;key.aif.combat_art>. On tick 7 you sweep a 210° arc up to 2.7 blocks behind you. The direction is set when you press the key."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each target takes 0.65 times basic damage and loses 24 poise. Ordinary mobs with up to 140 maximum poise also suffer knockback. The sweep costs 4 stamina, has a 7-second cooldown and leaves you vulnerable."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Within 24 ticks of the last breath attack, hit the head or neck of a fire dragon, or the tail tip of an ice dragon. Alternatively, strike a lightning dragon's wing root within 16 ticks after its third flap. Win that fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

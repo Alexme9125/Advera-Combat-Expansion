@@ -1,0 +1,60 @@
+{
+  "id": "bone_wedge",
+  "category": "skills",
+  "order": 110,
+  "title": "Bone Wedge",
+  "summary": "Mark a foe at range so your next grounded hit or an ally's removes 18 extra poise.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Passive",
+    "Ice and Fire",
+    "Skill Book (Bone Wedge)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the passive skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/bone_wedge.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat the §<link;aif:iceandfire#cyclops;Cyclops> in Ice and Fire."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Deal damage with a fully drawn bow or a crossbow from at least 5 blocks away. The first grounded basic hit by you or an ally within 3 seconds spends the mark for 18 extra poise damage. If that breaks poise, the melee attacker gets execution priority."
+        },
+        {
+          "type": "paragraph",
+          "text": "The party can mark each target once every 5 seconds. Shots that break poise leave no mark. If the same melee hit also strikes a boss weak point, only the larger bonus applies."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shoot the Cyclops in the eye to cause the first blindness of the fight, then defeat it."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

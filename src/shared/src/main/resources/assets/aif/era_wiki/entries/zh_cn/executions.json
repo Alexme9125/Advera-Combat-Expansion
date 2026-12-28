@@ -1,0 +1,56 @@
+{
+  "id": "executions",
+  "category": "combat",
+  "order": 30,
+  "title": "处决与队友优先权",
+  "summary": "处决要用地面普攻。冲刺攻击、跳劈和技能各自保留原来的招式。",
+  "icon": "minecraft:diamond_axe",
+  "tags": [
+    "处决",
+    "倒地",
+    "玻璃剑",
+    "双持",
+    "起身保护"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "靠近倒地的目标",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "普通怪物§<link;aif:poise#overview;破韧>后倒地 4 秒。空中的敌人落地后才开始计时。双方都在水里时可以游近处决。每次倒地全队只能处决一次，前 1.5 秒仅破韧者能发动，随后队友也可以接手。"
+        },
+        {
+          "type": "paragraph",
+          "text": "切换到战斗模式，停止冲刺和使用物品。面对目标按一次普攻。匕首和拳套需要贴得更近。距离太远时，可以先用§<link;aif:close_in#overview;追隙>靠近，再按普攻。"
+        }
+      ]
+    },
+    {
+      "id": "hits",
+      "title": "武器与伤害",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "单手剑先刺后切，双剑左右各斩一次再斜劈。匕首先划两刀再下刺，重锤则把伤害集中在落地一击。多段处决每次命中都单独计算护甲减伤，整套只扣一次武器攻击的耐久或电量。"
+        },
+        {
+          "type": "paragraph",
+          "text": "处决期间你不会受伤，队友仍能攻击目标。目标提前死亡就会收招。§<link;aif:era_weapons#sabers;量子光剑>的单持和双持动作也有区别。"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "title": "暮色森林的玻璃剑",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "玻璃剑可以直接处决普通怪物。普通玻璃剑在折断剑身时造成伤害并碎掉一把，无限版可以继续使用。挑战§<link;aif:bosses#overview;首领>时，玻璃剑也要等到破韧并露出弱点。"
+        }
+      ]
+    }
+  ]
+}

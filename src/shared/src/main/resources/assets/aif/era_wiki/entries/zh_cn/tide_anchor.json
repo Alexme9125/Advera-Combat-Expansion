@@ -1,0 +1,60 @@
+{
+  "id": "tide_anchor",
+  "category": "skills",
+  "order": 80,
+  "title": "回潮锚",
+  "summary": "留下一个锚点，3 秒内可沿直线回到原处。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "属性",
+    "灾变",
+    "技能书（回潮锚）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "属性技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/tide_anchor.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败灾变的§<link;aif:cataclysm#scylla;斯库拉>，学会后装备到属性槽。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在地面或水中按战技键 §<key;key.aif.combat_art> 放锚，消耗 1 点耐力。3 秒内再按一次，消耗 2 点耐力，用 6 刻把自己拉回锚点。锚链最长 6 格。"
+        },
+        {
+          "type": "paragraph",
+          "text": "放锚后可以换武器或攻击。回拉时仍会受伤，撞墙或受击就会停止。距离过远或开始处决都会断链。回拉、断链或超时后冷却 12 秒。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "躲过斯库拉的锚链，在收链后的 16 刻内近战击中持锚侧，并赢下战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

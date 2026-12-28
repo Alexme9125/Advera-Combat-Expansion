@@ -1,0 +1,65 @@
+{
+  "id": "era_weapons",
+  "category": "weapons",
+  "order": 10,
+  "title": "Radiant copper and energy blades",
+  "summary": "Radiant copper swords launch waves. Nano and Quantum Sabers change poise damage when powered.",
+  "icon": "minecraft:diamond_sword",
+  "tags": [
+    "Advera",
+    "Machinera",
+    "Nano Saber",
+    "Quantum Saber",
+    "sword wave",
+    "dual wielding",
+    "dye"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Radiant copper waves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Requires a version of Advera with the Radiant Copper Sword. Each basic attack sends a wave up to 12 blocks, dealing 4 magic damage to the first target. The melee hit and wave can hit the same enemy, but the wave does not remove poise again. Executions launch no waves."
+        },
+        {
+          "type": "paragraph",
+          "text": "The dual combo starts with the main hand, then the off hand, then both. Only a swinging Radiant Copper Sword emits a wave. With a pair, the waves deal 4, 4 and 8 damage across the combo. Equip §<link;aif:prism_cut#overview;Prism Cut> to bank a wave off a wall."
+        }
+      ]
+    },
+    {
+      "id": "sabers",
+      "title": "Nano and Quantum Sabers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Both Machinera sabers use one-handed sword moves. Poise damage uses the energy blade values when switched on with at least 1,600 FE, and tool values otherwise. Deal execution damage with an active saber to earn §<link;aif:arc_screen#overview;Arc Screen>."
+        },
+        {
+          "type": "paragraph",
+          "text": "If your version of Machinera supports dyeing, craft the Quantum Saber with red dye for a red blade or blue dye to restore blue. Charge, power state, name and enchantments carry over. Each hand leaves a trail in its own blade color."
+        }
+      ]
+    },
+    {
+      "id": "timing",
+      "title": "Quantum Saber executions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "A blue blade sweeps and cuts diagonally before an uppercut. Dual active blades alternate hands, then the opening blade rises. Both sequences hit on ticks 5, 10 and 21.",
+            "A single red saber retracts, extends into a thrust, holds and pulls free. Hits land on ticks 12, 16 and 22."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All three sequences deal four times basic damage before mitigation, split into 22%, 28% and 50%. One sequence costs 1,600 FE plus idle drain."
+        }
+      ]
+    }
+  ]
+}

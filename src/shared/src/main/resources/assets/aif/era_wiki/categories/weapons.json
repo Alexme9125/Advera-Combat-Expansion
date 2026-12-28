@@ -1,0 +1,10 @@
+{
+  "id": "weapons",
+  "parent": "",
+  "order": 40,
+  "icon": "minecraft:trident",
+  "title": {
+    "zh_cn": "武器联动",
+    "en_us": "Weapon techniques"
+  }
+}

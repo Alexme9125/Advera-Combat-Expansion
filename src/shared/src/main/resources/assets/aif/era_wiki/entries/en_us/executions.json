@@ -1,0 +1,55 @@
+{
+  "id": "executions",
+  "category": "combat",
+  "order": 30,
+  "title": "Executions and team priority",
+  "summary": "Execute with a grounded basic attack. Dash attacks, air attacks and skills keep their own moves.",
+  "icon": "minecraft:diamond_axe",
+  "tags": [
+    "execution",
+    "knockdown",
+    "Glass Sword",
+    "dual wielding"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Approaching a fallen enemy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A §<link;aif:poise#overview;poise break> leaves an ordinary mob down for 4 seconds. For airborne foes the timer starts on landing. If both of you are in water, swim closer. The party gets one execution per knockdown. The player who caused the break has exclusive access for 1.5 seconds."
+        },
+        {
+          "type": "paragraph",
+          "text": "Enter battle mode, stop sprinting or using items, face the target and press attack once. Daggers and fists need a closer approach. Use §<link;aif:close_in#overview;Close In> to cover a gap, then press attack."
+        }
+      ]
+    },
+    {
+      "id": "hits",
+      "title": "Weapons and damage",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A sword thrusts then cuts. Dual swords alternate sides before the final chop. A dagger cuts twice and then stabs down, while a hammer deals its damage on landing. Armor reduces each hit separately. A full sequence spends one attack's durability or charge."
+        },
+        {
+          "type": "paragraph",
+          "text": "You are immune to damage during the execution. Allies can still attack. If the target dies, the sequence ends early. §<link;aif:era_weapons#sabers;Quantum Sabers> have different single and dual executions."
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "title": "The Twilight Forest's Glass Sword",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Glass Sword can execute an ordinary mob before a break. A regular blade shatters when it deals damage. The infinite variant can be used again. Against §<link;aif:bosses#overview;bosses>, wait for a break and an exposed weak point."
+        }
+      ]
+    }
+  ]
+}

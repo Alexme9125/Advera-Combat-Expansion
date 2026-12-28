@@ -1,0 +1,60 @@
+{
+  "id": "tail_sweep",
+  "category": "skills",
+  "order": 100,
+  "title": "龙摆尾",
+  "summary": "保持正面的锁定，横扫身后最多 4 个敌人。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "属性",
+    "冰与火",
+    "技能书（龙摆尾）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "属性技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/tail_sweep.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "在冰与火中击败三阶或以上的敌对§<link;aif:iceandfire#dragons;野龙>。火龙、冰龙和电龙均可。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "站在地面，空手或持近战武器按战技键 §<key;key.aif.combat_art>。第 7 刻向身后横扫，攻击范围为半径 2.7 格的 210° 扇形，方向以按键时为准。"
+        },
+        {
+          "type": "paragraph",
+          "text": "每个目标受到 0.65 倍普攻伤害，损失 24 点韧性。韧性上限不超过 140 的普通怪物还会被击退。消耗 4 点耐力，冷却 7 秒，横扫期间仍会受伤。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "火龙或冰龙停止吐息后 24 刻内，击中火龙头颈或冰龙尾尖。也可在电龙第三次振翼后 16 刻内击中翼根。任选一种并赢下战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

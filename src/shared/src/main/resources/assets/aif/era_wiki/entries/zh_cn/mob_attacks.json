@@ -1,0 +1,43 @@
+{
+  "id": "mob_attacks",
+  "category": "combat",
+  "order": 40,
+  "title": "辨认怪物招式",
+  "summary": "看肩膀和武器的起手动作，判断该侧移还是后退。",
+  "icon": "minecraft:iron_pickaxe",
+  "tags": [
+    "预警",
+    "女武神",
+    "巨人矿工",
+    "闪避",
+    "突刺",
+    "横扫"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "躲开直刺和横扫",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "天境的普通女武神把剑拉到身侧时要横扫，向后退到剑尖之外。她收剑压肩时会沿起手方向直刺，向侧面闪避更容易躲开。§<link;aif:aether#valkyrie_queen;武神女王>还会架剑反击。"
+        },
+        {
+          "type": "paragraph",
+          "text": "暮色森林的巨人矿工举镐后会稍作停顿，再快速下砸。近身时它还会横过镐柄扫击。使用§<link;aif:coil_step#use;盘鳞步>躲开下砸后，可以换方向回到攻击距离。"
+        }
+      ]
+    },
+    {
+      "id": "repeats",
+      "title": "连续攻击",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "冰与火的悚怖食尸鬼会交替出爪，灾变的沧溟巡守会连续刺出三矛。避过第一击后，留意后续动作。部分碰撞攻击在接触时才有动作，不能靠起手预判。"
+        }
+      ]
+    }
+  ]
+}

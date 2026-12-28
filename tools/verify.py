@@ -80,6 +80,56 @@ TRAIL_VARIANTS = {'energy_red_left': 'energy_red',
 TRAIL_FILES = EXECUTIONS | TRAIL_VARIANTS.keys()
 
 
+def check_wikiera(skills, labels, archive):
+    root = SHARED / 'resources/assets/aif/era_wiki'
+    files = {p.relative_to(root).as_posix(): p.read_bytes() for p in root.rglob('*.json')}
+    if archive:
+        prefix = 'assets/aif/era_wiki/'
+        packaged = {p.removeprefix(prefix): archive.read(p) for p in archive.namelist()
+                    if p.startswith(prefix) and p.endswith('.json')}
+        require(packaged == files, 'Wikiera resources in JAR differ from sources')
+
+    book = json.loads(files['book.json'])
+    require(book['id'] == book['required_mod'] == 'aif', 'Wikiera book must belong to aif')
+    categories = {json.loads(raw)['id'] for path, raw in files.items() if path.startswith('categories/')}
+    catalogs = []
+    for lang, translations in zip(('zh_cn', 'en_us'), labels):
+        pages = {Path(path).stem: json.loads(raw) for path, raw in files.items()
+                 if path.startswith(f'entries/{lang}/')}
+        anchors = set()
+        catalog = {}
+        for key, page in pages.items():
+            require(page['id'] == key and page['category'] in categories, (lang, key))
+            sections = [s['id'] for s in page['sections']]
+            require(sections and sections[0] == 'overview' and len(set(sections)) == len(sections),
+                    (lang, key, 'section IDs'))
+            anchors.update(f'aif:{key}#{s}' for s in sections)
+            catalog[key] = (page['category'], page['order'], page['icon'], page['item_bindings'], sections)
+        catalogs.append(catalog)
+        require(book['landing_entry'] + '#overview' in anchors, (lang, 'landing entry'))
+        for key, page in pages.items():
+            raw = files[f'entries/{lang}/{key}.json'].decode('utf-8')
+            for target in re.findall(r'§<link;([^;>]+)', raw):
+                require(target in anchors, (lang, key, 'unresolved link', target))
+            # Epic Fight stores the skill on a shared item. Only the index owns its item binding.
+            require(('epicfight:skillbook' in page['item_bindings']) == (key == 'skill_books'),
+                    (lang, key, 'skill book binding'))
+        index = files[f'entries/{lang}/skill_books.json'].decode('utf-8')
+        for key, category in skills:
+            name = translations['skill.aif.' + key]
+            require(pages[key]['title'] == name and f'§<link;aif:{key}#overview;{name}>' in index,
+                    (lang, key, 'skill book index'))
+            require(f'aif:{key}#challenge' in anchors and f'aif:{key}#use' in anchors, (lang, key))
+            blocks = [block for section in pages[key]['sections'] for block in section['blocks']]
+            require(any(block.get('texture') == f'aif:textures/item/{key}.png' for block in blocks),
+                    (lang, key, 'skill book cover'))
+            if category == 'IDENTITY':
+                require('§<key;key.aif.combat_art>' in files[f'entries/{lang}/{key}.json'].decode('utf-8'),
+                        (lang, key, 'combat art key'))
+    require(catalogs[0] == catalogs[1], 'Wikiera entries or anchors differ by language')
+    print(f'Wikiera: {len(catalogs[0])} bilingual entries and all skill books OK')
+
+
 def check_manuals(archive=None):
     root = SHARED / 'resources'
     skills = re.findall(r'\("([a-z_]+)", SkillCategories\.([A-Z]+)\)', (PACKAGE / 'Manual.java').read_text())
@@ -108,6 +158,7 @@ def check_manuals(archive=None):
             require(lang['skill.aif.' + key] and lang['skill.aif.' + key + '.tooltip'], key)
         require(labels[0]['skill.aif.' + key] == name, key)
     require(len(covers) == 12, 'Duplicate book covers')
+    check_wikiera(skills, labels, archive)
     if archive:
         for cls in ('Manual', 'ManualPlatform', 'ManualMotions', 'ManualRewards', 'ManualCombat', 'ManualStrike', 'ManualTravel', 'ManualProjectiles', 'client/ManualKeys'):
             require(f'com/advera/aif/{cls}.class' in archive.namelist(), cls)

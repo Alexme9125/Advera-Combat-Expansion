@@ -1,0 +1,60 @@
+{
+  "id": "coil_step",
+  "category": "skills",
+  "order": 40,
+  "title": "Coiling Step",
+  "summary": "Change direction after a dodge to take a second step.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Dodge",
+    "The Twilight Forest",
+    "Skill Book (Coiling Step)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the dodge skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/coil_step.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat the §<link;aif:twilightforest#naga;Naga> in the Twilight Forest."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On the ground, press a direction and Dodge. Spend 3 stamina to move 1.8 blocks in 6 ticks. On ticks 7 to 12 from the start, change direction by at least 60° and dodge again. The second step costs 1 stamina and moves you up to 1.6 blocks."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first step has 4 ticks of evasion. The second grants no immunity. Attacking, getting hit or leaving the ground cancels the follow-up."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evade the red charge, land a melee hit on the Naga's head within 1 second after the charge ends and win the fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

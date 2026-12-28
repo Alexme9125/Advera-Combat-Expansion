@@ -1,0 +1,60 @@
+{
+  "id": "wind_catch",
+  "category": "skills",
+  "order": 70,
+  "title": "借风",
+  "summary": "被敌人击飞后，可以在空中转向，移回落脚点。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "行动",
+    "天境",
+    "技能书（借风）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "行动技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/wind_catch.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "亲手击败天境的西风啸云。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "被击飞后的 12 刻内，等受击硬直结束，按住方向并点按行动键。原本的水平击退会停止，随后 6 刻内可向指定方向移动最多 3 格，上升最多 0.6 格。"
+        },
+        {
+          "type": "paragraph",
+          "text": "消耗 3 点耐力，冷却 6 秒。每次离地只能发动一次。自己跳起无法触发，借风也不会重置摔落距离。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "被西风啸云吹离地面后 3 秒内落回实地，期间不骑乘、不滑翔，也不传送。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

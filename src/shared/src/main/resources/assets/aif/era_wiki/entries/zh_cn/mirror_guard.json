@@ -1,0 +1,60 @@
+{
+  "id": "mirror_guard",
+  "category": "skills",
+  "order": 50,
+  "title": "镜返",
+  "summary": "把迎面飞来的箭或法束打向准星所指的位置。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "防御",
+    "暮色森林",
+    "技能书（镜返）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "防御技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/mirror_guard.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败暮色森林的§<link;aif:twilightforest#lich;巫妖>。学习前需要先学会「防守」。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "手持能格挡的武器，面向投射物，在命中前按防御键。开始格挡后的前 4 刻可反弹一枚投射物。成功消耗 2 点耐力，冷却 2 秒。"
+        },
+        {
+          "type": "paragraph",
+          "text": "可以反弹敌对生物射出的普通箭、巫妖法束和§<link;aif:aether#sun_spirit;烈阳巨灵的冰晶>。玩家射出的箭、药箭和穿透箭无法反弹。继续按住防御键仍可格挡近战攻击。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "把法束打回巫妖真身，击破一层护盾并赢下战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

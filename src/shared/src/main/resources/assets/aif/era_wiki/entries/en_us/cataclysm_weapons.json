@@ -1,0 +1,65 @@
+{
+  "id": "cataclysm_weapons",
+  "category": "weapons",
+  "order": 20,
+  "title": "Cataclysm weapon controls",
+  "summary": "Native weapon moves use the Use key. Your off hand, aim and stance on release can change the move.",
+  "icon": "minecraft:trident",
+  "tags": [
+    "dual wield",
+    "charge",
+    "Cataclysm",
+    "sneak",
+    "Laser Gatling"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Charging and dual wielding",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If Use and Guard share a key in battle mode, an available weapon move takes priority. Check your off hand if a move fails. A shield can interfere, and some attacks require a matching pair."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Equip two Annihilators. Hold Use for 40 ticks, then release to hit nearby foes.",
+            "Equip two Immolators. Charge for 45 ticks and release to call a flame strike at your feet.",
+            "Charge the Incinerator for 60 ticks and release to send flame strikes along the ground ahead."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Sneaking on release",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Soul Render normally dashes toward your aim. Sneak on release to summon phantom halberds around you.",
+            "Ceraunus normally throws the anchor. Sneak on release to send out four waves in a fan.",
+            "The Wither Assault Shoulder Weapon fires a missile. Sneak on release to launch a grenade.",
+            "Raise the Bulwark of the Flame and release while sneaking to charge. This move is unavailable while gliding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aim",
+      "title": "Blocks and aim",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With Void Forge or Infernal Forge in the main hand, use it on a block. The Void Core lays down two rings of runes when you look down more than 70°. Otherwise the runes form a line ahead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hold Use to fire the Laser Gatling continuously. Reload with redstone dust when empty. In third person the beam leaves the muzzle of the firing hand."
+        }
+      ]
+    }
+  ]
+}

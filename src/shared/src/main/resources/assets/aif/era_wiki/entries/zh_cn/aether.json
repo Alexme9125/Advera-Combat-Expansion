@@ -1,0 +1,60 @@
+{
+  "id": "aether",
+  "category": "bosses",
+  "order": 30,
+  "title": "天境地牢首领",
+  "summary": "带镐挑战滑行魔石。武神女王架剑时绕侧，烈阳巨灵则要打回冰晶。",
+  "icon": "minecraft:diamond_pickaxe",
+  "tags": [
+    "滑行魔石",
+    "武神女王",
+    "烈阳巨灵"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "交战要点",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "带镐挑战滑行魔石。武神女王架剑时绕侧，烈阳巨灵则要打回冰晶。"
+        },
+        {
+          "type": "paragraph",
+          "text": "括号内为单人韧性上限。组队时参见§<link;aif:bosses#party;人数与韧性>。"
+        }
+      ]
+    },
+    {
+      "id": "slider",
+      "title": "滑行魔石（360）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "用镐攻击，趁撞墙停下换向时再敲一次。只有破韧后对核心发动处决时，才能换剑出手。"
+        }
+      ]
+    },
+    {
+      "id": "valkyrie_queen",
+      "title": "武神女王（385）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "剑尖泛蓝白光时横移躲突刺。女王横剑护胸会挡住第一次正面近战并反刺。等她收剑，从侧后方打中她。击败女王可获得§<link;aif:silver_riposte#overview;银翼还锋>。"
+        }
+      ]
+    },
+    {
+      "id": "sun_spirit",
+      "title": "烈阳巨灵（200）",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "单手托起金橙色光环时要躲火球。双手出现蓝白冰晶时，等冰晶飞出再迎击。每颗击回并命中的冰晶削去一半韧性，不扣生命。无论几人参战都要打回两颗。巨灵降下后冻结 175 刻（8.75 秒），这时全队都能攻击。"
+        }
+      ]
+    }
+  ]
+}

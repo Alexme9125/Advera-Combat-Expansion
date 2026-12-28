@@ -1,0 +1,61 @@
+{
+  "id": "bosses",
+  "category": "bosses",
+  "order": 10,
+  "title": "Breaking boss poise",
+  "summary": "After a break, wait for the weak point to come within reach, then use a grounded basic attack.",
+  "icon": "minecraft:dragon_head",
+  "tags": [
+    "boss",
+    "weak point",
+    "shield",
+    "phase protection",
+    "party"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Reading the boss bar",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "\"Break pending\" means the boss has lost its poise but the execution point is not ready. Flying bosses descend and aquatic foes may roll to one side. Close in on the marker. At \"Melee to execute\", use a grounded basic attack. You can swim up to underwater targets."
+        },
+        {
+          "type": "paragraph",
+          "text": "The timer starts once the weak point is accessible. The player who broke poise has priority for 1.5 seconds. The party shares one §<link;aif:executions#overview;execution> per round. \"Follow up\" means you may still attack but the execution has been spent."
+        }
+      ]
+    },
+    {
+      "id": "party",
+      "title": "Parties and phases",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The party size is set at the start of each round. Each additional fighter adds 60% of the solo maximum. The Naga has 150 poise solo, 240 against two players and 420 against four."
+        },
+        {
+          "type": "paragraph",
+          "text": "A stun may leave poise on the bar. If a forced phase change coincides with a break, the boss keeps 1 poise into the new phase. Land another direct hit to break it."
+        }
+      ]
+    },
+    {
+      "id": "encounters",
+      "title": "Encounters by mod",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "§<link;aif:twilightforest#overview;The Twilight Forest> has 8 encounters. The six Knight Phantoms count as one.",
+            "§<link;aif:aether#overview;The Aether> has one boss in each of its three dungeon tiers.",
+            "Cataclysm adds §<link;aif:cataclysm#overview;8 bosses> and §<link;aif:cataclysm_minibosses#overview;11 minibosses>.",
+            "§<link;aif:iceandfire#overview;Ice and Fire> has 8 encounters on Forge 1.20.1. The NeoForge 1.21.1 community edition lacks the Myrmex Queen."
+          ]
+        }
+      ]
+    }
+  ]
+}

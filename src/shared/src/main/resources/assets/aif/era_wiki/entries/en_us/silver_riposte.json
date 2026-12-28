@@ -1,0 +1,60 @@
+{
+  "id": "silver_riposte",
+  "category": "skills",
+  "order": 60,
+  "title": "Silver Riposte",
+  "summary": "Block a frontal melee hit and step into a thrust that removes 42 poise.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Guard",
+    "The Aether",
+    "Skill Book (Silver Riposte)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the guard skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/silver_riposte.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat the §<link;aif:aether#valkyrie_queen;Valkyrie Queen> in the Aether. Learn Guard first."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wield a sword, longsword, katana or two-handed spear. Block a frontal melee hit in the first 5 ticks of guarding. Within the next 12 ticks, hold forward and release Guard to thrust up to 1.6 blocks toward your crosshair."
+        },
+        {
+          "type": "paragraph",
+          "text": "The block costs its usual stamina. The thrust costs 2 more and has a 4-second cooldown. It deals 1.1 times basic damage to one target. Taking damage, leaving the ground or switching weapons cancels the opportunity."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Let the Queen's guard expire without striking it. Hit her from the side or rear as she lowers her blade and win the fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

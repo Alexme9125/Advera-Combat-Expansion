@@ -1,0 +1,16 @@
+{
+  "id": "aif",
+  "required_mod": "aif",
+  "order": 61,
+  "icon": "minecraft:iron_sword",
+  "accent_color": "#F3AF56",
+  "title": {
+    "zh_cn": "冒险纪元：战斗扩展",
+    "en_us": "Advera Combat Expansion"
+  },
+  "subtitle": {
+    "zh_cn": "韧性与处决、技能书和首领弱点",
+    "en_us": "Poise, executions, skill books and boss weak points"
+  },
+  "landing_entry": "aif:getting_started"
+}

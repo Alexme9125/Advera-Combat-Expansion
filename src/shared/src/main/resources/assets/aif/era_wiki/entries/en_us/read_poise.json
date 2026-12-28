@@ -1,0 +1,60 @@
+{
+  "id": "read_poise",
+  "category": "skills",
+  "order": 20,
+  "title": "Read Poise",
+  "summary": "Preview how much poise your next grounded hit will remove.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Passive",
+    "Ordinary mobs",
+    "Skill Book (Read Poise)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the passive skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/read_poise.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Reduce an ordinary mob's poise with the last hit of a ground combo, or break its poise by any means."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aim at an enemy in combat. Stripes on the §<link;aif:poise#overview;poise bar> show the projected loss. A chime signals a potential stagger. A diamond at the end of the bar signals a break."
+        },
+        {
+          "type": "paragraph",
+          "text": "The preview follows your weapon and combo at no stamina cost. It excludes weak point bonuses and allied hits. It disappears during recovery protection."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stagger an ordinary mob with a grounded basic attack without emptying its bar. Try bringing a 180-poise mob down to 90 or less."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "crystal_cadence",
+  "category": "skills",
+  "order": 90,
+  "title": "碎晶三叩",
+  "summary": "用斧、重锤或大剑连续砸地。三击全中共削去 84 点韧性。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "属性",
+    "灾变",
+    "技能书（碎晶三叩）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "属性技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/crystal_cadence.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "击败灾变的§<link;aif:cataclysm_minibosses#amethyst_crab;紫水晶巨蟹>。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "站在地面按战技键 §<key;key.aif.combat_art> 起手，后两击分别再按一次。按住不放只会打出第一击。所有时刻都从第一次按键算起，每秒 20 刻。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "按键时机",
+            "命中时刻",
+            "削韧",
+            "耐力"
+          ],
+          "rows": [
+            [
+              "首次",
+              "第 10 刻",
+              "30",
+              "3"
+            ],
+            [
+              "第 16 至 21 刻",
+              "第 22 刻",
+              "18",
+              "1"
+            ],
+            [
+              "第 28 至 33 刻",
+              "第 34 刻",
+              "36",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "每击最多打中前方 3 个地面目标。三击共耗 5 点耐力，全部命中同一目标时共造成 2.5 倍普攻伤害。第一击起冷却 10 秒。耐力不足或错过按键时机会中断连击。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "在巨蟹连续三次砸地时，留在震波范围内，起跳躲过至少两次，三次均未受到震波伤害并赢下战斗。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

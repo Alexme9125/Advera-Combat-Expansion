@@ -1,0 +1,50 @@
+{
+  "id": "getting_started",
+  "category": "combat",
+  "order": 10,
+  "title": "First fights",
+  "summary": "Break an enemy's poise in Epic Fight battle mode, then use a grounded basic attack to execute.",
+  "icon": "minecraft:iron_sword",
+  "tags": [
+    "Epic Fight",
+    "battle mode",
+    "poise break",
+    "finisher"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Your first execution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Switch to Epic Fight battle mode. Aim a melee weapon at a hostile mob. The amber bar below its health shows its §<link;aif:poise#overview;poise>. Land successive hits and try to finish the combo."
+        },
+        {
+          "type": "paragraph",
+          "text": "When the bar empties, step close to the fallen enemy. Face it, stop sprinting and press attack again to §<link;aif:executions#overview;execute>. The enemy stays down for 4 seconds. Whoever broke its poise has the first 1.5 seconds."
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "Skills and optional mods",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Epic Fight and this expansion alone let you earn §<link;aif:read_poise#overview;Read Poise> and §<link;aif:close_in#overview;Close In>. Right-click a §<link;aif:skill_books#overview;skill book> to learn it, then equip the skill in the skills menu."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "§<link;aif:mob_attacks#overview;Read the windup>. Sidestep a thrust or retreat from a sweep.",
+            "Watch the prompts under a §<link;aif:bosses#overview;boss health bar>. Shields and phase changes can delay a break.",
+            "§<link;aif:era_weapons#overview;Radiant copper and energy blades> need a version of Advera or Machinera that provides the weapon.",
+            "§<link;aif:cataclysm_weapons#overview;Cataclysm weapons> keep their own controls."
+          ]
+        }
+      ]
+    }
+  ]
+}

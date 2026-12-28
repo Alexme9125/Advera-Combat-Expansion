@@ -1,0 +1,60 @@
+{
+  "id": "tide_anchor",
+  "category": "skills",
+  "order": 80,
+  "title": "Tide Anchor",
+  "summary": "Set an anchor and pull yourself straight back within 3 seconds.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Identity",
+    "Cataclysm",
+    "Skill Book (Tide Anchor)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the identity skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/tide_anchor.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Defeat §<link;aif:cataclysm#scylla;Scylla> in Cataclysm. Equip the skill in the Identity slot."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Press Combat Art §<key;key.aif.combat_art> on land or in water to drop an anchor for 1 stamina. Press again within 3 seconds to spend 2 stamina and pull yourself back over 6 ticks. The chain reaches 6 blocks."
+        },
+        {
+          "type": "paragraph",
+          "text": "You may attack or change weapons after anchoring. A wall or a hit stops the pull, and you remain vulnerable. Moving too far away or starting an execution breaks the chain. A pull, break or timeout starts a 12-second cooldown."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Evade Scylla's chain. Land a melee hit on her anchor side within 16 ticks of the chain retracting and win the fight."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

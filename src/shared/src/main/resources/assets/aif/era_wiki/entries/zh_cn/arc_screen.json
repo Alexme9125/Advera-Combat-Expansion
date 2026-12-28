@@ -1,0 +1,60 @@
+{
+  "id": "arc_screen",
+  "category": "skills",
+  "order": 130,
+  "title": "留弧",
+  "summary": "持通电的剑侧闪，留下一道能拦截普通箭的电弧。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "闪避",
+    "纪元装备",
+    "技能书（留弧）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "闪避技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/arc_screen.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "用机电纪元的§<link;aif:era_weapons#sabers;纳米剑或量子光剑>在通电状态下造成处决伤害。学习前需要学会「跨步」。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "主手持剑，打开光刃并保有至少 1,600 FE。在地面向左或向右跨步，起点和终点间会出现一道持续 1 秒的电弧。双持也只生成一道。"
+        },
+        {
+          "type": "paragraph",
+          "text": "跨步消耗 3 点耐力，电弧冷却 5 秒。拦下敌对生物射出的第一支普通箭时，电弧消失并额外消耗 800 FE。中途换手、关剑或电量不足也会让电弧消失。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "拦下原本会在接下来 3 格内射中自己或队友的箭。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

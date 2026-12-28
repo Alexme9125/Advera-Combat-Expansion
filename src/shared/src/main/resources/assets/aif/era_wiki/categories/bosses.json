@@ -1,0 +1,10 @@
+{
+  "id": "bosses",
+  "parent": "",
+  "order": 30,
+  "icon": "minecraft:dragon_head",
+  "title": {
+    "zh_cn": "首领与弱点",
+    "en_us": "Boss weak points"
+  }
+}

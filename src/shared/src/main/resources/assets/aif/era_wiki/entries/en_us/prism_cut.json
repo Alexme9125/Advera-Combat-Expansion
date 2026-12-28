@@ -1,0 +1,60 @@
+{
+  "id": "prism_cut",
+  "category": "skills",
+  "order": 120,
+  "title": "Prism Cut",
+  "summary": "Bounce a radiant copper wave off a wall once with a sneaking basic attack.",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "Passive",
+    "Era weapons",
+    "Skill Book (Prism Cut)"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Getting the passive skill",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/prism_cut.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "Deal damage to a hostile mob with a §<link;aif:era_weapons#overview;Radiant Copper Sword> wave from at least 5 blocks away. Your version of Advera must include the sword."
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "Using the skill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sneak and make a grounded basic attack. Aim at the vertical face of a full block at an angle. The wave bounces once. Hitting the wall head-on, the floor or a partial block ends the wave."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each wave deals 4 magic damage over a total range of 12 blocks. A wave that travels 7 blocks before bouncing has up to 5 blocks left. The bounce costs no extra stamina and removes no extra poise."
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Optional challenge",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bounce a wave around a corner to hit an enemy hidden from view when you swung."
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;All skill books> · §<link;aif:skill_books#slots;Learning and equipping>"
+        }
+      ]
+    }
+  ]
+}

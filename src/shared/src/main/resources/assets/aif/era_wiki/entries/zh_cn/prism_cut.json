@@ -1,0 +1,60 @@
+{
+  "id": "prism_cut",
+  "category": "skills",
+  "order": 120,
+  "title": "折光",
+  "summary": "潜行普攻时，让曜铜剑气沿墙面反弹一次。",
+  "icon": "epicfight:skillbook",
+  "tags": [
+    "被动",
+    "纪元装备",
+    "技能书（折光）"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "被动技能的获取方式",
+      "blocks": [
+        {
+          "type": "image",
+          "texture": "aif:textures/item/prism_cut.png",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "type": "paragraph",
+          "text": "使用冒险纪元的§<link;aif:era_weapons#overview;曜铜剑>，从至少 5 格外用剑气对敌人造成伤害。需要安装含曜铜剑的冒险纪元版本。"
+        }
+      ]
+    },
+    {
+      "id": "use",
+      "title": "操作与效果",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "潜行时发动地面普攻，让剑气斜着打在完整方块的竖直侧面。剑气会反弹一次。正对墙面直射，或打中地面和不完整方块时，剑气都会消散。"
+        },
+        {
+          "type": "paragraph",
+          "text": "每道剑气造成 4 点法术伤害，总射程 12 格。若飞行 7 格后撞墙，反弹后最多还能飞 5 格。折光不另扣耐力，也不额外削韧。"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "可选挑战",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "让反弹的剑气击中出手时被墙角挡住的敌人。"
+        },
+        {
+          "type": "paragraph",
+          "text": "§<link;aif:skill_books#overview;技能书索引> · §<link;aif:skill_books#slots;学习与装备>"
+        }
+      ]
+    }
+  ]
+}

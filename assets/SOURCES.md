@@ -14,7 +14,7 @@
 
 ## 游戏资源
 
-前五行相对于 [src/shared/src/main/resources/assets/aif](../src/shared/src/main/resources/assets/aif)。
+除表中标有完整路径的文件外，以下路径均相对于 [src/shared/src/main/resources/assets/aif](../src/shared/src/main/resources/assets/aif)。
 
 | 路径 | 内容和来源 |
 | --- | --- |
@@ -23,6 +23,7 @@
 | `animmodels/animations/execution/data/` | 处决动作和剑迹参数，与本项目编写的动作代码配合使用 |
 | `sounds/`、`sounds.json` | 4 个处决音效和 10 个光剑音效。光剑音效可用[合成脚本](../tools/saber_sounds.py)生成 |
 | `lang/` | 技能、操作提示与战斗消息的中英文文本 |
+| [`era_wiki/`](../src/shared/src/main/resources/assets/aif/era_wiki) | 百科纪元的中英文战斗指南和技能书词条，使用本项目的技能书封面 |
 | `src/*/generated/resources/aif_skins/` | [武器工具](../tools/weapons.py)根据[装备表](../spec/weapons/mapping.csv)生成的物品渲染和剑迹配置 |
 
 模型、动画和材质的外部资源名指向玩家安装的[史诗战斗和联动模组](../spec/qa/upstreams.md)。这些资源由相应模组提供。

@@ -1,0 +1,115 @@
+{
+  "id": "twilightforest",
+  "category": "bosses",
+  "order": 20,
+  "title": "Twilight Forest bosses",
+  "summary": "Block the Naga's charge, return the Lich's bolts and aim for the Hydra's open mouths.",
+  "icon": "minecraft:golden_axe",
+  "tags": [
+    "Naga",
+    "Twilight Lich",
+    "Minoshroom",
+    "Twilight Hydra",
+    "Knight Phantom",
+    "Ur-Ghast",
+    "Alpha Yeti",
+    "Snow Queen"
+  ],
+  "item_bindings": [],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "In combat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Block the Naga's charge, return the Lich's bolts and aim for the Hydra's open mouths."
+        },
+        {
+          "type": "paragraph",
+          "text": "Numbers in parentheses show solo poise. See §<link;aif:bosses#party;party scaling> for multiplayer."
+        }
+      ]
+    },
+    {
+      "id": "naga",
+      "title": "Naga (150)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Block a normal charge with a shield. Sidestep the red charge, turn and hit the head. Body hits remove only half as much poise. Defeating the Naga awards §<link;aif:coil_step#overview;Coiling Step>."
+        }
+      ]
+    },
+    {
+      "id": "lich",
+      "title": "Twilight Lich (150)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Return bolts to the real Lich while the wards are up. Move in for a combo when the last ward falls. Victory awards §<link;aif:mirror_guard#overview;Mirror Guard>."
+        }
+      ]
+    },
+    {
+      "id": "minoshroom",
+      "title": "Minoshroom (145)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jump the ground slam. Land beside the Minoshroom and strike as it pulls the axe free."
+        }
+      ]
+    },
+    {
+      "id": "hydra",
+      "title": "Twilight Hydra (360)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aim at an open mouth. After the break, wait for the chosen head to lower, then approach the marker."
+        }
+      ]
+    },
+    {
+      "id": "knight_phantom",
+      "title": "Knight Phantom (180)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The six knights share a bar. Target the one charging out of formation. Hits on other knights deal only half poise damage."
+        }
+      ]
+    },
+    {
+      "id": "ur_ghast",
+      "title": "Ur-Ghast (360)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Activate a charged Ghast Trap to pull the boss down. Direct hits remove only a quarter of normal poise during a tantrum."
+        }
+      ]
+    },
+    {
+      "id": "alpha_yeti",
+      "title": "Alpha Yeti (225)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Avoid falling ice during the rampage. Finish a ground combo while the Yeti is tired. The first melee finisher in that opening removes 20 extra poise."
+        }
+      ]
+    },
+    {
+      "id": "snow_queen",
+      "title": "Snow Queen (235)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sidestep the dive. Attack from the flank or rear while she fires her beam to deal 50% more poise damage."
+        }
+      ]
+    }
+  ]
+}
