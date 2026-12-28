@@ -1,0 +1,81 @@
+name: CI Build & Verification
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths-ignore:
+      - 'README.md'
+      - 'README.en.md'
+      - 'docs/gallery/**'
+  pull_request:
+    branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'README.en.md'
+      - 'docs/gallery/**'
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ (github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/')) && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main') }}
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build and verify (Forge 1.20.1 & NeoForge 1.21.1)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Temurin 17
+        id: java17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Temurin 21 (Gradle JVM)
+        id: java21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Verify Gradle wrapper checksum
+        run: sha256sum -c gradle/wrapper/gradle-wrapper.jar.sha256
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref != 'refs/heads/main' }}
+
+      - uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/../.aif-libs
+          key: aif-epicfight-v1-${{ hashFiles('tools/get_epicfight.py') }}
+
+      - name: Fetch and verify pinned Epic Fight JARs
+        run: python3 tools/get_epicfight.py
+
+      - name: Run Spotless, catalog checks, dual-loader builds, and JAR audit
+        run: |
+          ./gradlew spotlessCheck check build \
+            --no-daemon --console=plain \
+            -Porg.gradle.java.installations.paths="${{ steps.java17.outputs.path }},${{ steps.java21.outputs.path }}"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aif-jars
+          path: |
+            src/forge/build/libs/aif-forge-*.jar
+            src/neoforge/build/libs/aif-neoforge-*.jar
