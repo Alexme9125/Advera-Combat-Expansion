@@ -40,7 +40,7 @@
 | 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-forge-1.20.1-4.2.0.jar) |
 | 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-neoforge-1.21.1-4.2.0.jar) |
 
-[4.2.0 发布说明与校验值](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [安装组合与实测范围](spec/qa/release-4.1.0.md)
+[4.2.0 发布说明与校验值](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [4.1.0 历史实测记录](spec/qa/release-4.1.0.md)
 
 ## 战斗与技能书
 

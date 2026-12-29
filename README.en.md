@@ -40,7 +40,7 @@ Choose the Epic Fight and Advera Combat Expansion JARs from the same row and pla
 | 1.20.1 | Forge 47.4.28 | 17 | [20.15.5](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10509594) | [`aif-forge-1.20.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-forge-1.20.1-4.2.0.jar) |
 | 1.21.1 | NeoForge 21.1.265 | 21 | [21.18.0](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/10567689) | [`aif-neoforge-1.21.1-4.2.0.jar`](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/download/v4.2.0/aif-neoforge-1.21.1-4.2.0.jar) |
 
-[Release notes and checksums](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [Tested configurations](spec/qa/release-4.1.0.md)
+[Release notes and checksums](https://github.com/Alexme9125/Advera-Combat-Expansion/releases/tag/v4.2.0) · [Previous tests for 4.1.0](spec/qa/release-4.1.0.md)
 
 ## Combat and skill books
 

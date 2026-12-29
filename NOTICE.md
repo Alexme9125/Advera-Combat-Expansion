@@ -12,6 +12,6 @@ Copyright © 2026 Alex9125 and the Era Ecosystem contributors
 - Optional integrations use [Advera](https://github.com/Alexme9125/Advera), [Machinera](https://github.com/Alexme9125/Machinera), The Twilight Forest, The Aether, L_Ender's Cataclysm, Ice and Fire and Ice and Fire Community Edition. Third-party names, artwork and interfaces visible in gameplay screenshots remain the property of their respective owners.
 - The Gradle Wrapper in the source distribution is provided by Gradle under the [Apache License 2.0](https://github.com/gradle/gradle/blob/v9.2.1/LICENSE). It is not included in the mod JARs.
 
-Source and releases are available at <https://github.com/Alexme9125/Advera-Combat-Expansion>. The source for this build is in the [v4.1.0 tag](https://github.com/Alexme9125/Advera-Combat-Expansion/tree/v4.1.0).
+Source and releases are available at <https://github.com/Alexme9125/Advera-Combat-Expansion>. For CurseForge builds, the corresponding source is supplied in the source archive accompanying the release.
 
 This independent add-on is not affiliated with or endorsed by the Epic Fight team or the authors of the other third-party mods. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
