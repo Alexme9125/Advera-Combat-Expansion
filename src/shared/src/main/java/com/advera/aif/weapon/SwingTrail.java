@@ -101,7 +101,7 @@ public final class SwingTrail extends AnimationTrailParticle {
                                 EpicFightCapabilities.getItemStackCapability(stack));
         if (!info.playable()) return;
         mc.particleEngine.add(new SwingTrail(mc.level, actor, joint, attack, info));
-        if (Boolean.getBoolean("aif.auditWeapons"))
+        if (Boolean.getBoolean("aif.audit"))
             LogUtils.getLogger()
                     .info(
                             "[AIF_SWING] item={} hand={} animation={} window={}-{}",

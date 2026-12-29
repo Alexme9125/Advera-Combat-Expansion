@@ -240,6 +240,9 @@ def check_jar(version):
             require(field in metadata, (meta, field))
         for file in ('LICENSE', 'LICENSE-ASSETS', 'NOTICE.md'):
             require(archive.read('META-INF/' + file) == (ROOT/file).read_bytes(), file)
+        notice = archive.read('META-INF/NOTICE.md').decode('utf-8')
+        for tag in re.findall(r'/tree/v([0-9]+\.[0-9]+\.[0-9]+)', notice):
+            require(tag == release, f'NOTICE points to stale source tag {tag}')
         logo = archive.read('logo.png')
         require(logo == (ROOT/'assets/brand/logo.png').read_bytes()
                 and logo[16:24] == bytes.fromhex('0000008000000080'), 'wrong mod icon')
@@ -250,7 +253,8 @@ def check_jar(version):
             require((file in names) == (version == 20), (file, version))
         for path in names:
             if not path.endswith('.class'): continue
-            require(path.startswith('com/advera/aif/') and not re.search(r'Probe|Arena|ModelEvents|Studio|FilmSkin|FilmCamera|\s',path),path)
+            require(path.startswith('com/advera/aif/') and not re.search(r'Probe|Arena|ModelEvents|Studio|FilmSkin|FilmCamera|WeaponAudit|SkinAudit|\s',path),path)
+            require(b'aif.auditWeapons' not in archive.read(path), path)
             require(int.from_bytes(archive.read(path)[6:8],'big')==(61 if version==20 else 65),path)
         for path in ('aif.mixins.json','com/advera/aif/FightMob.class','com/advera/aif/mixin/GhostRendererMixin.class',
                      'META-INF/'+('' if version==20 else 'neoforge.')+'mods.toml'):

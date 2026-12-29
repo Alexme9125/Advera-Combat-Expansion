@@ -4,7 +4,6 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import yesman.epicfight.api.animation.LivingMotions;
 import yesman.epicfight.api.client.event.EpicFightClientEventHooks;
@@ -42,12 +41,5 @@ public final class ShootingPose {
     @SubscribeEvent
     public static void onShot(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide()) LauncherMotions.projectileAdded(event.getEntity());
-    }
-
-    @SubscribeEvent
-    public static void audit(ClientPlayerNetworkEvent.LoggingIn event) {
-        if (Boolean.getBoolean("aif.auditWeapons")) {
-            SkinAudit.inspect(renderEngine());
-        }
     }
 }

@@ -1,7 +1,6 @@
 package com.advera.aif.weapon;
 
 import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.client.event.ClientPlayerNetworkEvent;
 import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -33,12 +32,5 @@ public final class ShootingPose {
     @SubscribeEvent
     public static void onShot(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide()) LauncherMotions.projectileAdded(event.getEntity());
-    }
-
-    @SubscribeEvent
-    public static void audit(ClientPlayerNetworkEvent.LoggingIn event) {
-        if (Boolean.getBoolean("aif.auditWeapons")) {
-            SkinAudit.inspect(renderEngine());
-        }
     }
 }
